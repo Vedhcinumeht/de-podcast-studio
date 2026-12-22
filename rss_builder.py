@@ -152,6 +152,8 @@ def build_pages_and_rss(docs_dir: Path | None = None) -> dict[str, Any]:
         ep_id = manifest["episode_id"]
         src_mp3 = Path(manifest["mp3_path"])
         if not src_mp3.exists():
+            src_mp3 = mpath.parent / src_mp3.name
+        if not src_mp3.exists():
             continue
 
         # Copy MP3 into GitHub Pages unlisted directory

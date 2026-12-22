@@ -21,9 +21,9 @@ from sound_design import ensure_all_assets
 
 
 SECTION_TITLES = {
-    "intro": "1. 開場直擊 Marienplatz",
-    "story_slow": "2. 慕尼黑聖誕市集實況（慢速逐句）",
-    "breakdown": "3. 熱紅酒、押金與爆紅人潮對談",
+    "intro": "1. 開場暖身",
+    "story_slow": "2. 今日新聞實況（慢速逐句）",
+    "breakdown": "3. 焦點對談與單字拆解",
     "story_normal": "4. 完整回顧（自然清楚語速）",
     "challenge": "5. 互動問答與道別",
     "outro": "6. 道別 Outro",
@@ -169,9 +169,10 @@ def master_episode(
                 timeline += AudioSegment.silent(duration=380, frame_rate=44100).set_channels(2)
             elif current_section is not None:
                 timeline += AudioSegment.silent(duration=520, frame_rate=44100).set_channels(2)
+            custom_titles = script_data.get("section_titles", {})
             chapters.append({
                 "section": section,
-                "title": SECTION_TITLES.get(section, section),
+                "title": custom_titles.get(section) or SECTION_TITLES.get(section, section),
                 "start_ms": len(timeline),
             })
             current_section = section
