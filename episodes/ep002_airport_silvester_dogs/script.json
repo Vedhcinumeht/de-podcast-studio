@@ -1,0 +1,691 @@
+{
+  "episode_id": "ep002_airport_silvester_dogs",
+  "title": "EP02｜跨年救狗大作戰！慕尼黑機場免費停十二小時躲鞭炮，飯店竟然還有狗狗攝影師？",
+  "subtitle": "Alltagsgespräch München 2026: Stressfreies Silvester für Hunde am Flughafen",
+  "level": "A2 → B1 慢速逐句日常對話",
+  "date": "2026-12-22",
+  "source_urls": [
+    "https://www.munich-airport.de/aktionen-specials-115360",
+    "https://www.abendzeitung-muenchen.de/muenchen/schutz-vor-boellerlaerm-flughafen-muenchen-bietet-an-silvester-zuflucht-fuer-haustiere-art-1178770",
+    "https://www.netz-trends.de/flughafen-muenchen-silvester-hund-parken-2026/"
+  ],
+  "section_titles": {
+    "intro": "1. 開場直擊慕尼黑機場",
+    "story_slow": "2. 狗狗跨年避難所（慢速逐句）",
+    "breakdown": "3. 鞭炮禁令、免費停車與單字對談",
+    "story_normal": "4. 完整回顧（自然清楚語速）",
+    "challenge": "5. 互動問答與道別"
+  },
+  "grammar_focus": {
+    "title": "日常聊天現學現賣的 B1 句型：damit（為了讓⋯⋯）＋ lassen（請人幫你處理）",
+    "points": [
+      {
+        "pattern": "damit + 主詞 + ... + 動詞（句尾）",
+        "explanation_tw": "前後兩件事的主詞不一樣時，用 damit 超自然！講清楚「這樣做是為了讓對方⋯⋯」，記得從句動詞一樣丟到句尾。",
+        "example_de": "Am Flughafen gilt ein Feuerwerksverbot, damit die Hunde keine Angst haben.",
+        "example_tw": "機場實施煙火禁令，為了讓狗狗們不會害怕。"
+      },
+      {
+        "pattern": "動詞原形 + lassen（讓別人／請工作人員幫你做）",
+        "explanation_tw": "在德國辦事超常用！像「讓票卡被消磁驗證」、「去剪頭髮」或「把車送修」，都是用 lassen 把動詞原形放句尾。",
+        "example_de": "Du lässt das Parkticket zusammen mit deinem Hund in der Parkleitzentrale entwerten.",
+        "example_tw": "你要帶著狗狗一起去停車管理中心，請工作人員幫停車券消磁驗證。"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "german": "das Feuerwerksverbot",
+      "gender": "das",
+      "ipa": "/ˈfɔɪ̯ɐvɛʁksfɛɐ̯ˌboːt/",
+      "meaning_tw": "煙火禁令（機場與特定保護區禁止施放煙火）",
+      "example_de": "Auf dem Flughafengelände gilt ein strenges Feuerwerksverbot.",
+      "example_tw": "機場範圍內實施嚴格的煙火禁令。",
+      "anki_clip_name": "vocab_01_feuerwerksverbot"
+    },
+    {
+      "german": "der Böller, die Böller",
+      "gender": "der",
+      "ipa": "/ˈbœlɐ/",
+      "meaning_tw": "鞭炮、爆竹（德國跨年夜街頭超常見、聲音極大）",
+      "example_de": "Viele Hunde haben große Angst vor lauten Böllern.",
+      "example_tw": "很多狗狗非常害怕大聲的鞭炮。",
+      "anki_clip_name": "vocab_02_boeller"
+    },
+    {
+      "german": "der Vierbeiner, die Vierbeiner",
+      "gender": "der",
+      "ipa": "/ˈfiːɐ̯ˌbaɪ̯nɐ/",
+      "meaning_tw": "毛小孩、四條腿的朋友（德國新聞超愛用的可愛代稱）",
+      "example_de": "Die Silvesternacht wird für viele Vierbeiner zu viel Stress.",
+      "example_tw": "跨年夜對很多毛小孩來說壓力太大了。",
+      "anki_clip_name": "vocab_03_vierbeiner"
+    },
+    {
+      "german": "entwerten lassen",
+      "gender": "verb",
+      "ipa": "/ɛntˈveːɐ̯tn̩ ˈlasn̩/",
+      "meaning_tw": "請人打票／驗證銷票（停車券折抵或搭車驗票都用得上）",
+      "example_de": "Du kannst dein Parkticket in der Parkleitzentrale entwerten lassen.",
+      "example_tw": "你可以到停車管理中心請人員驗證你的停車券。",
+      "anki_clip_name": "vocab_04_entwerten_lassen"
+    },
+    {
+      "german": "ausgebucht",
+      "gender": "adj",
+      "ipa": "/ˈaʊ̯sɡəˌbuːxt/",
+      "meaning_tw": "客滿、全數預約額滿（訂房、訂餐廳、預約活動必備）",
+      "example_de": "In Nürnberg ist die Ruhezone für Hunde schon komplett ausgebucht.",
+      "example_tw": "紐倫堡的狗狗安靜專區已經全部額滿了。",
+      "anki_clip_name": "vocab_05_ausgebucht"
+    },
+    {
+      "german": "damit",
+      "gender": "conj",
+      "ipa": "/daˈmɪt/",
+      "meaning_tw": "為了讓⋯⋯、以便（B1 超實用目的連接詞，從句動詞放句尾）",
+      "example_de": "Viele Familien fahren weg, damit ihr Hund ruhig schlafen kann.",
+      "example_tw": "很多家庭會出門避開，讓家裡的狗狗能安心睡覺。",
+      "anki_clip_name": "vocab_06_damit"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s01",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "excited",
+      "text": "哈囉大家好，我是小安！再過九天就要跨年了，你猜德國人跨年最煩惱的是什麼？",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s02",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Hallo zusammen! Ich bin Lukas.",
+      "translation_zh": "大家好！我是 Lukas。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s03",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.78,
+      "text": "An Silvester geht es bei uns auf der Straße leider richtig laut zu.",
+      "translation_zh": "跨年夜我們德國街上可惜真的吵到不行。",
+      "pause_after_ms": 1150
+    },
+    {
+      "id": "s04",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Viele Hundebesitzer fliehen deshalb einfach an den Flughafen — klingt erst mal verrückt, okay?",
+      "translation_zh": "所以很多飼主乾脆直接逃去機場——聽起來一開始有點瘋狂，對吧？",
+      "intonation": [
+        {
+          "match": "okay?",
+          "contour": "(0%,+0%) (50%,+10%) (100%,+28%)"
+        }
+      ],
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s05",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "shocked",
+      "text": "真的假的？帶狗狗去機場跨年？而且今天慕尼黑新聞都在講這件事，快說說今年到底有什麼特別方案！",
+      "pause_after_ms": 1050
+    },
+    {
+      "id": "s06",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "An Silvester ist es in deutschen Städten wegen der vielen Raketen und Böller extrem laut.",
+      "translation_zh": "跨年夜因為有很多煙火跟鞭炮，德國城市裡都吵到極點。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s07",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Für Hunde, Katzen und andere Haustiere bedeutet diese Nacht oft großen Stress.",
+      "translation_zh": "對狗狗、貓咪跟其他寵物來說，這一晚常常帶來極大壓力。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s08",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Deshalb lädt der Flughafen München auch dieses Jahr wieder Hundebesitzer und ihre Vierbeiner ein.",
+      "translation_zh": "所以慕尼黑機場今年也再次邀請飼主和他們的毛小孩。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s09",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Auf dem ganzen Flughafengelände gilt ein strenges Feuerwerksverbot, damit die Tiere eine ruhige Nacht haben.",
+      "translation_zh": "整個機場範圍都實施嚴格的煙火禁令，為了讓動物們能度過安靜的一晚。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s10",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Die Familien dürfen sich mit ihren Hunden in den öffentlichen Bereichen der Terminals aufhalten.",
+      "translation_zh": "這些家庭可以帶著狗狗停留在航廈的公共開放區域。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s11",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Und besonders praktisch: Wer am einunddreißigsten Dezember mit dem Auto kommt, parkt im Parkhaus P zwanzig bis zu zwölf Stunden kostenlos.",
+      "tts_text": "Und besonders praktisch: Wer am einunddreißigsten Dezember mit dem Auto kommt, parkt im Parkhaus Pe zwanzig bis zu zwölf Stunden kostenlos.",
+      "translation_zh": "而且超貼心：只要十二月三十一日開車來，就能在二十號停車場免費停最多十二小時。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s12",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Man zieht zuerst ein Parkticket und lässt es danach zusammen mit dem Hund in der Parkleitzentrale entwerten.",
+      "translation_zh": "你先抽一張停車券，接著帶著狗狗一起到停車管理中心請人員驗證消磁。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s13",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Bei der Ausfahrt steckt man das Ticket einfach an der Schranke ein und fährt ohne Gebühr hinaus.",
+      "translation_zh": "離開時只要在柵欄機插入票券，就能直接免費開出去。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s14",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Die meisten Geschäfte schließen an Silvester allerdings schon um siebzehn Uhr.",
+      "translation_zh": "不過大多數商店在跨年夜下午五點就打烊了。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s15",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Wer später ankommt, sollte deshalb unbedingt eigenes Wasser für seinen Hund mitbringen.",
+      "translation_zh": "因此比較晚到的人，一定要記得自己帶水給狗狗喝。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s16",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_ironic",
+      "rate": 0.74,
+      "text": "Übrigens sind solche Angebote total beliebt: In Nürnberg ist die Ruhezone für Hunde schon ausgebucht.",
+      "translation_zh": "順帶一提，這種活動超搶手：紐倫堡的狗狗安靜專區已經全部額滿了。",
+      "pause_after_ms": 1350
+    },
+    {
+      "id": "s17",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "curious",
+      "text": "哇，機場居然會為了狗狗免費開放十二小時停車！在台灣通常只有台北一零一這種官方煙火，德國是連路邊都在放鞭炮嗎？",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s18a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Ja, genau das ist der Unterschied!",
+      "translation_zh": "對，差別就在這裡！",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s18b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.76,
+      "text": "Bei uns kaufen viele Leute Ende Dezember im Supermarkt eigene Raketen und Böller.",
+      "translation_zh": "在我們這邊，很多人十二月底會在超市自己買煙火跟鞭炮。",
+      "pause_after_ms": 1150
+    },
+    {
+      "id": "s18c",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.76,
+      "text": "Um Mitternacht knallt es dann wirklich an jeder Straßenecke!",
+      "translation_zh": "到了半夜，真的是每個街角都在砰砰作響！",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s19",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "難怪毛小孩會嚇到發抖！我們先把「鞭炮」這個德國跨年必聽單字記下來：",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s20",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "der Böller, die Böller.",
+      "translation_zh": "鞭炮、爆竹（單數 / 複數）",
+      "shadowing_hint": true,
+      "pause_after_ms": 2400,
+      "anki_clip_name": "vocab_02_boeller"
+    },
+    {
+      "id": "s21",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "那「煙火禁令」聽起來超長一串，其實拆開就是「煙火」加「禁止」，非常好懂：",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s22",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "das Feuerwerksverbot. Am Flughafen gilt ein Feuerwerksverbot.",
+      "translation_zh": "煙火禁令。機場實施煙火禁令。",
+      "shadowing_hint": true,
+      "pause_after_ms": 3400,
+      "anki_clip_name": "vocab_01_feuerwerksverbot"
+    },
+    {
+      "id": "s23",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "curious",
+      "text": "還有你剛剛一直用一個很可愛的字稱呼狗狗，聽起來好像在講「四條腿的朋友」？",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s24a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.77,
+      "text": "Stimmt genau! Wir sagen einfach der Vierbeiner.",
+      "translation_zh": "完全沒錯！我們就直接說「四條腿的夥伴」。",
+      "pause_after_ms": 1150
+    },
+    {
+      "id": "s24b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "der Vierbeiner, die Vierbeiner.",
+      "translation_zh": "毛小孩、四條腿的朋友（單數 / 複數）",
+      "shadowing_hint": true,
+      "pause_after_ms": 2600,
+      "anki_clip_name": "vocab_03_vierbeiner"
+    },
+    {
+      "id": "s25",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "aside",
+      "text": "好可愛的講法！對了，免費停車要帶狗狗去管理中心給工作人員驗證票券，這裡的動詞片語超級實用：",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s26",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "entwerten lassen. Ich lasse das Parkticket entwerten.",
+      "translation_zh": "請人驗證票券。我請工作人員幫停車券驗證消磁。",
+      "shadowing_hint": true,
+      "pause_after_ms": 3400,
+      "anki_clip_name": "vocab_04_entwerten_lassen"
+    },
+    {
+      "id": "s27",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "shocked",
+      "text": "真的要特別提醒大家要帶狗去給人員看！不過聽說機場旁還有飯店辦狗狗跨年晚宴，真的假的？",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s28a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Kein Scherz! Im Hotel direkt am Flughafen gibt es ein Gala-Dinner für zweihundertneunundvierzig Euro pro Person.",
+      "translation_zh": "不是開玩笑！機場旁邊的飯店有舉辦跨年晚宴，每人兩百四十九歐元。",
+      "pause_after_ms": 1150
+    },
+    {
+      "id": "s28b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_amazed",
+      "rate": 0.76,
+      "text": "Und Hunde dürfen mitkommen — es gibt dort sogar einen professionellen Hundefotografen!",
+      "translation_zh": "而且狗狗可以一起來——現場甚至有專業的狗狗攝影師！",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s29",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "excited",
+      "text": "居然還有專屬攝影師，狗狗過得比我們還高級！不過紐倫堡機場的安靜專區已經全部額滿，這個形容詞超好用：",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s30",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "ausgebucht. Die Ruhezone ist schon ausgebucht.",
+      "translation_zh": "額滿。安靜專區已經客滿了。",
+      "shadowing_hint": true,
+      "pause_after_ms": 3000,
+      "anki_clip_name": "vocab_05_ausgebucht"
+    },
+    {
+      "id": "s31",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "還有今天我們一定要練的連接詞「為了讓⋯⋯」，後面一樣記得把動詞放到句尾：",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s32",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "damit. Wir bringen Wasser mit, damit der Hund trinken kann.",
+      "translation_zh": "為了讓⋯⋯。我們自己帶水，好讓狗狗有水喝。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4200,
+      "anki_clip_name": "vocab_06_damit"
+    },
+    {
+      "id": "s33",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "太貼心了！最後再提醒一次，下午五點後商店大多關門，帶水真的很重要。",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s34",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.77,
+      "text": "Genau — also bitte das Wasser für euren Hund nicht vergessen, okay?",
+      "translation_zh": "沒錯——所以請千萬別忘記幫狗狗帶水，好嗎？",
+      "intonation": [
+        {
+          "match": "okay?",
+          "contour": "(0%,+0%) (50%,+10%) (100%,+28%)"
+        }
+      ],
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s35",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "An Silvester ist es in deutschen Städten wegen der vielen Raketen und Böller extrem laut.",
+      "translation_zh": "（回顧）跨年夜因為有很多煙火跟鞭炮，德國城市裡都吵到極點。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s36",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Für Hunde, Katzen und andere Haustiere bedeutet diese Nacht oft großen Stress.",
+      "translation_zh": "（回顧）對狗狗、貓咪跟其他寵物來說，這一晚常常帶來極大壓力。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s37",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_amazed",
+      "rate": 0.84,
+      "text": "Deshalb lädt der Flughafen München auch dieses Jahr wieder Hundebesitzer und ihre Vierbeiner ein.",
+      "translation_zh": "（回顧）所以慕尼黑機場今年也再次邀請飼主和他們的毛小孩。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s38",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Auf dem ganzen Flughafengelände gilt ein strenges Feuerwerksverbot, damit die Tiere eine ruhige Nacht haben.",
+      "translation_zh": "（回顧）整個機場範圍都實施嚴格的煙火禁令，為了讓動物們能度過安靜的一晚。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s39",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Die Familien dürfen sich mit ihren Hunden in den öffentlichen Bereichen der Terminals aufhalten.",
+      "translation_zh": "（回顧）這些家庭可以帶著狗狗停留在航廈的公共開放區域。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s40",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_amazed",
+      "rate": 0.84,
+      "text": "Und besonders praktisch: Wer am einunddreißigsten Dezember mit dem Auto kommt, parkt im Parkhaus P zwanzig bis zu zwölf Stunden kostenlos.",
+      "tts_text": "Und besonders praktisch: Wer am einunddreißigsten Dezember mit dem Auto kommt, parkt im Parkhaus Pe zwanzig bis zu zwölf Stunden kostenlos.",
+      "translation_zh": "（回顧）而且超貼心：只要十二月三十一日開車來，就能在二十號停車場免費停最多十二小時。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s41",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Man zieht zuerst ein Parkticket und lässt es danach zusammen mit dem Hund in der Parkleitzentrale entwerten.",
+      "translation_zh": "（回顧）你先抽一張停車券，接著帶著狗狗一起到停車管理中心請人員驗證消磁。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s42",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Bei der Ausfahrt steckt man das Ticket einfach an der Schranke ein und fährt ohne Gebühr hinaus.",
+      "translation_zh": "（回顧）離開時只要在柵欄機插入票券，就能直接免費開出去。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s43",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Die meisten Geschäfte schließen an Silvester allerdings schon um siebzehn Uhr.",
+      "translation_zh": "（回顧）不過大多數商店在跨年夜下午五點就打烊了。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s44",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Wer später ankommt, sollte deshalb unbedingt eigenes Wasser für seinen Hund mitbringen.",
+      "translation_zh": "（回顧）因此比較晚到的人，一定要記得自己帶水給狗狗喝。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s45",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.84,
+      "text": "Übrigens sind solche Angebote total beliebt: In Nürnberg ist die Ruhezone für Hunde schon ausgebucht.",
+      "translation_zh": "（回顧）順帶一提，這種活動超搶手：紐倫堡的狗狗安靜專區已經全部額滿了。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s46",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "curious",
+      "rate": 0.78,
+      "text": "Was meinst du: Sollte man private Böller an Silvester ganz verbieten, damit Tiere und Umwelt geschützt werden?",
+      "translation_zh": "你覺得呢：是不是應該全面禁止跨年私人施放鞭炮，來保護動物跟環境？",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s47a",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Ich finde die Idee mit dem Flughafen ehrlich gesagt richtig stark.",
+      "translation_zh": "老實說，我覺得機場這個點子真的很棒。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s47b",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Ein zentrales Feuerwerk reicht mir völlig, damit alle Vierbeiner entspannt ins neue Jahr starten können.",
+      "translation_zh": "對我來說有一場集中施放的煙火就非常夠了，這樣所有毛小孩都能放鬆地迎接新年。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s48",
+      "section": "challenge",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "說得真好！今天先聊到這裡，祝大家和毛小孩都能平平安安過新年，我們下集見！",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s49",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.80,
+      "text": "Kommt alle gut ins neue Jahr und bis zum nächsten Mal! Tschüss!",
+      "translation_zh": "祝大家順利迎接新年，我們下次見！掰掰！",
+      "pause_after_ms": 300
+    }
+  ]
+}

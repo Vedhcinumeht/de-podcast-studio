@@ -485,11 +485,14 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 
 def build_player_html(manifest_path: Path, out_html: Path, audition_dir: Path | None = None) -> Path:
     manifest: dict[str, Any] = json.loads(manifest_path.read_text(encoding="utf-8"))
-    mp3_bytes = Path(manifest["mp3_path"]).read_bytes()
+    mp3_path = Path(manifest["mp3_path"])
+    if not mp3_path.exists():
+        mp3_path = manifest_path.parent / mp3_path.name
+    mp3_bytes = mp3_path.read_bytes()
     mp3_b64 = base64.b64encode(mp3_bytes).decode("ascii")
 
     vocab_clips: dict[str, str] = {}
-    clips_dir = Path(manifest["mp3_path"]).parent / "vocab_clips"
+    clips_dir = mp3_path.parent / "vocab_clips"
     if clips_dir.exists():
         for f in sorted(clips_dir.glob("*.mp3")):
             vocab_clips[f.stem] = base64.b64encode(f.read_bytes()).decode("ascii")
@@ -515,8 +518,12 @@ def build_player_html(manifest_path: Path, out_html: Path, audition_dir: Path | 
             })
 
     anki_text = ""
-    if manifest.get("anki_tsv_path") and Path(manifest["anki_tsv_path"]).exists():
-        anki_text = Path(manifest["anki_tsv_path"]).read_text(encoding="utf-8")
+    if manifest.get("anki_tsv_path"):
+        anki_path = Path(manifest["anki_tsv_path"])
+        if not anki_path.exists():
+            anki_path = manifest_path.parent / anki_path.name
+        if anki_path.exists():
+            anki_text = anki_path.read_text(encoding="utf-8")
 
     html = (
         HTML_TEMPLATE
