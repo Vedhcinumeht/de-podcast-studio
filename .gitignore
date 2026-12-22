@@ -1,0 +1,10 @@
+# Local caches & temporary mastering artifacts
+.cache/
+audition/
+**/audit_slices/
+**/qa_slices/
+**/*_raw.wav
+__pycache__/
+*.pyc
+.DS_Store
+config/azure_voices_eastus.json

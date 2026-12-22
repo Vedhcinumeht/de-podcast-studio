@@ -1,0 +1,150 @@
+# Pronunciation & Localization Guardrails for A2->B1 Taiwanese German Podcast Framework
+
+# 1. German Text Normalization Rules (applied ONLY to lang == "de-DE" before TTS)
+# Deterministic expansion prevents TTS from misreading abbreviations, symbols, or English-like tokens.
+german_replacements:
+  # Common German abbreviations
+  "z. B.": "zum Beispiel"
+  "z.B.": "zum Beispiel"
+  "bzw.": "beziehungsweise"
+  "ca.": "circa"
+  "usw.": "und so weiter"
+  "d. h.": "das heißt"
+  "d.h.": "das heißt"
+  "u. a.": "unter anderem"
+  "Mio.": "Millionen"
+  "Mrd.": "Milliarden"
+  "Std.": "Stunden"
+  "Min.": "Minuten"
+  "Nr.": "Nummer"
+  "Str.": "Straße"
+  "OB": "Oberbürgermeister"
+  # Symbols & currency
+  "€": "Euro"
+  "%": "Prozent"
+  "&": "und"
+  # Acronyms & loanwords often misread as English or awkward spelling
+  # Note: When SSML <phoneme> is unavailable (e.g. edge-tts), phonetic German respelling
+  # or hyphenated German forms guide the de-DE neural voice reliably.
+  "LED-Lichter": "LED-Lichter"
+  "LED-Lichtern": "LED-Lichtern"
+  "MVG": "Em-Vau-Ge"
+  "EU": "EU"
+  "KI": "Ka-I"
+  "WLAN": "WLAN"
+  "S-Bahn": "S-Bahn"
+  "U-Bahn": "U-Bahn"
+  "HBO Max": "Ha-Be-Oh Max"
+  # Bavarian / Munich specific terms that standard German TTS may stumble on
+  "Weinstubn": "Weinstuben"
+  "Standln": "Standeln"
+  "Standl": "Standel"
+  "Kripperlmarkt": "Kripperl-Markt"
+
+# 2. German IPA Phoneme Overrides (used when Azure Speech / Google Neural2 SSML is enabled)
+german_ipa:
+  "LED": "ɛlʔeːˈdeː"
+  "EU": "eːˈʔuː"
+  "KI": "kaːˈʔiː"
+  "MVG": "ɛmfaʊ̯ˈɡeː"
+  "WLAN": "ˈveːlaːn"
+  "Chef": "ʃɛf"
+  "Chance": "ˈʃɑ̃ːsə"
+  "Taipeh": "taɪ̯ˈpeː"
+  "Christkindlmarkt": "ˈkʁɪstkɪndl̩ˌmaʁkt"
+  "Glühwein": "ˈɡlyːvaɪ̯n"
+  "Marienplatz": "maˈʁiːənˌplats"
+  "Krampuslauf": "ˈkʁampʊsˌlaʊ̯f"
+
+# 3. Taiwan Traditional Chinese Localization Guardrails (applied to lang == "zh-TW")
+# Blocks Mainland Chinese phrasing and enforces natural Taiwanese vocabulary.
+taiwan_forbidden_terms:
+  "信息": "資訊"
+  "质量": "品質"
+  "質量": "品質"
+  "软件": "軟體"
+  "軟體程序": "軟體程式"
+  "视频": "影片"
+  "視頻": "影片"
+  "公交": "公車"
+  "打车": "搭計程車"
+  "打車": "搭計程車"
+  "地铁": "捷運／地鐵"
+  "水平": "程度"
+  "项目": "專案"
+  "項目": "專案"
+  "博客": "部落格"
+  "播客": "Podcast"
+  "网络": "網路"
+  "網絡": "網路"
+  "土豆": "馬鈴薯"
+  "西红柿": "番茄"
+  "早上好": "早安"
+  "晚上好": "晚安"
+  "屏幕": "螢幕"
+  "激光": "雷射"
+  "人工智能": "人工智慧"
+  "可持续发展": "永續發展"
+  "可持續發展": "永續發展"
+  "通货膨胀": "通貨膨脹"
+  "通貨膨脹": "通膨"
+  "小伙伴": "夥伴／朋友"
+  "小夥伴": "夥伴／朋友"
+  "干货": "乾貨／重點整理"
+  "乾貨": "重點整理"
+  "地道": "道地"
+
+# 4. Verified German acronyms (empirically audited on de-DE-ChristophNeural)
+de_verified_acronyms:
+  - "LED"
+  - "EU"
+  - "WLAN"
+  - "ICE"
+  - "DB"
+
+# 5. Allowed Latin tokens inside zh-TW host lines (strictly controlled!)
+# Anything outside this allowlist inside a zh-TW segment triggers a Linter ERROR
+# so German words are NEVER spoken by the zh-TW voice.
+zh_tw_allowed_latin:
+  - "A1"
+  - "A2"
+  - "B1"
+  - "B2"
+  - "C1"
+  - "Podcast"
+  - "LED"
+  - "Anki"
+  - "Lukas"
+  - "V2"
+  - "i+1"
+  - "Easy"
+  - "German"
+
+# 6. Spoken substitutions for zh-TW TTS (empirically verified via audio audit!)
+zh_tw_spoken_overrides:
+  "A1": "A一"
+  "A2": "A二"
+  "B1": "B一"
+  "B2": "B二"
+  "C1": "C一"
+  "C2": "C二"
+  "V2": "V二"
+  "LED": "L-E-D"
+  "Anki 閃卡": "單字閃卡"
+  "Anki": "單字"
+  "Podcast": "Podcast"
+
+# 7. Chinese polyphone spoken disambiguation (applied ONLY to TTS text; display stays 100% accurate!)
+# Needed because Dragon LLM / neural zh-TW engines do not accept <phoneme> tags and often misread 還(huán) as hái.
+zh_tw_polyphone_overrides:
+  "還杯子": "環杯子"
+  "把杯子還": "把杯子環"
+  "還回去": "環回去"
+  "還給": "環給"
+  "還錢": "環錢"
+  "退還": "退環"
+  "歸還": "歸環"
+  "還書": "環書"
+
+
+

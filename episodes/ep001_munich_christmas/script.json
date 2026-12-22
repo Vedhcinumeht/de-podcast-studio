@@ -1,0 +1,720 @@
+{
+  "episode_id": "ep001_munich_christmas",
+  "title": "EP01｜慕尼黑聖誕市集實況：七歐熱紅酒、杯子押金跟排到崩潰的哈利波特市集！",
+  "subtitle": "Alltagsgespräch München 2026: Glühweinpreise, Tassenpfand & Christkindlmarkt",
+  "level": "A2 → B1 慢速逐句日常對話",
+  "date": "2026-12-22",
+  "source_urls": [
+    "https://www.christkindlmarkt-muenchen.de/aktuelles",
+    "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
+    "https://www.abendzeitung-muenchen.de/muenchen/mehr-als-nur-harry-potter-hype-diese-weihnachtsmaerkte-hat-muenchen-zu-bieten-art-938309"
+  ],
+  "grammar_focus": {
+    "title": "日常聊天現學現賣的 B1 句型：obwohl（雖然吐槽用）＋ 被動語態（聊新聞超順）",
+    "points": [
+      {
+        "pattern": "obwohl + 主詞 + ... + 動詞（句尾）, 動詞 + 主詞 ...",
+        "explanation_tw": "平常跟德國朋友聊天超好用！先吐槽一個缺點（「雖然很冷／雖然變貴了」），逗號後馬上接動詞講出你的真實想法。",
+        "example_de": "Obwohl es echt teuer geworden ist, gehen wir am Ende doch wieder hin.",
+        "example_tw": "雖然真的變貴了，但我們最後還是又跑去了。"
+      },
+      {
+        "pattern": "wird / wurde + ... + Partizip II（現在／過去被動）",
+        "explanation_tw": "聊天轉述「誰得獎了、哪裡被裝飾得很美」時超自然，不用硬想主詞是誰！",
+        "example_de": "Die Münchner Weinstuben wurden diese Woche als schönster Stand ausgezeichnet.",
+        "example_tw": "慕尼黑酒館這週獲選為最美攤位。"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "german": "der Christkindlmarkt, die Christkindlmärkte",
+      "gender": "der",
+      "ipa": "/ˈkʁɪstkɪndl̩ˌmaʁkt/",
+      "meaning_tw": "聖誕市集（慕尼黑與巴伐利亞道地講法）",
+      "example_de": "Kommst du heute Abend mit auf den Christkindlmarkt?",
+      "example_tw": "你今天晚上要不要一起去逛聖誕市集？",
+      "anki_clip_name": "vocab_01_christkindlmarkt"
+    },
+    {
+      "german": "das Tassenpfand",
+      "gender": "das",
+      "ipa": "/ˈtasn̩ˌpfant/",
+      "meaning_tw": "杯子押金（像台灣的循環杯押金，還杯退錢）",
+      "example_de": "Ich möchte die Tasse zurückgeben, bitte.",
+      "example_tw": "不好意思，我要退還這個杯子。（現場必備！）",
+      "anki_clip_name": "vocab_03_tassenpfand"
+    },
+    {
+      "german": "auszeichnen (wurde ausgezeichnet)",
+      "gender": "verb",
+      "ipa": "/ˈaʊ̯sˌtsaɪ̯çnən/",
+      "meaning_tw": "獲獎、被頒獎表揚",
+      "example_de": "Zwei Stände wurden diese Woche ausgezeichnet.",
+      "example_tw": "這週有兩個攤位獲獎表揚。",
+      "anki_clip_name": "vocab_04_auszeichnen"
+    },
+    {
+      "german": "der Besucherandrang",
+      "gender": "der",
+      "ipa": "/bəˈzuːxɐˌʔandʁaŋ/",
+      "meaning_tw": "爆滿人潮、蜂擁而至的人海",
+      "example_de": "Am Wochenende gab es einen riesigen Besucherandrang.",
+      "example_tw": "週末現場湧入了超級誇張的人潮。",
+      "anki_clip_name": "vocab_05_besucherandrang"
+    },
+    {
+      "german": "ehrlich gesagt",
+      "gender": "phrase",
+      "ipa": "/ˈeːɐ̯lɪç ɡəˈzaːkt/",
+      "meaning_tw": "老實說（日常聊天超高頻口語連接詞！）",
+      "example_de": "Ehrlich gesagt finde ich sieben Euro ganz schön teuer.",
+      "example_tw": "老實說，我覺得七歐元真的蠻貴的。",
+      "anki_clip_name": "vocab_02_ehrlich_gesagt"
+    },
+    {
+      "german": "obwohl",
+      "gender": "conj",
+      "ipa": "/ɔpˈvoːl/",
+      "meaning_tw": "雖然、儘管（B1 必殺連接詞，從句動詞丟句尾）",
+      "example_de": "Obwohl es eiskalt ist, bleibe ich gerne noch ein bisschen.",
+      "example_tw": "雖然冷到爆，但我還是想再多待一下。",
+      "anki_clip_name": "vocab_06_obwohl"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s01",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "excited",
+      "text": "哈囉大家好，我是小安！今天我們要聊的是慕尼黑的聖誕市集。",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s02",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Hallo zusammen! Ich bin Lukas.",
+      "translation_zh": "大家好！我是 Lukas。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s03",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.78,
+      "text": "Ich komme gerade direkt vom Marienplatz.",
+      "translation_zh": "我剛剛才直接從瑪麗亞廣場回來。",
+      "pause_after_ms": 1150
+    },
+    {
+      "id": "s04",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.78,
+      "text": "Meine Hände sind noch total eiskalt!",
+      "translation_zh": "我的手現在還冰到不行！",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s05",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "curious",
+      "text": "哇，你剛剛真的跑去逛慕尼黑聖誕市集嗎？聽說今年新聞超多，快跟我們說說現場到底有多熱鬧！",
+      "pause_after_ms": 1050
+    },
+
+    {
+      "id": "s06",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Gestern Abend war ich mit ein paar Freunden auf dem Münchner Christkindlmarkt am Marienplatz.",
+      "translation_zh": "昨天晚上我跟幾個朋友去了瑪麗亞廣場的慕尼黑聖誕市集。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s07",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Noch bis zum vierundzwanzigsten Dezember stehen dort einhundertachtunddreißig Stände.",
+      "translation_zh": "一直到十二月二十四日，那裡都有一百三十八個攤位。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s08",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Der riesige Christbaum in der Mitte ist wirklich beeindruckend.",
+      "translation_zh": "正中間那棵超大聖誕樹真的讓人超震撼。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s09",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Er ist zweiundzwanzig Meter hoch und wird mit mehr als dreitausend LED-Lichtern geschmückt.",
+      "translation_zh": "它有二十二公尺高，上面掛著超過三千盞 LED 燈。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s10",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Diese Woche hat eine Jury den schönsten Stand gewählt.",
+      "translation_zh": "這週評審團選出了最美的攤位。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s11",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Die Münchner Weinstuben und eine Bäckerei wurden für ihre liebevolle Dekoration ausgezeichnet.",
+      "translation_zh": "慕尼黑酒館和一間烘焙坊因為用心的裝飾獲獎表揚。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s12",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_ironic",
+      "rate": 0.74,
+      "text": "Ehrlich gesagt war ich bei den Preisen aber kurz geschockt.",
+      "translation_zh": "不過老實說，看到價錢我真的嚇了一跳。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s13",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_ironic",
+      "rate": 0.74,
+      "text": "Für eine Tasse Glühwein zahlt man dieses Jahr oft sechs bis sieben Euro — plus fünf Euro Tassenpfand!",
+      "translation_zh": "今年一杯熱紅酒常常要付六到七歐元——還要再加五歐元杯子押金！",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s14",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Trotzdem war es überall brechend voll.",
+      "translation_zh": "儘管如此，到處都擠得水洩不通。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s15",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Allein beim Krampuslauf am dreizehnten Dezember kamen rund sechzigtausend Leute in die Innenstadt.",
+      "translation_zh": "光是十二月十三日的坎卜斯遊行，就有大約六萬人擠進市中心。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s16",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Und obwohl der neue Harry-Potter-Weihnachtsmarkt für riesigen Besucherandrang sorgte, finden die meisten Münchner am Ende doch den klassischen Markt am gemütlichsten.",
+      "translation_zh": "而且雖然新開的哈利波特聖誕市集帶來了超級龐大的人潮，但大多數慕尼黑人最後還是覺得經典傳統市集最溫馨舒服。",
+      "pause_after_ms": 1350
+    },
+
+    {
+      "id": "s17a",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "shocked",
+      "text": "等等、等一下！Lukas，你剛才說一杯熱紅酒要七歐元，還要再多收五歐元嗎？換算台幣快四百塊了，也太誇張了吧！",
+      "pause_after_ms": 1050
+    },
+    {
+      "id": "s18a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Haha, nein, keine Panik!",
+      "translation_zh": "哈哈不是啦，別慌！",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s18b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.76,
+      "text": "Die fünf Euro sind nur das Tassenpfand.",
+      "translation_zh": "那五歐元只是杯子押金。",
+      "pause_after_ms": 1150
+    },
+    {
+      "id": "s18c",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.76,
+      "text": "Wenn du die Tasse zurückgibst, bekommst du dein Geld sofort wieder.",
+      "translation_zh": "只要你把杯子還回去，錢就會馬上退給你。",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s19",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "喔！嚇死我了！原來就跟台灣的循環杯押金一樣。這個字去德國逛市集一定要認得：",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s20",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "das Tassenpfand.",
+      "translation_zh": "杯子押金",
+      "shadowing_hint": true,
+      "pause_after_ms": 2500,
+      "anki_clip_name": "vocab_03_tassenpfand"
+    },
+    {
+      "id": "s21",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "curious",
+      "text": "那喝完要還杯子拿回押金的時候，現場該怎麼跟店員講最自然？",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s22a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Ganz einfach!",
+      "translation_zh": "超簡單！",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s22b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.75,
+      "text": "Ich möchte die Tasse zurückgeben, bitte.",
+      "translation_zh": "不好意思，我要還杯子。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4000
+    },
+    {
+      "id": "s23",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "aside",
+      "text": "這句超實用！還有剛剛你說「老實說我嚇到了」，德國人聊天超愛用「老實說」當開頭：",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s24",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Ehrlich gesagt finde ich das ziemlich teuer.",
+      "translation_zh": "老實說，我覺得這還蠻貴的。",
+      "shadowing_hint": true,
+      "pause_after_ms": 3800,
+      "anki_clip_name": "vocab_02_ehrlich_gesagt"
+    },
+    {
+      "id": "s25",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "curious",
+      "text": "對了，課本上教的聖誕市集，為什麼你們慕尼黑人都習慣用另一個聽起來很可愛的名字？",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s26a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.77,
+      "text": "In Bayern und Österreich sagen wir fast immer Christkindlmarkt.",
+      "translation_zh": "在巴伐利亞跟奧地利，我們幾乎都叫它 Christkindlmarkt。",
+      "pause_after_ms": 1150
+    },
+    {
+      "id": "s26b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.77,
+      "text": "Das klingt für uns einfach viel wärmer und traditioneller.",
+      "translation_zh": "對我們來說聽起來就是比較溫暖、有傳統味。",
+      "pause_after_ms": 1150
+    },
+    {
+      "id": "s27",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "der Christkindlmarkt, die Christkindlmärkte.",
+      "translation_zh": "聖誕市集（單數 / 複數）",
+      "shadowing_hint": true,
+      "pause_after_ms": 3000,
+      "anki_clip_name": "vocab_01_christkindlmarkt"
+    },
+    {
+      "id": "s28",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "剛剛還提到聖誕樹被掛滿三千盞 LED 燈，以及兩個攤位獲獎表揚，這裡用的是聊新聞超常見的被動語態。",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s29",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "auszeichnen. Zwei Stände wurden ausgezeichnet.",
+      "translation_zh": "表揚、授獎。兩個攤位獲獎了。",
+      "shadowing_hint": true,
+      "pause_after_ms": 3200,
+      "anki_clip_name": "vocab_04_auszeichnen"
+    },
+    {
+      "id": "s30",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "curious",
+      "text": "那十二月初爆紅的哈利波特聖誕市集，現場真的擠到那麼誇張嗎？",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s31a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "shocked",
+      "rate": 0.78,
+      "text": "Oh Mann, total!",
+      "translation_zh": "天啊，超誇張！",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s31b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.76,
+      "text": "Auf der Praterinsel gab es einen riesigen Besucherandrang.",
+      "translation_zh": "普拉特島上湧入了超級誇張的人潮。",
+      "pause_after_ms": 1150
+    },
+    {
+      "id": "s31c",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.76,
+      "text": "Die Leute standen echt stundenlang in der Kälte!",
+      "translation_zh": "大家真的在寒風裡排了好幾個小時！",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s32",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "光聽就冷到發抖！「爆滿人潮」就是「訪客」加上「湧入」拼出來的：",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s33",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "der Besucherandrang. Ein riesiger Besucherandrang.",
+      "translation_zh": "爆滿人潮。超級龐大的人潮。",
+      "shadowing_hint": true,
+      "pause_after_ms": 3200,
+      "anki_clip_name": "vocab_05_besucherandrang"
+    },
+    {
+      "id": "s34",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "最後這個 B1 必備連接詞「雖然」，從句動詞會踢到逗號前面，逗號後面馬上接主句動詞：",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s35",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "obwohl.",
+      "translation_zh": "雖然、儘管",
+      "shadowing_hint": true,
+      "pause_after_ms": 2400,
+      "anki_clip_name": "vocab_06_obwohl"
+    },
+    {
+      "id": "s36",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Obwohl es echt teuer geworden ist, gehen wir am Ende doch wieder hin.",
+      "translation_zh": "雖然真的變貴了，但我們最後還是又跑去了。（注意 ist, gehen 兩個動詞碰頭！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 4800
+    },
+
+    {
+      "id": "s37",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Gestern Abend war ich mit ein paar Freunden auf dem Münchner Christkindlmarkt am Marienplatz.",
+      "translation_zh": "（回顧）昨天晚上我跟幾個朋友去了瑪麗亞廣場的慕尼黑聖誕市集。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s38",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Noch bis zum vierundzwanzigsten Dezember stehen dort einhundertachtunddreißig Stände.",
+      "translation_zh": "（回顧）一直到十二月二十四日，那裡都有一百三十八個攤位。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s39",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_amazed",
+      "rate": 0.84,
+      "text": "Der riesige Christbaum in der Mitte ist wirklich beeindruckend.",
+      "translation_zh": "（回顧）正中間那棵超大聖誕樹真的讓人超震撼。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s40",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_amazed",
+      "rate": 0.84,
+      "text": "Er ist zweiundzwanzig Meter hoch und wird mit mehr als dreitausend LED-Lichtern geschmückt.",
+      "translation_zh": "（回顧）它有二十二公尺高，上面掛著超過三千盞 LED 燈。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s41",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Diese Woche hat eine Jury den schönsten Stand gewählt.",
+      "translation_zh": "（回顧）這週評審團選出了最美的攤位。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s42",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_amazed",
+      "rate": 0.84,
+      "text": "Die Münchner Weinstuben und eine Bäckerei wurden für ihre liebevolle Dekoration ausgezeichnet.",
+      "translation_zh": "（回顧）慕尼黑酒館和一間烘焙坊因為用心的裝飾獲獎表揚。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s43",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.84,
+      "text": "Ehrlich gesagt war ich bei den Preisen aber kurz geschockt.",
+      "translation_zh": "（回顧）不過老實說，看到價錢我真的嚇了一跳。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s44",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.84,
+      "text": "Für eine Tasse Glühwein zahlt man dieses Jahr oft sechs bis sieben Euro — plus fünf Euro Tassenpfand!",
+      "translation_zh": "（回顧）今年一杯熱紅酒常常要付六到七歐元——還要再加五歐元杯子押金！",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s45",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Trotzdem war es überall brechend voll.",
+      "translation_zh": "（回顧）儘管如此，到處都擠得水洩不通。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s46",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Allein beim Krampuslauf am dreizehnten Dezember kamen rund sechzigtausend Leute in die Innenstadt.",
+      "translation_zh": "（回顧）光是十二月十三日的坎卜斯遊行，就有大約六萬人擠進市中心。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s47",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Und obwohl der neue Harry-Potter-Weihnachtsmarkt für riesigen Besucherandrang sorgte, finden die meisten Münchner am Ende doch den klassischen Markt am gemütlichsten.",
+      "translation_zh": "（回顧）而且雖然新開的哈利波特聖誕市集帶來了超級龐大的人潮，但大多數慕尼黑人最後還是覺得經典傳統市集最溫馨舒服。",
+      "pause_after_ms": 1250
+    },
+
+    {
+      "id": "s48",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "curious",
+      "rate": 0.78,
+      "text": "Mal ehrlich: Wenn du jetzt hier in München wärst, würdest du bei der Kälte trotzdem auf den Christkindlmarkt gehen?",
+      "translation_zh": "老實說：如果你現在人在慕尼黑，這麼冷的天氣你還是會去逛聖誕市集嗎？",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s49a",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Also ich auf jeden Fall!",
+      "translation_zh": "我的話絕對會去！",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s49b",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Obwohl es total kalt ist und der Glühwein echt teuer geworden ist, mag ich diese gemütliche Stimmung einfach zu sehr.",
+      "translation_zh": "雖然超冷而且熱紅酒真的變貴了，但我實在太喜歡這種溫馨的氣氛了。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s50",
+      "section": "challenge",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "好啦，今天就先聊到這邊，我們下集見！",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s51",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.80,
+      "text": "Frohe Weihnachten euch allen und bis zum nächsten Mal! Tschüss!",
+      "translation_zh": "祝大家聖誕快樂，我們下次見！掰掰！",
+      "pause_after_ms": 300
+    }
+  ]
+}

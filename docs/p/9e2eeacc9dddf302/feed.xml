@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>小安 &amp; Lukas｜日常德文 A2→B1</title>
+    <link>https://vedhcinumeht.github.io/de-podcast-studio</link>
+    <atom:link href="https://vedhcinumeht.github.io/de-podcast-studio/p/9e2eeacc9dddf302/feed.xml" rel="self" type="application/rss+xml" />
+    <language>zh-tw</language>
+    <description>專為台灣繁體中文母語者設計的 A2→B1 德文學習 Podcast。台灣主持人小安與德國母語搭檔 Lukas 透過真實德國日常與時事對談，以慢速清晰德文搭配每句一秒思考留白，無痛聽懂德國生活。</description>
+    <lastBuildDate>Tue, 22 Dec 2026 12:53:19 +0000</lastBuildDate>
+    <itunes:author>小安 &amp; Lukas</itunes:author>
+    <itunes:subtitle>給台灣人的慢速逐句德國時事 Podcast</itunes:subtitle>
+    <itunes:summary>專為台灣繁體中文母語者設計的 A2→B1 德文學習 Podcast。台灣主持人小安與德國母語搭檔 Lukas 透過真實德國日常與時事對談，以慢速清晰德文搭配每句一秒思考留白，無痛聽懂德國生活。</itunes:summary>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:block>yes</itunes:block>
+    <itunes:type>episodic</itunes:type>
+    <itunes:image href="https://vedhcinumeht.github.io/de-podcast-studio/p/9e2eeacc9dddf302/cover.jpg" />
+    <itunes:category text="Education">
+      <itunes:category text="Language Learning" />
+    </itunes:category>
+    <item>
+      <title>EP01｜慕尼黑聖誕市集實況：七歐熱紅酒、杯子押金跟排到崩潰的哈利波特市集！</title>
+      <guid isPermaLink="false">ep001_munich_christmas-4720712</guid>
+      <pubDate>Tue, 22 Dec 2026 07:00:00 +0000</pubDate>
+      <description>Alltagsgespräch München 2026: Glühweinpreise, Tassenpfand &amp; Christkindlmarkt｜雙語互動逐字稿：https://vedhcinumeht.github.io/de-podcast-studio/p/9e2eeacc9dddf302/episodes/ep001_munich_christmas_player.html</description>
+      <content:encoded><![CDATA[<p><strong>Alltagsgespräch München 2026: Glühweinpreise, Tassenpfand &amp; Christkindlmarkt</strong></p>
+<p>🎧 <a href="https://vedhcinumeht.github.io/de-podcast-studio/p/9e2eeacc9dddf302/episodes/ep001_munich_christmas_player.html">點此開啟本集互動雙語逐字稿／盲聽遮罩／單句循環播放器</a></p>
+<h3>📚 本集 B1 核心單字</h3><ul>
+<li><strong>der Christkindlmarkt, die Christkindlmärkte</strong> — 聖誕市集（慕尼黑與巴伐利亞道地講法）<br/><em>Kommst du heute Abend mit auf den Christkindlmarkt?</em></li>
+<li><strong>das Tassenpfand</strong> — 杯子押金（像台灣的循環杯押金，還杯退錢）<br/><em>Ich möchte die Tasse zurückgeben, bitte.</em></li>
+<li><strong>auszeichnen (wurde ausgezeichnet)</strong> — 獲獎、被頒獎表揚<br/><em>Zwei Stände wurden diese Woche ausgezeichnet.</em></li>
+<li><strong>der Besucherandrang</strong> — 爆滿人潮、蜂擁而至的人海<br/><em>Am Wochenende gab es einen riesigen Besucherandrang.</em></li>
+<li><strong>ehrlich gesagt</strong> — 老實說（日常聊天超高頻口語連接詞！）<br/><em>Ehrlich gesagt finde ich sieben Euro ganz schön teuer.</em></li>
+<li><strong>obwohl</strong> — 雖然、儘管（B1 必殺連接詞，從句動詞丟句尾）<br/><em>Obwohl es eiskalt ist, bleibe ich gerne noch ein bisschen.</em></li>
+</ul>
+<h3>🧩 日常聊天現學現賣的 B1 句型：obwohl（雖然吐槽用）＋ 被動語態（聊新聞超順）</h3><ul>
+<li><code>obwohl + 主詞 + ... + 動詞（句尾）, 動詞 + 主詞 ...</code>：平常跟德國朋友聊天超好用！先吐槽一個缺點（「雖然很冷／雖然變貴了」），逗號後馬上接動詞講出你的真實想法。</li>
+<li><code>wird / wurde + ... + Partizip II（現在／過去被動）</code>：聊天轉述「誰得獎了、哪裡被裝飾得很美」時超自然，不用硬想主詞是誰！</li>
+</ul>
+<h3>📰 新聞來源</h3><ul>
+<li><a href="https://www.christkindlmarkt-muenchen.de/aktuelles">https://www.christkindlmarkt-muenchen.de/aktuelles</a></li>
+<li><a href="https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz">https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz</a></li>
+<li><a href="https://www.abendzeitung-muenchen.de/muenchen/mehr-als-nur-harry-potter-hype-diese-weihnachtsmaerkte-hat-muenchen-zu-bieten-art-938309">https://www.abendzeitung-muenchen.de/muenchen/mehr-als-nur-harry-potter-hype-diese-weihnachtsmaerkte-hat-muenchen-zu-bieten-art-938309</a></li>
+</ul>]]></content:encoded>
+      <enclosure url="https://vedhcinumeht.github.io/de-podcast-studio/p/9e2eeacc9dddf302/episodes/ep001_munich_christmas.mp3" length="4720712" type="audio/mpeg" />
+      <itunes:title>EP01｜慕尼黑聖誕市集實況：七歐熱紅酒、杯子押金跟排到崩潰的哈利波特市集！</itunes:title>
+      <itunes:duration>06:33</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+      <link>https://vedhcinumeht.github.io/de-podcast-studio/p/9e2eeacc9dddf302/episodes/ep001_munich_christmas_player.html</link>
+    </item>
+  </channel>
+</rss>
