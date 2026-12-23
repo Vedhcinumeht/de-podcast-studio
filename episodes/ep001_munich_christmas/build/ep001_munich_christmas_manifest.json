@@ -1,5 +1,6 @@
 {
   "episode_id": "ep001_munich_christmas",
+  "blueprint_version": "2.0",
   "title": "EP01｜慕尼黑聖誕市集實況：七歐熱紅酒、杯子押金跟排到崩潰的哈利波特市集！",
   "subtitle": "Alltagsgespräch München 2026: Glühweinpreise, Tassenpfand & Christkindlmarkt",
   "level": "A2 → B1 慢速逐句日常對話",
@@ -9,34 +10,111 @@
     "https://www.muenchen.de/veranstaltungen/muenchner-christkindlmarkt-marienplatz",
     "https://www.abendzeitung-muenchen.de/muenchen/mehr-als-nur-harry-potter-hype-diese-weihnachtsmaerkte-hat-muenchen-zu-bieten-art-938309"
   ],
-  "duration_ms": 392782,
-  "mp3_path": "/home/antigravity/de-podcast-studio/episodes/ep001_munich_christmas/build/ep001_munich_christmas.mp3",
-  "anki_tsv_path": "/home/antigravity/de-podcast-studio/episodes/ep001_munich_christmas/build/ep001_munich_christmas_anki.tsv",
+  "duration_ms": 474296,
+  "mp3_path": "ep001_munich_christmas.mp3",
+  "anki_tsv_path": "ep001_munich_christmas_anki.tsv",
   "chapters": [
     {
+      "order": 1,
       "section": "intro",
       "title": "1. 開場直擊 Marienplatz",
-      "start_ms": 3400
+      "start_ms": 3400,
+      "slice_filename": "01_intro.mp3",
+      "end_ms": 34020,
+      "duration_ms": 34020,
+      "slice_path": "sections/01_intro.mp3"
     },
     {
+      "order": 2,
       "section": "story_slow",
       "title": "2. 慕尼黑聖誕市集實況（慢速逐句）",
-      "start_ms": 34020
+      "start_ms": 34020,
+      "slice_filename": "02_story_slow.mp3",
+      "end_ms": 112434,
+      "duration_ms": 79014,
+      "slice_path": "sections/02_story_slow.mp3"
     },
     {
+      "order": 3,
       "section": "breakdown",
       "title": "3. 熱紅酒、押金與爆紅人潮對談",
-      "start_ms": 112434
+      "start_ms": 112434,
+      "slice_filename": "03_breakdown.mp3",
+      "end_ms": 367267,
+      "duration_ms": 255433,
+      "slice_path": "sections/03_breakdown.mp3"
     },
     {
+      "order": 4,
       "section": "story_normal",
       "title": "4. 完整回顧（自然清楚語速）",
-      "start_ms": 285753
+      "start_ms": 367267,
+      "slice_filename": "04_story_normal.mp3",
+      "end_ms": 436326,
+      "duration_ms": 69659,
+      "slice_path": "sections/04_story_normal.mp3"
     },
     {
+      "order": 5,
       "section": "challenge",
       "title": "5. 互動問答與道別",
-      "start_ms": 354812
+      "start_ms": 436326,
+      "slice_filename": "05_challenge.mp3",
+      "end_ms": 474296,
+      "duration_ms": 38570,
+      "slice_path": "sections/05_challenge.mp3"
+    }
+  ],
+  "section_slices": [
+    {
+      "order": 1,
+      "section": "intro",
+      "title": "1. 開場直擊 Marienplatz",
+      "slice_path": "sections/01_intro.mp3",
+      "start_ms": 0,
+      "end_ms": 34020,
+      "duration_ms": 34020,
+      "size_kb": 399.5
+    },
+    {
+      "order": 2,
+      "section": "story_slow",
+      "title": "2. 慕尼黑聖誕市集實況（慢速逐句）",
+      "slice_path": "sections/02_story_slow.mp3",
+      "start_ms": 33420,
+      "end_ms": 112434,
+      "duration_ms": 79014,
+      "size_kb": 926.7
+    },
+    {
+      "order": 3,
+      "section": "breakdown",
+      "title": "3. 熱紅酒、押金與爆紅人潮對談",
+      "slice_path": "sections/03_breakdown.mp3",
+      "start_ms": 111834,
+      "end_ms": 367267,
+      "duration_ms": 255433,
+      "size_kb": 2994.2
+    },
+    {
+      "order": 4,
+      "section": "story_normal",
+      "title": "4. 完整回顧（自然清楚語速）",
+      "slice_path": "sections/04_story_normal.mp3",
+      "start_ms": 366667,
+      "end_ms": 436326,
+      "duration_ms": 69659,
+      "size_kb": 817.1
+    },
+    {
+      "order": 5,
+      "section": "challenge",
+      "title": "5. 互動問答與道別",
+      "slice_path": "sections/05_challenge.mp3",
+      "start_ms": 435726,
+      "end_ms": 474296,
+      "duration_ms": 38570,
+      "size_kb": 452.8
     }
   ],
   "segments": [
@@ -51,7 +129,11 @@
       "rate": 1.0,
       "shadowing_hint": false,
       "start_ms": 3400,
-      "end_ms": 9666
+      "end_ms": 9666,
+      "pause_after_actual_ms": 1000,
+      "segment_clip": "segments/01_intro__s01_host_tw.mp3",
+      "spoken_text": "哈囉大家好，我是小安！今天我們要聊的是慕尼黑的聖誕市集。",
+      "zh_reading": "ㄏㄚ ㄌㄨㄛ ㄉㄚˋ ㄐㄧㄚ ㄏㄠˇ ， ㄨㄛˇ ㄕˋ ㄒㄧㄠˇ ㄢ ！ ㄐㄧㄣ ㄊㄧㄢ ㄨㄛˇ ㄇㄣˊ ㄧㄠˋ ㄌㄧㄠˊ ㄉㄜ˙ ㄕˋ ㄇㄨˋ ㄋㄧˊ ㄏㄟ ㄉㄜ˙ ㄕㄥˋ ㄉㄢˋ ㄕˋ ㄐㄧˊ 。"
     },
     {
       "id": "s02",
@@ -64,7 +146,9 @@
       "rate": 0.78,
       "shadowing_hint": false,
       "start_ms": 10666,
-      "end_ms": 13152
+      "end_ms": 13152,
+      "pause_after_actual_ms": 1100,
+      "segment_clip": "segments/01_intro__s02_host_de.mp3"
     },
     {
       "id": "s03",
@@ -77,7 +161,9 @@
       "rate": 0.78,
       "shadowing_hint": false,
       "start_ms": 14252,
-      "end_ms": 17046
+      "end_ms": 17046,
+      "pause_after_actual_ms": 1150,
+      "segment_clip": "segments/01_intro__s03_host_de.mp3"
     },
     {
       "id": "s04",
@@ -90,7 +176,9 @@
       "rate": 0.78,
       "shadowing_hint": false,
       "start_ms": 18196,
-      "end_ms": 20452
+      "end_ms": 20452,
+      "pause_after_actual_ms": 1200,
+      "segment_clip": "segments/01_intro__s04_host_de.mp3"
     },
     {
       "id": "s05",
@@ -103,7 +191,11 @@
       "rate": 1.0,
       "shadowing_hint": false,
       "start_ms": 21652,
-      "end_ms": 30660
+      "end_ms": 30660,
+      "pause_after_actual_ms": 1050,
+      "segment_clip": "segments/01_intro__s05_host_tw.mp3",
+      "spoken_text": "哇，你剛剛真的跑去逛慕尼黑聖誕市集嗎？聽說今年新聞超多，快跟我們說說現場到底有多熱鬧！",
+      "zh_reading": "ㄨㄚ˙ ， ㄋㄧˇ ㄍㄤ ㄍㄤ ㄓㄣ ㄉㄜ˙ ㄆㄠˇ ㄑㄩˋ ㄍㄨㄤˋ ㄇㄨˋ ㄋㄧˊ ㄏㄟ ㄕㄥˋ ㄉㄢˋ ㄕˋ ㄐㄧˊ ㄇㄚ˙ ？ ㄊㄧㄥ ㄕㄨㄛ ㄐㄧㄣ ㄋㄧㄢˊ ㄒㄧㄣ ㄨㄣˊ ㄔㄠ ㄉㄨㄛ ， ㄎㄨㄞˋ ㄍㄣ ㄨㄛˇ ㄇㄣˊ ㄕㄨㄛ ㄕㄨㄛ ㄒㄧㄢˋ ㄔㄤˇ ㄉㄠˋ ㄉㄧˇ ㄧㄡˇ ㄉㄨㄛ ㄖㄜˋ ㄋㄠˋ ！"
     },
     {
       "id": "s06",
@@ -116,7 +208,9 @@
       "rate": 0.74,
       "shadowing_hint": false,
       "start_ms": 34020,
-      "end_ms": 40094
+      "end_ms": 40094,
+      "pause_after_actual_ms": 1250,
+      "segment_clip": "segments/02_story_slow__s06_host_de.mp3"
     },
     {
       "id": "s07",
@@ -129,7 +223,9 @@
       "rate": 0.74,
       "shadowing_hint": false,
       "start_ms": 41344,
-      "end_ms": 46726
+      "end_ms": 46726,
+      "pause_after_actual_ms": 1250,
+      "segment_clip": "segments/02_story_slow__s07_host_de.mp3"
     },
     {
       "id": "s08",
@@ -142,7 +238,9 @@
       "rate": 0.74,
       "shadowing_hint": false,
       "start_ms": 47976,
-      "end_ms": 51974
+      "end_ms": 51974,
+      "pause_after_actual_ms": 1250,
+      "segment_clip": "segments/02_story_slow__s08_host_de.mp3"
     },
     {
       "id": "s09",
@@ -155,7 +253,9 @@
       "rate": 0.74,
       "shadowing_hint": false,
       "start_ms": 53224,
-      "end_ms": 59424
+      "end_ms": 59424,
+      "pause_after_actual_ms": 1250,
+      "segment_clip": "segments/02_story_slow__s09_host_de.mp3"
     },
     {
       "id": "s10",
@@ -168,7 +268,9 @@
       "rate": 0.74,
       "shadowing_hint": false,
       "start_ms": 60674,
-      "end_ms": 64394
+      "end_ms": 64394,
+      "pause_after_actual_ms": 1250,
+      "segment_clip": "segments/02_story_slow__s10_host_de.mp3"
     },
     {
       "id": "s11",
@@ -181,7 +283,9 @@
       "rate": 0.74,
       "shadowing_hint": false,
       "start_ms": 65644,
-      "end_ms": 72276
+      "end_ms": 72276,
+      "pause_after_actual_ms": 1250,
+      "segment_clip": "segments/02_story_slow__s11_host_de.mp3"
     },
     {
       "id": "s12",
@@ -194,7 +298,9 @@
       "rate": 0.74,
       "shadowing_hint": false,
       "start_ms": 73526,
-      "end_ms": 76706
+      "end_ms": 76706,
+      "pause_after_actual_ms": 1250,
+      "segment_clip": "segments/02_story_slow__s12_host_de.mp3"
     },
     {
       "id": "s13",
@@ -207,7 +313,9 @@
       "rate": 0.74,
       "shadowing_hint": false,
       "start_ms": 77956,
-      "end_ms": 84880
+      "end_ms": 84880,
+      "pause_after_actual_ms": 1250,
+      "segment_clip": "segments/02_story_slow__s13_host_de.mp3"
     },
     {
       "id": "s14",
@@ -220,7 +328,9 @@
       "rate": 0.74,
       "shadowing_hint": false,
       "start_ms": 86130,
-      "end_ms": 88608
+      "end_ms": 88608,
+      "pause_after_actual_ms": 1250,
+      "segment_clip": "segments/02_story_slow__s14_host_de.mp3"
     },
     {
       "id": "s15",
@@ -233,7 +343,9 @@
       "rate": 0.74,
       "shadowing_hint": false,
       "start_ms": 89858,
-      "end_ms": 96548
+      "end_ms": 96548,
+      "pause_after_actual_ms": 1250,
+      "segment_clip": "segments/02_story_slow__s15_host_de.mp3"
     },
     {
       "id": "s16",
@@ -246,7 +358,9 @@
       "rate": 0.74,
       "shadowing_hint": false,
       "start_ms": 97798,
-      "end_ms": 109074
+      "end_ms": 109074,
+      "pause_after_actual_ms": 1350,
+      "segment_clip": "segments/02_story_slow__s16_host_de.mp3"
     },
     {
       "id": "s17a",
@@ -259,7 +373,11 @@
       "rate": 1.0,
       "shadowing_hint": false,
       "start_ms": 112434,
-      "end_ms": 123088
+      "end_ms": 123088,
+      "pause_after_actual_ms": 1050,
+      "segment_clip": "segments/03_breakdown__s17a_host_tw.mp3",
+      "spoken_text": "等等、等一下！Lukas，你剛才說一杯熱紅酒要七歐元，還要再多收五歐元嗎？換算台幣快四百塊了，也太誇張了吧！",
+      "zh_reading": "ㄉㄥˇ ㄉㄥˇ 、 ㄉㄥˇ ㄧˊ ㄒㄧㄚˋ ！Lukas， ㄋㄧˇ ㄍㄤ ㄘㄞˊ ㄕㄨㄛ ㄧ ㄅㄟ ㄖㄜˋ ㄏㄨㄥˊ ㄐㄧㄡˇ ㄧㄠˋ ㄑㄧ ㄡ ㄩㄢˊ ， ㄏㄞˊ ㄧㄠˋ ㄗㄞˋ ㄉㄨㄛ ㄕㄡ ㄨˇ ㄡ ㄩㄢˊ ㄇㄚ˙ ？ ㄏㄨㄢˋ ㄙㄨㄢˋ ㄊㄞˊ ㄅㄧˋ ㄎㄨㄞˋ ㄙˋ ㄅㄞˇ ㄎㄨㄞˋ ㄌㄜ˙ ， ㄧㄝˇ ㄊㄞˋ ㄎㄨㄚ ㄓㄤ ㄌㄜ˙ ㄅㄚ˙ ！"
     },
     {
       "id": "s18a",
@@ -272,7 +390,9 @@
       "rate": 0.78,
       "shadowing_hint": false,
       "start_ms": 124138,
-      "end_ms": 126321
+      "end_ms": 126321,
+      "pause_after_actual_ms": 1100,
+      "segment_clip": "segments/03_breakdown__s18a_host_de.mp3"
     },
     {
       "id": "s18b",
@@ -285,7 +405,9 @@
       "rate": 0.76,
       "shadowing_hint": false,
       "start_ms": 127421,
-      "end_ms": 130253
+      "end_ms": 130253,
+      "pause_after_actual_ms": 1150,
+      "segment_clip": "segments/03_breakdown__s18b_host_de.mp3"
     },
     {
       "id": "s18c",
@@ -298,7 +420,9 @@
       "rate": 0.76,
       "shadowing_hint": false,
       "start_ms": 131403,
-      "end_ms": 135383
+      "end_ms": 135383,
+      "pause_after_actual_ms": 1200,
+      "segment_clip": "segments/03_breakdown__s18c_host_de.mp3"
     },
     {
       "id": "s19",
@@ -311,7 +435,11 @@
       "rate": 1.0,
       "shadowing_hint": false,
       "start_ms": 136583,
-      "end_ms": 145125
+      "end_ms": 145125,
+      "pause_after_actual_ms": 1000,
+      "segment_clip": "segments/03_breakdown__s19_host_tw.mp3",
+      "spoken_text": "喔！嚇死我了！原來就跟台灣的循環杯押金一樣。這個字去德國逛市集一定要認得：",
+      "zh_reading": "ㄛ ！ ㄒㄧㄚˋ ㄙˇ ㄨㄛˇ ㄌㄜ˙ ！ ㄩㄢˊ ㄌㄞˊ ㄐㄧㄡˋ ㄍㄣ ㄊㄞˊ ㄨㄢ ㄉㄜ˙ ㄒㄩㄣˊ ㄏㄨㄢˊ ㄅㄟ ㄧㄚ ㄐㄧㄣ ㄧ ㄧㄤˋ 。 ㄓㄜˋ ㄍㄜˋ ㄗˋ ㄑㄩˋ ㄉㄜˊ ㄍㄨㄛˊ ㄍㄨㄤˋ ㄕˋ ㄐㄧˊ ㄧˊ ㄉㄧㄥˋ ㄧㄠˋ ㄖㄣˋ ㄉㄜˊ ："
     },
     {
       "id": "s20",
@@ -324,7 +452,52 @@
       "rate": 0.75,
       "shadowing_hint": true,
       "start_ms": 146125,
-      "end_ms": 147353
+      "end_ms": 159358,
+      "pause_after_actual_ms": 2500,
+      "segment_clip": "segments/03_breakdown__s20_host_de.mp3",
+      "anki_clip_name": "vocab_03_tassenpfand",
+      "vocab_drill": {
+        "phrase": "das Tassenpfand",
+        "spell": "Tassenpfand",
+        "display_spelling": "T · A · S · S · E · N · P · F · A · N · D",
+        "spoken_tokens": [
+          "T",
+          "A",
+          "S",
+          "S",
+          "E",
+          "N",
+          "P",
+          "F",
+          "A",
+          "N",
+          "D"
+        ],
+        "special_chars_expanded": [],
+        "target_letter_gap_ms": 350,
+        "example": "",
+        "spelling_voice": "de-DE-FlorianMultilingualNeural",
+        "acoustic_gap_audit": {
+          "duration_ms": 8904,
+          "expected_letters": 11,
+          "detected_chunks": 11,
+          "inter_letter_gaps_ms": [
+            489,
+            542,
+            557,
+            547,
+            549,
+            553,
+            503,
+            698,
+            564,
+            541
+          ],
+          "min_gap_ms": 489,
+          "avg_gap_ms": 554.3,
+          "meets_300ms_floor": true
+        }
+      }
     },
     {
       "id": "s21",
@@ -336,8 +509,21 @@
       "translation_zh": "",
       "rate": 1.0,
       "shadowing_hint": false,
-      "start_ms": 150443,
-      "end_ms": 156163
+      "start_ms": 162448,
+      "end_ms": 168168,
+      "pause_after_actual_ms": 1000,
+      "segment_clip": "segments/03_breakdown__s21_host_tw.mp3",
+      "spoken_text": "那喝完要環杯子拿回押金的時候，現場該怎麼跟店員講最自然？",
+      "zh_reading": "ㄋㄚˋ ㄏㄜ ㄨㄢˊ ㄧㄠˋ ㄏㄨㄢˊ ㄅㄟ ㄗ˙ ㄋㄚˊ ㄏㄨㄟˊ ㄧㄚ ㄐㄧㄣ ㄉㄜ˙ ㄕˊ ㄏㄡˋ ， ㄒㄧㄢˋ ㄔㄤˇ ㄍㄞ ㄗㄣˇ ㄇㄜ˙ ㄍㄣ ㄉㄧㄢˋ ㄩㄢˊ ㄐㄧㄤˇ ㄗㄨㄟˋ ㄗˋ ㄖㄢˊ ？",
+      "pronunciation_fixes": [
+        {
+          "source": "segment",
+          "from": "還杯子",
+          "to": "環杯子",
+          "from_zhuyin": "ㄏㄞˊ ㄅㄟ ㄗ˙",
+          "to_zhuyin": "ㄏㄨㄢˊ ㄅㄟ ㄗ˙"
+        }
+      ]
     },
     {
       "id": "s22a",
@@ -349,8 +535,10 @@
       "translation_zh": "超簡單！",
       "rate": 0.78,
       "shadowing_hint": false,
-      "start_ms": 157163,
-      "end_ms": 158131
+      "start_ms": 169168,
+      "end_ms": 170136,
+      "pause_after_actual_ms": 1100,
+      "segment_clip": "segments/03_breakdown__s22a_host_de.mp3"
     },
     {
       "id": "s22b",
@@ -362,8 +550,10 @@
       "translation_zh": "不好意思，我要還杯子。",
       "rate": 0.75,
       "shadowing_hint": true,
-      "start_ms": 159231,
-      "end_ms": 161515
+      "start_ms": 171236,
+      "end_ms": 173520,
+      "pause_after_actual_ms": 4000,
+      "segment_clip": "segments/03_breakdown__s22b_host_de.mp3"
     },
     {
       "id": "s23",
@@ -375,8 +565,12 @@
       "translation_zh": "",
       "rate": 1.0,
       "shadowing_hint": false,
-      "start_ms": 166105,
-      "end_ms": 174699
+      "start_ms": 178110,
+      "end_ms": 186704,
+      "pause_after_actual_ms": 1000,
+      "segment_clip": "segments/03_breakdown__s23_host_tw.mp3",
+      "spoken_text": "這句超實用！還有剛剛你說「老實說我嚇到了」，德國人聊天超愛用「老實說」當開頭：",
+      "zh_reading": "ㄓㄜˋ ㄐㄩˋ ㄔㄠ ㄕˊ ㄩㄥˋ ！ ㄏㄞˊ ㄧㄡˇ ㄍㄤ ㄍㄤ ㄋㄧˇ ㄕㄨㄛ 「 ㄌㄠˇ ㄕˊ ㄕㄨㄛ ㄨㄛˇ ㄒㄧㄚˋ ㄉㄠˋ ㄌㄜ˙ 」， ㄉㄜˊ ㄍㄨㄛˊ ㄖㄣˊ ㄌㄧㄠˊ ㄊㄧㄢ ㄔㄠ ㄞˋ ㄩㄥˋ 「 ㄌㄠˇ ㄕˊ ㄕㄨㄛ 」 ㄉㄤ ㄎㄞ ㄊㄡˊ ："
     },
     {
       "id": "s24",
@@ -388,8 +582,57 @@
       "translation_zh": "老實說，我覺得這還蠻貴的。",
       "rate": 0.75,
       "shadowing_hint": true,
-      "start_ms": 175699,
-      "end_ms": 178171
+      "start_ms": 187704,
+      "end_ms": 205996,
+      "pause_after_actual_ms": 3800,
+      "segment_clip": "segments/03_breakdown__s24_host_de.mp3",
+      "anki_clip_name": "vocab_02_ehrlich_gesagt",
+      "vocab_drill": {
+        "phrase": "ehrlich gesagt",
+        "spell": "ehrlich gesagt",
+        "display_spelling": "E · H · R · L · I · C · H · / · G · E · S · A · G · T",
+        "spoken_tokens": [
+          "E",
+          "H",
+          "R",
+          "L",
+          "I",
+          "C",
+          "H",
+          "G",
+          "E",
+          "S",
+          "A",
+          "G",
+          "T"
+        ],
+        "special_chars_expanded": [],
+        "target_letter_gap_ms": 350,
+        "example": "Ehrlich gesagt finde ich das ziemlich teuer.",
+        "spelling_voice": "de-DE-FlorianMultilingualNeural",
+        "acoustic_gap_audit": {
+          "duration_ms": 10752,
+          "expected_letters": 13,
+          "detected_chunks": 13,
+          "inter_letter_gaps_ms": [
+            585,
+            543,
+            555,
+            532,
+            487,
+            551,
+            928,
+            479,
+            527,
+            575,
+            537,
+            469
+          ],
+          "min_gap_ms": 469,
+          "avg_gap_ms": 564.0,
+          "meets_300ms_floor": true
+        }
+      }
     },
     {
       "id": "s25",
@@ -401,8 +644,12 @@
       "translation_zh": "",
       "rate": 1.0,
       "shadowing_hint": false,
-      "start_ms": 182561,
-      "end_ms": 190513
+      "start_ms": 210386,
+      "end_ms": 218338,
+      "pause_after_actual_ms": 1000,
+      "segment_clip": "segments/03_breakdown__s25_host_tw.mp3",
+      "spoken_text": "對了，課本上教的聖誕市集，為什麼你們慕尼黑人都習慣用另一個聽起來很可愛的名字？",
+      "zh_reading": "ㄉㄨㄟˋ ㄌㄜ˙ ， ㄎㄜˋ ㄅㄣˇ ㄕㄤˋ ㄐㄧㄠˋ ㄉㄜ˙ ㄕㄥˋ ㄉㄢˋ ㄕˋ ㄐㄧˊ ， ㄨㄟˋ ㄕㄣˊ ㄇㄜ˙ ㄋㄧˇ ㄇㄣˊ ㄇㄨˋ ㄋㄧˊ ㄏㄟ ㄖㄣˊ ㄉㄡ ㄒㄧˊ ㄍㄨㄢˋ ㄩㄥˋ ㄌㄧㄥˋ ㄧ ㄍㄜˋ ㄊㄧㄥ ㄑㄧˇ ㄌㄞˊ ㄏㄣˇ ㄎㄜˇ ㄞˋ ㄉㄜ˙ ㄇㄧㄥˊ ㄗˋ ？"
     },
     {
       "id": "s26a",
@@ -414,8 +661,10 @@
       "translation_zh": "在巴伐利亞跟奧地利，我們幾乎都叫它 Christkindlmarkt。",
       "rate": 0.77,
       "shadowing_hint": false,
-      "start_ms": 191513,
-      "end_ms": 195657
+      "start_ms": 219338,
+      "end_ms": 223482,
+      "pause_after_actual_ms": 1150,
+      "segment_clip": "segments/03_breakdown__s26a_host_de.mp3"
     },
     {
       "id": "s26b",
@@ -427,8 +676,10 @@
       "translation_zh": "對我們來說聽起來就是比較溫暖、有傳統味。",
       "rate": 0.77,
       "shadowing_hint": false,
-      "start_ms": 196807,
-      "end_ms": 200557
+      "start_ms": 224632,
+      "end_ms": 228382,
+      "pause_after_actual_ms": 1150,
+      "segment_clip": "segments/03_breakdown__s26b_host_de.mp3"
     },
     {
       "id": "s27",
@@ -440,8 +691,63 @@
       "translation_zh": "聖誕市集（單數 / 複數）",
       "rate": 0.75,
       "shadowing_hint": true,
-      "start_ms": 201707,
-      "end_ms": 205337
+      "start_ms": 229532,
+      "end_ms": 251039,
+      "pause_after_actual_ms": 3000,
+      "segment_clip": "segments/03_breakdown__s27_host_de.mp3",
+      "anki_clip_name": "vocab_01_christkindlmarkt",
+      "vocab_drill": {
+        "phrase": "der Christkindlmarkt",
+        "spell": "Christkindlmarkt",
+        "display_spelling": "C · H · R · I · S · T · K · I · N · D · L · M · A · R · K · T",
+        "spoken_tokens": [
+          "C",
+          "H",
+          "R",
+          "I",
+          "S",
+          "T",
+          "K",
+          "I",
+          "N",
+          "D",
+          "L",
+          "M",
+          "A",
+          "R",
+          "K",
+          "T"
+        ],
+        "special_chars_expanded": [],
+        "target_letter_gap_ms": 350,
+        "example": "die Christkindlmärkte.",
+        "spelling_voice": "de-DE-FlorianMultilingualNeural",
+        "acoustic_gap_audit": {
+          "duration_ms": 12672,
+          "expected_letters": 16,
+          "detected_chunks": 16,
+          "inter_letter_gaps_ms": [
+            560,
+            543,
+            539,
+            487,
+            536,
+            452,
+            524,
+            509,
+            540,
+            534,
+            533,
+            531,
+            561,
+            516,
+            499
+          ],
+          "min_gap_ms": 452,
+          "avg_gap_ms": 524.3,
+          "meets_300ms_floor": true
+        }
+      }
     },
     {
       "id": "s28",
@@ -453,8 +759,21 @@
       "translation_zh": "",
       "rate": 1.0,
       "shadowing_hint": false,
-      "start_ms": 208927,
-      "end_ms": 218549
+      "start_ms": 254629,
+      "end_ms": 264251,
+      "pause_after_actual_ms": 1000,
+      "segment_clip": "segments/03_breakdown__s28_host_tw.mp3",
+      "spoken_text": "剛剛還提到聖誕樹被掛滿三千盞 L-E-D 燈，以及兩個攤位獲獎表揚，這裡用的是聊新聞超常見的被動語態。",
+      "zh_reading": "ㄍㄤ ㄍㄤ ㄏㄞˊ ㄊㄧˊ ㄉㄠˋ ㄕㄥˋ ㄉㄢˋ ㄕㄨˋ ㄅㄟˋ ㄍㄨㄚˋ ㄇㄢˇ ㄙㄢ ㄑㄧㄢ ㄓㄢˇ  L-E-D  ㄉㄥ ， ㄧˇ ㄐㄧˊ ㄌㄧㄤˇ ㄍㄜˋ ㄊㄢ ㄨㄟˋ ㄏㄨㄛˋ ㄐㄧㄤˇ ㄅㄧㄠˇ ㄧㄤˊ ， ㄓㄜˋ ㄌㄧˇ ㄩㄥˋ ㄉㄜ˙ ㄕˋ ㄌㄧㄠˊ ㄒㄧㄣ ㄨㄣˊ ㄔㄠ ㄔㄤˊ ㄐㄧㄢˋ ㄉㄜ˙ ㄅㄟˋ ㄉㄨㄥˋ ㄩˇ ㄊㄞˋ 。",
+      "pronunciation_fixes": [
+        {
+          "source": "spoken",
+          "from": "LED",
+          "to": "L-E-D",
+          "from_zhuyin": "LED",
+          "to_zhuyin": "L-E-D"
+        }
+      ]
     },
     {
       "id": "s29",
@@ -466,8 +785,53 @@
       "translation_zh": "表揚、授獎。兩個攤位獲獎了。",
       "rate": 0.75,
       "shadowing_hint": true,
-      "start_ms": 219549,
-      "end_ms": 223699
+      "start_ms": 265251,
+      "end_ms": 281209,
+      "pause_after_actual_ms": 3200,
+      "segment_clip": "segments/03_breakdown__s29_host_de.mp3",
+      "anki_clip_name": "vocab_04_auszeichnen",
+      "vocab_drill": {
+        "phrase": "auszeichnen",
+        "spell": "auszeichnen",
+        "display_spelling": "A · U · S · Z · E · I · C · H · N · E · N",
+        "spoken_tokens": [
+          "A",
+          "U",
+          "S",
+          "Z",
+          "E",
+          "I",
+          "C",
+          "H",
+          "N",
+          "E",
+          "N"
+        ],
+        "special_chars_expanded": [],
+        "target_letter_gap_ms": 350,
+        "example": "Zwei Stände wurden ausgezeichnet.",
+        "spelling_voice": "de-DE-FlorianMultilingualNeural",
+        "acoustic_gap_audit": {
+          "duration_ms": 8880,
+          "expected_letters": 11,
+          "detected_chunks": 11,
+          "inter_letter_gaps_ms": [
+            521,
+            541,
+            554,
+            537,
+            532,
+            488,
+            551,
+            545,
+            533,
+            549
+          ],
+          "min_gap_ms": 488,
+          "avg_gap_ms": 535.1,
+          "meets_300ms_floor": true
+        }
+      }
     },
     {
       "id": "s30",
@@ -479,8 +843,12 @@
       "translation_zh": "",
       "rate": 1.0,
       "shadowing_hint": false,
-      "start_ms": 227489,
-      "end_ms": 233295
+      "start_ms": 284999,
+      "end_ms": 290805,
+      "pause_after_actual_ms": 1000,
+      "segment_clip": "segments/03_breakdown__s30_host_tw.mp3",
+      "spoken_text": "那十二月初爆紅的哈利波特聖誕市集，現場真的擠到那麼誇張嗎？",
+      "zh_reading": "ㄋㄚˋ ㄕˊ ㄦˋ ㄩㄝˋ ㄔㄨ ㄅㄠˋ ㄏㄨㄥˊ ㄉㄜ˙ ㄏㄚ ㄌㄧˋ ㄅㄛ ㄊㄜˋ ㄕㄥˋ ㄉㄢˋ ㄕˋ ㄐㄧˊ ， ㄒㄧㄢˋ ㄔㄤˇ ㄓㄣ ㄉㄜ˙ ㄐㄧˇ ㄉㄠˋ ㄋㄚˋ ㄇㄜ˙ ㄎㄨㄚ ㄓㄤ ㄇㄚ˙ ？"
     },
     {
       "id": "s31a",
@@ -492,8 +860,10 @@
       "translation_zh": "天啊，超誇張！",
       "rate": 0.78,
       "shadowing_hint": false,
-      "start_ms": 234295,
-      "end_ms": 235573
+      "start_ms": 291805,
+      "end_ms": 293083,
+      "pause_after_actual_ms": 1100,
+      "segment_clip": "segments/03_breakdown__s31a_host_de.mp3"
     },
     {
       "id": "s31b",
@@ -505,8 +875,10 @@
       "translation_zh": "普拉特島上湧入了超級誇張的人潮。",
       "rate": 0.76,
       "shadowing_hint": false,
-      "start_ms": 236673,
-      "end_ms": 240507
+      "start_ms": 294183,
+      "end_ms": 298017,
+      "pause_after_actual_ms": 1150,
+      "segment_clip": "segments/03_breakdown__s31b_host_de.mp3"
     },
     {
       "id": "s31c",
@@ -518,8 +890,10 @@
       "translation_zh": "大家真的在寒風裡排了好幾個小時！",
       "rate": 0.76,
       "shadowing_hint": false,
-      "start_ms": 241657,
-      "end_ms": 244605
+      "start_ms": 299167,
+      "end_ms": 302115,
+      "pause_after_actual_ms": 1200,
+      "segment_clip": "segments/03_breakdown__s31c_host_de.mp3"
     },
     {
       "id": "s32",
@@ -531,8 +905,12 @@
       "translation_zh": "",
       "rate": 1.0,
       "shadowing_hint": false,
-      "start_ms": 245805,
-      "end_ms": 251779
+      "start_ms": 303315,
+      "end_ms": 309289,
+      "pause_after_actual_ms": 1000,
+      "segment_clip": "segments/03_breakdown__s32_host_tw.mp3",
+      "spoken_text": "光聽就冷到發抖！「爆滿人潮」就是「訪客」加上「湧入」拼出來的：",
+      "zh_reading": "ㄍㄨㄤ ㄊㄧㄥ ㄐㄧㄡˋ ㄌㄥˇ ㄉㄠˋ ㄈㄚ ㄉㄡˇ ！「 ㄅㄠˋ ㄇㄢˇ ㄖㄣˊ ㄔㄠˊ 」 ㄐㄧㄡˋ ㄕˋ 「 ㄈㄤˇ ㄎㄜˋ 」 ㄐㄧㄚ ㄕㄤˋ 「 ㄩㄥˇ ㄖㄨˋ 」 ㄆㄧㄣ ㄔㄨ ㄌㄞˊ ㄉㄜ˙ ："
     },
     {
       "id": "s33",
@@ -544,8 +922,61 @@
       "translation_zh": "爆滿人潮。超級龐大的人潮。",
       "rate": 0.75,
       "shadowing_hint": true,
-      "start_ms": 252779,
-      "end_ms": 256451
+      "start_ms": 310289,
+      "end_ms": 330765,
+      "pause_after_actual_ms": 3200,
+      "segment_clip": "segments/03_breakdown__s33_host_de.mp3",
+      "anki_clip_name": "vocab_05_besucherandrang",
+      "vocab_drill": {
+        "phrase": "der Besucherandrang",
+        "spell": "Besucherandrang",
+        "display_spelling": "B · E · S · U · C · H · E · R · A · N · D · R · A · N · G",
+        "spoken_tokens": [
+          "B",
+          "E",
+          "S",
+          "U",
+          "C",
+          "H",
+          "E",
+          "R",
+          "A",
+          "N",
+          "D",
+          "R",
+          "A",
+          "N",
+          "G"
+        ],
+        "special_chars_expanded": [],
+        "target_letter_gap_ms": 350,
+        "example": "Ein riesiger Besucherandrang.",
+        "spelling_voice": "de-DE-FlorianMultilingualNeural",
+        "acoustic_gap_audit": {
+          "duration_ms": 12096,
+          "expected_letters": 15,
+          "detected_chunks": 15,
+          "inter_letter_gaps_ms": [
+            497,
+            527,
+            535,
+            541,
+            551,
+            513,
+            546,
+            552,
+            564,
+            540,
+            533,
+            552,
+            563,
+            543
+          ],
+          "min_gap_ms": 497,
+          "avg_gap_ms": 539.8,
+          "meets_300ms_floor": true
+        }
+      }
     },
     {
       "id": "s34",
@@ -557,8 +988,21 @@
       "translation_zh": "",
       "rate": 1.0,
       "shadowing_hint": false,
-      "start_ms": 260241,
-      "end_ms": 269133
+      "start_ms": 334555,
+      "end_ms": 343447,
+      "pause_after_actual_ms": 1000,
+      "segment_clip": "segments/03_breakdown__s34_host_tw.mp3",
+      "spoken_text": "最後這個 B一 必備連接詞「雖然」，從句動詞會踢到逗號前面，逗號後面馬上接主句動詞：",
+      "zh_reading": "ㄗㄨㄟˋ ㄏㄡˋ ㄓㄜˋ ㄍㄜˋ  B ㄧ ㄅㄧˋ ㄅㄟˋ ㄌㄧㄢˊ ㄐㄧㄝ ㄘˊ 「 ㄙㄨㄟ ㄖㄢˊ 」， ㄘㄨㄥˊ ㄐㄩˋ ㄉㄨㄥˋ ㄘˊ ㄏㄨㄟˋ ㄊㄧ ㄉㄠˋ ㄉㄡˋ ㄏㄠˋ ㄑㄧㄢˊ ㄇㄧㄢˋ ， ㄉㄡˋ ㄏㄠˋ ㄏㄡˋ ㄇㄧㄢˋ ㄇㄚˇ ㄕㄤˋ ㄐㄧㄝ ㄓㄨˇ ㄐㄩˋ ㄉㄨㄥˋ ㄘˊ ：",
+      "pronunciation_fixes": [
+        {
+          "source": "spoken",
+          "from": "B1",
+          "to": "B一",
+          "from_zhuyin": "B1",
+          "to_zhuyin": "B ㄧ"
+        }
+      ]
     },
     {
       "id": "s35",
@@ -570,8 +1014,43 @@
       "translation_zh": "雖然、儘管",
       "rate": 0.75,
       "shadowing_hint": true,
-      "start_ms": 270133,
-      "end_ms": 270991
+      "start_ms": 344447,
+      "end_ms": 352305,
+      "pause_after_actual_ms": 2400,
+      "segment_clip": "segments/03_breakdown__s35_host_de.mp3",
+      "anki_clip_name": "vocab_06_obwohl",
+      "vocab_drill": {
+        "phrase": "obwohl",
+        "spell": "obwohl",
+        "display_spelling": "O · B · W · O · H · L",
+        "spoken_tokens": [
+          "O",
+          "B",
+          "W",
+          "O",
+          "H",
+          "L"
+        ],
+        "special_chars_expanded": [],
+        "target_letter_gap_ms": 350,
+        "example": "",
+        "spelling_voice": "de-DE-FlorianMultilingualNeural",
+        "acoustic_gap_audit": {
+          "duration_ms": 4992,
+          "expected_letters": 6,
+          "detected_chunks": 6,
+          "inter_letter_gaps_ms": [
+            548,
+            554,
+            488,
+            605,
+            544
+          ],
+          "min_gap_ms": 488,
+          "avg_gap_ms": 547.8,
+          "meets_300ms_floor": true
+        }
+      }
     },
     {
       "id": "s36",
@@ -583,8 +1062,10 @@
       "translation_zh": "雖然真的變貴了，但我們最後還是又跑去了。（注意 ist, gehen 兩個動詞碰頭！）",
       "rate": 0.75,
       "shadowing_hint": true,
-      "start_ms": 273981,
-      "end_ms": 278103
+      "start_ms": 355295,
+      "end_ms": 359417,
+      "pause_after_actual_ms": 5000,
+      "segment_clip": "segments/03_breakdown__s36_host_de.mp3"
     },
     {
       "id": "s37",
@@ -596,8 +1077,10 @@
       "translation_zh": "（回顧）昨天晚上我跟幾個朋友去了瑪麗亞廣場的慕尼黑聖誕市集。",
       "rate": 0.84,
       "shadowing_hint": false,
-      "start_ms": 285753,
-      "end_ms": 290977
+      "start_ms": 367267,
+      "end_ms": 372491,
+      "pause_after_actual_ms": 1100,
+      "segment_clip": "segments/04_story_normal__s37_host_de.mp3"
     },
     {
       "id": "s38",
@@ -609,8 +1092,10 @@
       "translation_zh": "（回顧）一直到十二月二十四日，那裡都有一百三十八個攤位。",
       "rate": 0.84,
       "shadowing_hint": false,
-      "start_ms": 292077,
-      "end_ms": 296793
+      "start_ms": 373591,
+      "end_ms": 378307,
+      "pause_after_actual_ms": 1100,
+      "segment_clip": "segments/04_story_normal__s38_host_de.mp3"
     },
     {
       "id": "s39",
@@ -622,8 +1107,10 @@
       "translation_zh": "（回顧）正中間那棵超大聖誕樹真的讓人超震撼。",
       "rate": 0.84,
       "shadowing_hint": false,
-      "start_ms": 297893,
-      "end_ms": 301479
+      "start_ms": 379407,
+      "end_ms": 382993,
+      "pause_after_actual_ms": 1100,
+      "segment_clip": "segments/04_story_normal__s39_host_de.mp3"
     },
     {
       "id": "s40",
@@ -635,8 +1122,10 @@
       "translation_zh": "（回顧）它有二十二公尺高，上面掛著超過三千盞 LED 燈。",
       "rate": 0.84,
       "shadowing_hint": false,
-      "start_ms": 302579,
-      "end_ms": 307855
+      "start_ms": 384093,
+      "end_ms": 389369,
+      "pause_after_actual_ms": 1100,
+      "segment_clip": "segments/04_story_normal__s40_host_de.mp3"
     },
     {
       "id": "s41",
@@ -648,8 +1137,10 @@
       "translation_zh": "（回顧）這週評審團選出了最美的攤位。",
       "rate": 0.84,
       "shadowing_hint": false,
-      "start_ms": 308955,
-      "end_ms": 312177
+      "start_ms": 390469,
+      "end_ms": 393691,
+      "pause_after_actual_ms": 1100,
+      "segment_clip": "segments/04_story_normal__s41_host_de.mp3"
     },
     {
       "id": "s42",
@@ -661,8 +1152,10 @@
       "translation_zh": "（回顧）慕尼黑酒館和一間烘焙坊因為用心的裝飾獲獎表揚。",
       "rate": 0.84,
       "shadowing_hint": false,
-      "start_ms": 313277,
-      "end_ms": 318971
+      "start_ms": 394791,
+      "end_ms": 400485,
+      "pause_after_actual_ms": 1100,
+      "segment_clip": "segments/04_story_normal__s42_host_de.mp3"
     },
     {
       "id": "s43",
@@ -674,8 +1167,10 @@
       "translation_zh": "（回顧）不過老實說，看到價錢我真的嚇了一跳。",
       "rate": 0.84,
       "shadowing_hint": false,
-      "start_ms": 320071,
-      "end_ms": 323133
+      "start_ms": 401585,
+      "end_ms": 404647,
+      "pause_after_actual_ms": 1100,
+      "segment_clip": "segments/04_story_normal__s43_host_de.mp3"
     },
     {
       "id": "s44",
@@ -687,8 +1182,10 @@
       "translation_zh": "（回顧）今年一杯熱紅酒常常要付六到七歐元——還要再加五歐元杯子押金！",
       "rate": 0.84,
       "shadowing_hint": false,
-      "start_ms": 324233,
-      "end_ms": 330317
+      "start_ms": 405747,
+      "end_ms": 411830,
+      "pause_after_actual_ms": 1100,
+      "segment_clip": "segments/04_story_normal__s44_host_de.mp3"
     },
     {
       "id": "s45",
@@ -700,8 +1197,10 @@
       "translation_zh": "（回顧）儘管如此，到處都擠得水洩不通。",
       "rate": 0.84,
       "shadowing_hint": false,
-      "start_ms": 331417,
-      "end_ms": 333634
+      "start_ms": 412930,
+      "end_ms": 415148,
+      "pause_after_actual_ms": 1100,
+      "segment_clip": "segments/04_story_normal__s45_host_de.mp3"
     },
     {
       "id": "s46",
@@ -713,8 +1212,10 @@
       "translation_zh": "（回顧）光是十二月十三日的坎卜斯遊行，就有大約六萬人擠進市中心。",
       "rate": 0.84,
       "shadowing_hint": false,
-      "start_ms": 334734,
-      "end_ms": 340662
+      "start_ms": 416248,
+      "end_ms": 422176,
+      "pause_after_actual_ms": 1100,
+      "segment_clip": "segments/04_story_normal__s46_host_de.mp3"
     },
     {
       "id": "s47",
@@ -726,8 +1227,10 @@
       "translation_zh": "（回顧）而且雖然新開的哈利波特聖誕市集帶來了超級龐大的人潮，但大多數慕尼黑人最後還是覺得經典傳統市集最溫馨舒服。",
       "rate": 0.84,
       "shadowing_hint": false,
-      "start_ms": 341762,
-      "end_ms": 351602
+      "start_ms": 423276,
+      "end_ms": 433116,
+      "pause_after_actual_ms": 1250,
+      "segment_clip": "segments/04_story_normal__s47_host_de.mp3"
     },
     {
       "id": "s48",
@@ -739,8 +1242,10 @@
       "translation_zh": "老實說：如果你現在人在慕尼黑，這麼冷的天氣你還是會去逛聖誕市集嗎？",
       "rate": 0.78,
       "shadowing_hint": true,
-      "start_ms": 354812,
-      "end_ms": 361416
+      "start_ms": 436326,
+      "end_ms": 442930,
+      "pause_after_actual_ms": 5000,
+      "segment_clip": "segments/05_challenge__s48_host_de.mp3"
     },
     {
       "id": "s49a",
@@ -752,8 +1257,10 @@
       "translation_zh": "我的話絕對會去！",
       "rate": 0.78,
       "shadowing_hint": false,
-      "start_ms": 367006,
-      "end_ms": 368768
+      "start_ms": 448520,
+      "end_ms": 450282,
+      "pause_after_actual_ms": 1100,
+      "segment_clip": "segments/05_challenge__s49a_host_de.mp3"
     },
     {
       "id": "s49b",
@@ -765,8 +1272,10 @@
       "translation_zh": "雖然超冷而且熱紅酒真的變貴了，但我實在太喜歡這種溫馨的氣氛了。",
       "rate": 0.78,
       "shadowing_hint": false,
-      "start_ms": 369868,
-      "end_ms": 377178
+      "start_ms": 451382,
+      "end_ms": 458692,
+      "pause_after_actual_ms": 1250,
+      "segment_clip": "segments/05_challenge__s49b_host_de.mp3"
     },
     {
       "id": "s50",
@@ -778,8 +1287,12 @@
       "translation_zh": "",
       "rate": 1.0,
       "shadowing_hint": false,
-      "start_ms": 378428,
-      "end_ms": 382084
+      "start_ms": 459942,
+      "end_ms": 463598,
+      "pause_after_actual_ms": 1000,
+      "segment_clip": "segments/05_challenge__s50_host_tw.mp3",
+      "spoken_text": "好啦，今天就先聊到這邊，我們下集見！",
+      "zh_reading": "ㄏㄠˇ ㄌㄚ˙ ， ㄐㄧㄣ ㄊㄧㄢ ㄐㄧㄡˋ ㄒㄧㄢ ㄌㄧㄠˊ ㄉㄠˋ ㄓㄜˋ ㄅㄧㄢ ， ㄨㄛˇ ㄇㄣˊ ㄒㄧㄚˋ ㄐㄧˊ ㄐㄧㄢˋ ！"
     },
     {
       "id": "s51",
@@ -791,8 +1304,10 @@
       "translation_zh": "祝大家聖誕快樂，我們下次見！掰掰！",
       "rate": 0.8,
       "shadowing_hint": false,
-      "start_ms": 383084,
-      "end_ms": 387362
+      "start_ms": 464598,
+      "end_ms": 468876,
+      "pause_after_actual_ms": 300,
+      "segment_clip": "segments/05_challenge__s51_host_de.mp3"
     }
   ],
   "vocabulary": [
@@ -869,20 +1384,23 @@
     ]
   },
   "loudnorm_metrics": {
-    "input_i": "-19.16",
+    "input_i": "-19.03",
     "input_tp": "-2.38",
-    "input_lra": "4.60",
-    "input_thresh": "-29.52",
-    "output_i": "-16.08",
+    "input_lra": "4.40",
+    "input_thresh": "-29.51",
+    "output_i": "-16.04",
     "output_tp": "-1.50",
-    "output_lra": "4.50",
-    "output_thresh": "-26.43",
+    "output_lra": "4.10",
+    "output_thresh": "-26.53",
     "normalization_type": "dynamic",
-    "target_offset": "0.08"
+    "target_offset": "0.04"
   },
   "tts_provider": "azure",
   "voices": {
     "host_tw": "zh-TW-HsiaoChen:DragonLatestNeural",
     "host_de": "de-DE-Florian:DragonHDLatestNeural"
-  }
+  },
+  "zh_pronunciation_report": "ep001_munich_christmas_zh_pronunciation_report.md",
+  "review_report": "ep001_munich_christmas_review_report.md",
+  "review_status": "PASS"
 }

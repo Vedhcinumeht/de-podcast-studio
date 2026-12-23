@@ -3,7 +3,10 @@ Broadcast-Grade Podcast Audio Mastering & Packaging Engine.
 - Trims unstable TTS head/tail silences cleanly (avoiding choppy cuts with safety padding)
 - Applies vocal broadcast EQ + gentle compression + per-speaker loudness matching (-16 LUFS)
 - Mixes acoustic intro/outro jingles (with smooth ducking) and section transition chimes
-- Records millisecond-accurate timestamps for synced transcript UI & ID3 MP3 chapters
+- Exports individual per-segment clips (build/segments/*.mp3) AND mastered per-section slices
+  (build/sections/01_intro.mp3 .. 05_challenge.mp3) directly into the repository for review & reuse
+- Records millisecond-accurate timestamps, Chinese pronunciation audit metadata, and German
+  vocab_drill spelling audit metadata for synced transcript UI, ID3 chapters & review_loop.py
 - Exports standalone vocab audio clips + Anki TSV deck
 """
 from __future__ import annotations
@@ -17,6 +20,7 @@ from mutagen.id3 import CHAP, CTOC, ID3, TIT2, TPE1, TALB, CTOCFlags
 from pydub import AudioSegment
 from pydub.silence import detect_leading_silence
 
+from linter import load_blueprint
 from sound_design import ensure_all_assets
 
 
@@ -130,6 +134,12 @@ def _write_id3_chapters(mp3_path: Path, title: str, chapters: list[dict[str, Any
     tags.save(str(mp3_path), v2_version=3)
 
 
+def _clear_mp3_dir(directory: Path) -> None:
+    directory.mkdir(parents=True, exist_ok=True)
+    for old in directory.glob("*.mp3"):
+        old.unlink(missing_ok=True)
+
+
 def master_episode(
     script_data: dict[str, Any],
     synthesized_segments: list[dict[str, Any]],
@@ -137,9 +147,11 @@ def master_episode(
     assets_dir: Path,
     bitrate: str = "96k",
 ) -> dict[str, Any]:
-    """Assembles, masters, tags, and packages a complete podcast episode."""
+    """Assembles, masters, slices (per-section & per-segment), tags, and packages a complete podcast episode."""
     output_dir.mkdir(parents=True, exist_ok=True)
     assets = ensure_all_assets(assets_dir)
+    bp = load_blueprint()
+    bp_section_map = {s["id"]: s for s in (bp.get("sections") or [])}
 
     intro_music = AudioSegment.from_wav(str(assets["intro"])).set_frame_rate(44100).set_channels(2)
     outro_music = AudioSegment.from_wav(str(assets["outro"])).set_frame_rate(44100).set_channels(2)
@@ -155,25 +167,36 @@ def master_episode(
     timeline_records: list[dict[str, Any]] = []
     chapters: list[dict[str, Any]] = []
     current_section: str | None = None
+    section_counter = 0
+
     vocab_clips_dir = output_dir / "vocab_clips"
-    vocab_clips_dir.mkdir(exist_ok=True)
+    segments_dir = output_dir / "segments"
+    sections_dir = output_dir / "sections"
+    _clear_mp3_dir(vocab_clips_dir)
+    _clear_mp3_dir(segments_dir)
+    _clear_mp3_dir(sections_dir)
 
     first_voice_pos = len(timeline)
 
     for i, seg in enumerate(synthesized_segments):
         section = seg.get("section", "main")
         if section != current_section:
+            section_counter += 1
             if current_section is not None and section in chimes:
                 timeline += AudioSegment.silent(duration=380, frame_rate=44100).set_channels(2)
                 timeline += chimes[section]
                 timeline += AudioSegment.silent(duration=380, frame_rate=44100).set_channels(2)
             elif current_section is not None:
                 timeline += AudioSegment.silent(duration=520, frame_rate=44100).set_channels(2)
-            custom_titles = script_data.get("section_titles", {})
+            custom_titles = script_data.get("section_titles", {}) or {}
+            bp_sec = bp_section_map.get(section, {})
+            default_title = bp_sec.get("default_title") or SECTION_TITLES.get(section, section)
             chapters.append({
+                "order": int(bp_sec.get("order", section_counter)),
                 "section": section,
-                "title": custom_titles.get(section) or SECTION_TITLES.get(section, section),
+                "title": custom_titles.get(section) or default_title,
                 "start_ms": len(timeline),
+                "slice_filename": bp_sec.get("slice_filename") or f"{section_counter:02d}_{section}.mp3",
             })
             current_section = section
 
@@ -181,6 +204,12 @@ def master_episode(
         clip = _trim_silence(clip)
         target_db = -18.5 if seg["lang"] == "de-DE" else -19.0
         clip = _match_rms(clip, target_dbfs=target_db, mood=seg.get("mood", "chat"))
+
+        # Persist every individual segment clip as a clean piece inside build/segments/
+        bp_order = int(bp_section_map.get(section, {}).get("order", section_counter))
+        seg_clip_name = f"{bp_order:02d}_{section}__{seg['id']}_{seg['speaker']}.mp3"
+        seg_clip_out = segments_dir / seg_clip_name
+        clip.set_channels(1).export(str(seg_clip_out), format="mp3", bitrate="64k")
 
         start_ms = len(timeline)
         timeline += clip
@@ -223,7 +252,7 @@ def master_episode(
 
         timeline += AudioSegment.silent(duration=pause_ms, frame_rate=44100).set_channels(2)
 
-        timeline_records.append({
+        rec: dict[str, Any] = {
             "id": seg["id"],
             "section": section,
             "speaker": seg["speaker"],
@@ -235,7 +264,23 @@ def master_episode(
             "shadowing_hint": bool(seg.get("shadowing_hint", False)),
             "start_ms": start_ms,
             "end_ms": end_ms,
-        })
+            "pause_after_actual_ms": pause_ms,
+            "segment_clip": f"segments/{seg_clip_name}",
+        }
+        if seg.get("anki_clip_name"):
+            rec["anki_clip_name"] = seg["anki_clip_name"]
+        if seg.get("spoken_text") and (seg["lang"] == "zh-TW" or seg["spoken_text"] != seg["text"]):
+            rec["spoken_text"] = seg["spoken_text"]
+        if seg.get("zh_reading"):
+            rec["zh_reading"] = seg["zh_reading"]
+        if seg.get("pronunciation_fixes"):
+            rec["pronunciation_fixes"] = seg["pronunciation_fixes"]
+        if seg.get("vocab_drill_meta"):
+            # Store portable metadata without host-specific temp cache path
+            vmeta = dict(seg["vocab_drill_meta"])
+            vmeta.pop("spelling_audio_path", None)
+            rec["vocab_drill"] = vmeta
+        timeline_records.append(rec)
 
     # Overlay intro tail gently under the opening words
     timeline = timeline.overlay(intro_tail, position=first_voice_pos)
@@ -256,6 +301,31 @@ def master_episode(
     # Remove huge raw wav to keep workspace clean
     raw_wav.unlink(missing_ok=True)
 
+    # Export canonical per-section mastered audio slices into build/sections/ (committed to repo!)
+    mastered_audio = AudioSegment.from_mp3(str(final_mp3))
+    section_slices: list[dict[str, Any]] = []
+    for idx, ch in enumerate(chapters):
+        slice_start = 0 if idx == 0 else max(0, int(ch["start_ms"]) - 600)
+        slice_end = int(chapters[idx + 1]["start_ms"]) if idx + 1 < len(chapters) else len(mastered_audio)
+        slice_fname = ch["slice_filename"]
+        slice_path = sections_dir / slice_fname
+        sec_audio = mastered_audio[slice_start:slice_end]
+        sec_audio.export(str(slice_path), format="mp3", bitrate=bitrate)
+        rel_slice = f"sections/{slice_fname}"
+        ch["end_ms"] = slice_end
+        ch["duration_ms"] = len(sec_audio)
+        ch["slice_path"] = rel_slice
+        section_slices.append({
+            "order": ch["order"],
+            "section": ch["section"],
+            "title": ch["title"],
+            "slice_path": rel_slice,
+            "start_ms": slice_start,
+            "end_ms": slice_end,
+            "duration_ms": len(sec_audio),
+            "size_kb": round(slice_path.stat().st_size / 1024.0, 1),
+        })
+
     # Export Anki TSV deck
     anki_path = output_dir / f"{ep_slug}_anki.tsv"
     vocab_list = script_data.get("vocabulary", [])
@@ -269,15 +339,17 @@ def master_episode(
 
     manifest = {
         "episode_id": ep_slug,
+        "blueprint_version": bp.get("version", "2.0"),
         "title": script_data.get("title", ""),
         "subtitle": script_data.get("subtitle", ""),
         "level": script_data.get("level", "A2 → B1"),
         "date": script_data.get("date", ""),
         "source_urls": script_data.get("source_urls", []),
         "duration_ms": len(timeline),
-        "mp3_path": str(final_mp3),
-        "anki_tsv_path": str(anki_path),
+        "mp3_path": final_mp3.name,
+        "anki_tsv_path": anki_path.name,
         "chapters": chapters,
+        "section_slices": section_slices,
         "segments": timeline_records,
         "vocabulary": vocab_list,
         "grammar_focus": script_data.get("grammar_focus", {}),

@@ -25,7 +25,9 @@ from xml.sax.saxutils import escape as xml_escape
 
 import edge_tts
 
+from de_spelling import parse_vocab_drill, synthesize_vocab_drill_segment
 from linter import normalize_for_tts
+from zh_pronunciation import resolve_zh_pronunciation
 
 try:
     from opencc import OpenCC
@@ -365,8 +367,26 @@ async def synthesize_script_segments(
         if profile.lang != lang:
             raise ValueError(f"Segment {seg['id']} lang={lang} does not match speaker profile lang={profile.lang}")
 
-        raw_text = seg.get("tts_text") or seg["text"]
-        spoken_text = normalize_for_tts(raw_text, lang, lexicon)
+        zh_reading = ""
+        pron_fixes: list[dict[str, str]] = []
+        if lang == "zh-TW":
+            zh_res = resolve_zh_pronunciation(seg, lexicon)
+            spoken_text = zh_res.spoken_text
+            zh_reading = zh_res.annotated_zhuyin
+            pron_fixes = [
+                {
+                    "source": fx.source,
+                    "from": fx.src,
+                    "to": fx.dst,
+                    "from_zhuyin": fx.src_zhuyin,
+                    "to_zhuyin": fx.dst_zhuyin,
+                }
+                for fx in zh_res.applied_fixes
+            ]
+        else:
+            raw_text = seg.get("tts_text") or seg["text"]
+            spoken_text = normalize_for_tts(raw_text, lang, lexicon)
+
         if profile.convert_t2s and _T2S is not None:
             spoken_text = _T2S.convert(spoken_text)
 
@@ -394,7 +414,29 @@ async def synthesize_script_segments(
         rate_str = _rate_to_pct_str(eff_rate)
         intonation = seg.get("intonation")
 
-        if profile.provider == "azure":
+        vocab_drill_meta: dict[str, Any] | None = None
+        if lang == "de-DE" and seg.get("vocab_drill"):
+            drill_spec, drill_errs = parse_vocab_drill(seg, lexicon)
+            if drill_errs or drill_spec is None:
+                raise ValueError(f"Invalid vocab_drill on segment {seg['id']}: {drill_errs}")
+            out_path, _, vocab_drill_meta = await synthesize_vocab_drill_segment(
+                spec=drill_spec,
+                profile=profile,
+                lexicon=lexicon,
+                cache_dir=cache_dir,
+                rate_str=rate_str,
+                azure_pitch=azure_pitch,
+                edge_pitch=edge_pitch,
+                volume=volume,
+                region=region,
+                api_key=api_key,
+                sem=sem,
+                build_azure_ssml_fn=_build_azure_ssml,
+                synth_azure_fn=_synthesize_azure_one,
+                synth_edge_fn=_synthesize_edge_one,
+                normalize_fn=normalize_for_tts,
+            )
+        elif profile.provider == "azure":
             style = seg.get("style") or mood.get("style")
             style_deg = seg.get("style_degree")
             ssml = _build_azure_ssml(
@@ -423,6 +465,12 @@ async def synthesize_script_segments(
 
         enriched = dict(seg)
         enriched["spoken_text"] = spoken_text
+        if zh_reading:
+            enriched["zh_reading"] = zh_reading
+        if pron_fixes:
+            enriched["pronunciation_fixes"] = pron_fixes
+        if vocab_drill_meta:
+            enriched["vocab_drill_meta"] = vocab_drill_meta
         enriched["provider"] = profile.provider
         enriched["voice_id"] = profile.voice_id
         enriched["applied_mood"] = mood_name

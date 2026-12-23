@@ -1,0 +1,110 @@
+# Canonical Episode Blueprint Contract for DE Podcast Studio (A2 -> B1)
+# Defines every section in strict order so every episode shares a stable pedagogical architecture,
+# predictable pacing, and machine-verifiable quality invariants.
+
+version: "2.0"
+target_level: "A2 -> B1"
+audience: "母語為台灣繁體中文、德文程度 A2 正在邁向 B1 的學習者"
+
+global_invariants:
+  strict_section_order: true
+  require_all_sections: true
+  require_translation_on_de: true
+  min_vocabulary_count: 5
+  max_vocabulary_count: 8
+  min_grammar_points: 1
+  min_source_urls: 1
+  de_min_pause_after_ms: 1100
+  speaker_switch_min_pause_ms: 1000
+  zh_max_chars_per_turn: 105
+  # Meta-talk phrases that waste listener time explaining podcast mechanics
+  forbidden_meta_phrases:
+    - "我們等一下會先"
+    - "節目規則"
+    - "第一個部分我們要"
+    - "首先我們會用慢速"
+    - "接下來進入我們的第一單元"
+    - "這是一檔專為"
+
+sections:
+  - id: "intro"
+    order: 1
+    slice_filename: "01_intro.mp3"
+    default_title: "1. 開場暖身"
+    purpose: "零廢話直切今日德國時事主題，用雙人自然寒暄與情境提問在 25-40 秒內建立好奇心。"
+    pedagogical_goal: "喚醒主題背景知識（Schema Activation），用簡短日常問候讓 A2 聽眾安心進入德語情境。"
+    allowed_speakers: ["host_tw", "host_de"]
+    required_speakers: ["host_tw", "host_de"]
+    min_segments: 4
+    max_segments: 8
+    de_rate_range: [0.75, 0.82]
+    de_max_words_per_segment: 18
+    single_sentence_per_de_segment: false
+    forbid_meta_talk: true
+    require_vocab_drills: false
+
+  - id: "story_slow"
+    order: 2
+    slice_filename: "02_story_slow.mp3"
+    default_title: "2. 今日新聞實況（慢速逐句）"
+    purpose: "Lukas 以穩定慢速（0.74x）逐句朗讀今日時事短文，每句獨立成段並留出超過一秒思考空檔。"
+    pedagogical_goal: "降低 A2 聽眾工作記憶負荷：一句一段＋1.1-1.3 秒消化留白，建立全文核心大意理解。"
+    allowed_speakers: ["host_de"]
+    required_speakers: ["host_de"]
+    min_segments: 8
+    max_segments: 15
+    de_rate_range: [0.72, 0.76]
+    de_max_words_per_segment: 26
+    single_sentence_per_de_segment: true
+    min_pause_after_ms: 1200
+    require_vocab_drills: false
+
+  - id: "breakdown"
+    order: 3
+    slice_filename: "03_breakdown.mp3"
+    default_title: "3. 焦點對談與單字拆解"
+    purpose: "小安與 Lukas 以台灣視角切入文化對比與 B1 關鍵字詞、句型，並對每個核心單字執行慢速示範與逐字母拼讀。"
+    pedagogical_goal: "把剛剛聽到的關鍵詞拆解成可記憶的詞性、拼法（含 Umlaut / scharfes S 明講）與生活例句，搭配跟讀留白內化。"
+    allowed_speakers: ["host_tw", "host_de"]
+    required_speakers: ["host_tw", "host_de"]
+    min_segments: 12
+    max_segments: 34
+    de_rate_range: [0.73, 0.80]
+    de_max_words_per_segment: 24
+    single_sentence_per_de_segment: false
+    require_vocab_drills: true
+    min_vocab_drills: 5
+    require_drill_for_all_anki_clips: true
+
+  - id: "story_normal"
+    order: 4
+    slice_filename: "04_story_normal.mp3"
+    default_title: "4. 完整回顧（自然清楚語速）"
+    purpose: "Lukas 以自然清楚語速（0.84x）完整重念一次新聞短文，與慢速版逐句對齊。"
+    pedagogical_goal: "讓聽眾在學會單字與句型後立刻重聽同一篇短文，獲得「剛剛聽不懂、現在全聽懂了！」的成就感（i+1 鞏固）。"
+    allowed_speakers: ["host_de"]
+    required_speakers: ["host_de"]
+    min_segments: 8
+    max_segments: 15
+    de_rate_range: [0.82, 0.86]
+    de_max_words_per_segment: 26
+    single_sentence_per_de_segment: true
+    must_align_with_section: "story_slow"
+    min_pause_after_ms: 1100
+    require_vocab_drills: false
+
+  - id: "challenge"
+    order: 5
+    slice_filename: "05_challenge.mp3"
+    default_title: "5. 互動問答與道別"
+    purpose: "Lukas 拋出 1 題貼近今日主題的開放式生活提問＋5 秒思考跟讀留白，示範自然回應後與小安溫馨道別。"
+    pedagogical_goal: "從被動聽力跨出主動口說輸出（Output Practice），用本集剛學的 B1 句型組織自己的想法。"
+    allowed_speakers: ["host_tw", "host_de"]
+    required_speakers: ["host_tw", "host_de"]
+    min_segments: 4
+    max_segments: 8
+    de_rate_range: [0.75, 0.82]
+    de_max_words_per_segment: 26
+    require_shadowing_prompt: true
+    min_challenge_pause_ms: 4500
+    require_vocab_drills: false

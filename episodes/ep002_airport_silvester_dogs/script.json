@@ -145,7 +145,14 @@
       "lang": "zh-TW",
       "mood": "shocked",
       "text": "真的假的？帶狗狗去機場跨年？而且今天慕尼黑新聞都在講這件事，快說說今年到底有什麼特別方案！",
-      "pause_after_ms": 1050
+      "pause_after_ms": 1050,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "狗狗": "狗勾"
+        },
+        "notes": "「狗狗」台灣口語唸三聲＋一聲（狗勾 ㄍㄡˇ ㄍㄡ）"
+      }
     },
     {
       "id": "s06",
@@ -276,7 +283,14 @@
       "lang": "zh-TW",
       "mood": "curious",
       "text": "哇，機場居然會為了狗狗免費開放十二小時停車！在台灣通常只有台北一零一這種官方煙火，德國是連路邊都在放鞭炮嗎？",
-      "pause_after_ms": 1000
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "狗狗": "狗勾"
+        },
+        "notes": "「狗狗」台灣口語唸三聲＋一聲（狗勾 ㄍㄡˇ ㄍㄡ）"
+      }
     },
     {
       "id": "s18a",
@@ -331,7 +345,13 @@
       "translation_zh": "鞭炮、爆竹（單數 / 複數）",
       "shadowing_hint": true,
       "pause_after_ms": 2400,
-      "anki_clip_name": "vocab_02_boeller"
+      "anki_clip_name": "vocab_02_boeller",
+      "vocab_drill": {
+        "phrase": "der Böller",
+        "spell": "Böller",
+        "letter_gap_ms": 350,
+        "example": "die Böller."
+      }
     },
     {
       "id": "s21",
@@ -353,7 +373,13 @@
       "translation_zh": "煙火禁令。機場實施煙火禁令。",
       "shadowing_hint": true,
       "pause_after_ms": 3400,
-      "anki_clip_name": "vocab_01_feuerwerksverbot"
+      "anki_clip_name": "vocab_01_feuerwerksverbot",
+      "vocab_drill": {
+        "phrase": "das Feuerwerksverbot",
+        "spell": "Feuerwerksverbot",
+        "letter_gap_ms": 350,
+        "example": "Am Flughafen gilt ein Feuerwerksverbot."
+      }
     },
     {
       "id": "s23",
@@ -362,7 +388,14 @@
       "lang": "zh-TW",
       "mood": "curious",
       "text": "還有你剛剛一直用一個很可愛的字稱呼狗狗，聽起來好像在講「四條腿的朋友」？",
-      "pause_after_ms": 1000
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "狗狗": "狗勾"
+        },
+        "notes": "「狗狗」台灣口語唸三聲＋一聲（狗勾 ㄍㄡˇ ㄍㄡ）"
+      }
     },
     {
       "id": "s24a",
@@ -386,7 +419,13 @@
       "translation_zh": "毛小孩、四條腿的朋友（單數 / 複數）",
       "shadowing_hint": true,
       "pause_after_ms": 2600,
-      "anki_clip_name": "vocab_03_vierbeiner"
+      "anki_clip_name": "vocab_03_vierbeiner",
+      "vocab_drill": {
+        "phrase": "der Vierbeiner",
+        "spell": "Vierbeiner",
+        "letter_gap_ms": 350,
+        "example": "die Vierbeiner."
+      }
     },
     {
       "id": "s25",
@@ -395,7 +434,14 @@
       "lang": "zh-TW",
       "mood": "aside",
       "text": "好可愛的講法！對了，免費停車要帶狗狗去管理中心給工作人員驗證票券，這裡的動詞片語超級實用：",
-      "pause_after_ms": 1000
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "狗狗": "狗勾"
+        },
+        "notes": "「狗狗」台灣口語唸三聲＋一聲（狗勾 ㄍㄡˇ ㄍㄡ）"
+      }
     },
     {
       "id": "s26",
@@ -408,7 +454,13 @@
       "translation_zh": "請人驗證票券。我請工作人員幫停車券驗證消磁。",
       "shadowing_hint": true,
       "pause_after_ms": 3400,
-      "anki_clip_name": "vocab_04_entwerten_lassen"
+      "anki_clip_name": "vocab_04_entwerten_lassen",
+      "vocab_drill": {
+        "phrase": "entwerten lassen",
+        "spell": "entwerten lassen",
+        "letter_gap_ms": 350,
+        "example": "Ich lasse das Parkticket entwerten."
+      }
     },
     {
       "id": "s27",
@@ -417,7 +469,14 @@
       "lang": "zh-TW",
       "mood": "shocked",
       "text": "真的要特別提醒大家要帶狗去給人員看！不過聽說機場旁還有飯店辦狗狗跨年晚宴，真的假的？",
-      "pause_after_ms": 1000
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "狗狗": "狗勾"
+        },
+        "notes": "「狗狗」台灣口語唸三聲＋一聲（狗勾 ㄍㄡˇ ㄍㄡ）"
+      }
     },
     {
       "id": "s28a",
@@ -448,7 +507,14 @@
       "lang": "zh-TW",
       "mood": "excited",
       "text": "居然還有專屬攝影師，狗狗過得比我們還高級！不過紐倫堡機場的安靜專區已經全部額滿，這個形容詞超好用：",
-      "pause_after_ms": 1000
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "狗狗": "狗勾"
+        },
+        "notes": "「狗狗」台灣口語唸三聲＋一聲（狗勾 ㄍㄡˇ ㄍㄡ）"
+      }
     },
     {
       "id": "s30",
@@ -461,7 +527,13 @@
       "translation_zh": "額滿。安靜專區已經客滿了。",
       "shadowing_hint": true,
       "pause_after_ms": 3000,
-      "anki_clip_name": "vocab_05_ausgebucht"
+      "anki_clip_name": "vocab_05_ausgebucht",
+      "vocab_drill": {
+        "phrase": "ausgebucht",
+        "spell": "ausgebucht",
+        "letter_gap_ms": 350,
+        "example": "Die Ruhezone ist schon ausgebucht."
+      }
     },
     {
       "id": "s31",
@@ -483,7 +555,13 @@
       "translation_zh": "為了讓⋯⋯。我們自己帶水，好讓狗狗有水喝。",
       "shadowing_hint": true,
       "pause_after_ms": 4200,
-      "anki_clip_name": "vocab_06_damit"
+      "anki_clip_name": "vocab_06_damit",
+      "vocab_drill": {
+        "phrase": "damit",
+        "spell": "damit",
+        "letter_gap_ms": 350,
+        "example": "Wir bringen Wasser mit, damit der Hund trinken kann."
+      }
     },
     {
       "id": "s33",
@@ -682,7 +760,7 @@
       "speaker": "host_de",
       "lang": "de-DE",
       "mood": "excited",
-      "rate": 0.80,
+      "rate": 0.8,
       "text": "Kommt alle gut ins neue Jahr und bis zum nächsten Mal! Tschüss!",
       "translation_zh": "祝大家順利迎接新年，我們下次見！掰掰！",
       "pause_after_ms": 300

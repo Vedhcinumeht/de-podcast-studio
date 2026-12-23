@@ -139,7 +139,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
     <section id="tab-grammar" class="hidden space-y-4">
       <div id="grammar-box" class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 space-y-4"></div>
       <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 space-y-2">
-        <h3 class="text-sm font-semibold">📰 本集真實新聞來源（2026 年 12 月慕尼黑）</h3>
+        <h3 class="text-sm font-semibold">📰 本集真實新聞來源</h3>
         <ul id="sources-list" class="list-disc pl-5 text-xs space-y-1 text-[var(--link)]"></ul>
       </div>
     </section>
@@ -281,12 +281,20 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
         ? `<span class="text-xs text-[var(--muted-foreground)] font-mono">${Math.round(seg.rate * 100)}% 慢速</span>`
         : "";
 
+      const drillTag = seg.vocab_drill
+        ? `<span class="px-2 py-0.5 rounded text-xs font-medium border border-[var(--border)] text-[var(--primary)]">🔤 慢速拼讀</span>`
+        : "";
+      const drillLine = seg.vocab_drill && seg.vocab_drill.display_spelling
+        ? `<p class="de-text text-xs font-mono text-[var(--primary)] pt-0.5">${seg.vocab_drill.phrase} · ${seg.vocab_drill.display_spelling}</p>`
+        : "";
+
       card.innerHTML = `
         <div class="flex flex-wrap items-center justify-between gap-2">
-          <div class="flex flex-wrap items-center gap-1.5">${badge}${shadowTag}${speedTag}</div>
+          <div class="flex flex-wrap items-center gap-1.5">${badge}${drillTag}${shadowTag}${speedTag}</div>
           <span class="text-xs font-mono tabular-nums text-[var(--muted-foreground)]">${fmtTime(seg.start_ms / 1000)}</span>
         </div>
         <p class="text-sm leading-relaxed ${isDe ? 'de-text font-medium' : 'zh-host-text'}">${seg.text}</p>
+        ${drillLine}
         ${seg.translation_zh ? `<p class="zh-trans-text text-xs text-[var(--muted-foreground)] leading-relaxed">${seg.translation_zh}</p>` : ""}
       `;
       card.addEventListener("click", () => {
