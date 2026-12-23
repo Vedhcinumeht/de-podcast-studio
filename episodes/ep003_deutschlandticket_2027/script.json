@@ -1,0 +1,827 @@
+{
+  "episode_id": "ep003_deutschlandticket_2027",
+  "title": "EP03｜德國交通月票元旦漲到 66.8 歐！舊合約沒按同意小心被停卡，台灣月票比一比",
+  "subtitle": "Alltagsgespräch München 2026: Deutschlandticket 2027 — Preis, Zustimmung & Kündigungsfrist",
+  "level": "A2 → B1 慢速逐句日常對話",
+  "date": "2026-12-23",
+  "source_urls": [
+    "https://www.bundesregierung.de/breg-de/aktuelles/deutschlandticket-2134074",
+    "https://www.muenchen.de/verkehr/deutschlandticket-preis-gueltigkeit-abo",
+    "https://www.bahn.de/faq/deutschlandticket-neuer-preis",
+    "https://www.mvg.de/news/tarifwechsel.html"
+  ],
+  "section_titles": {
+    "intro": "1. 開場直擊月票漲價",
+    "story_slow": "2. 全德月票新制實況（慢速逐句）",
+    "breakdown": "3. 漲價、同意與取消死線對談",
+    "story_normal": "4. 完整回顧（自然清楚語速）",
+    "challenge": "5. 互動問答與道別"
+  },
+  "grammar_focus": {
+    "title": "日常聊天現學現賣的 B1 句型：von ... auf ... steigen（漲價必備）＋ um ... zu（為了要⋯⋯）",
+    "points": [
+      {
+        "pattern": "Der Preis steigt von [舊價] auf [新價].",
+        "explanation_tw": "在德國聊房租、咖啡或車票漲價超高頻！用介系詞 von（從）搭配 auf（漲到），動詞放 steigen，一眼就能講清楚價格變化。",
+        "example_de": "Der Preis steigt von dreiundsechzig auf sechsundsechzig Euro achtzig.",
+        "example_tw": "價格從六十三歐元漲到六十六點八歐元。"
+      },
+      {
+        "pattern": "..., um + ... + zu + 動詞原形（句尾）",
+        "explanation_tw": "跟上集主詞不同時用的 damit 剛好成對！前後動作都是「同一個人」做的時候，用 um ... zu 最簡潔俐落，記得原形動詞丟到句尾。",
+        "example_de": "Viele Leute geben ihre Zustimmung, um das Ticket weiter zu nutzen.",
+        "example_tw": "很多人送出同意確認，為了繼續使用這張月票。"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "german": "der Nahverkehr",
+      "gender": "der",
+      "ipa": "/ˈnaːfɛɐ̯ˌkeːɐ̯/",
+      "meaning_tw": "短程大眾運輸（公車、電車、地鐵、郊區火車、區間車）",
+      "example_de": "Das Ticket gilt nur im Nahverkehr.",
+      "example_tw": "這張票只適用於短程大眾運輸。",
+      "anki_clip_name": "vocab_01_nahverkehr"
+    },
+    {
+      "german": "die Preiserhöhung, die Preiserhöhungen",
+      "gender": "die",
+      "ipa": "/ˈpʁaɪ̯sʔɛɐ̯ˌhøːʊŋ/",
+      "meaning_tw": "漲價、價格調漲（日常新聞與生活討論必備複合名詞）",
+      "example_de": "Die Preiserhöhung gilt ab Januar.",
+      "example_tw": "這次調漲從一月開始生效。",
+      "anki_clip_name": "vocab_02_preiserhoehung"
+    },
+    {
+      "german": "die Zustimmung, die Zustimmungen",
+      "gender": "die",
+      "ipa": "/ˈtsuːˌʃtɪmʊŋ/",
+      "meaning_tw": "同意、核准確認（收到德國合約漲價信常要主動回覆）",
+      "example_de": "Viele Kunden geben ihre Zustimmung.",
+      "example_tw": "很多顧客會送出他們的同意確認。",
+      "anki_clip_name": "vocab_03_zustimmung"
+    },
+    {
+      "german": "kündigen",
+      "gender": "verb",
+      "ipa": "/ˈkʏndɪɡn̩/",
+      "meaning_tw": "解約、取消訂閱（在德國生活絕對必背的第一名生存動詞！）",
+      "example_de": "Ich muss mein Abo bis zum zehnten kündigen.",
+      "example_tw": "我必須在十號前取消我的訂閱。",
+      "anki_clip_name": "vocab_04_kuendigen"
+    },
+    {
+      "german": "ermäßigt",
+      "gender": "adj",
+      "ipa": "/ɛɐ̯ˈmɛːsɪçt/",
+      "meaning_tw": "優惠的、折價的（含 ä 與 ß 兩個特殊字母）",
+      "example_de": "Das Ticket ist für Studierende ermäßigt.",
+      "example_tw": "這張票對學生有優惠價。",
+      "anki_clip_name": "vocab_05_ermaessigt"
+    },
+    {
+      "german": "übertragbar",
+      "gender": "adj",
+      "ipa": "/yːbɐˈtʁaːkbaːɐ̯/",
+      "meaning_tw": "可轉讓的（車票常見 nicht übertragbar＝記名不可轉讓）",
+      "example_de": "Das Deutschlandticket ist nicht übertragbar.",
+      "example_tw": "全德交通月票不可轉讓。",
+      "anki_clip_name": "vocab_06_uebertragbar"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s01",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "excited",
+      "text": "哈囉大家好，我是小安！在德國生活或旅行的人，下禮拜一月一號開始，錢包又要少一點錢了！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「行」（旅行）讀作 ㄒㄧㄥˊ"
+      }
+    },
+    {
+      "id": "s02",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Hallo zusammen! Ich bin Lukas.",
+      "translation_zh": "大家好！我是 Lukas。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s03",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.78,
+      "text": "Ab Januar wird mein Deutschlandticket leider schon wieder teurer.",
+      "translation_zh": "從一月開始，我的全德交通月票可惜又要變貴了。",
+      "pause_after_ms": 1150
+    },
+    {
+      "id": "s04",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Fast vier Euro mehr pro Monat — das merken alle Pendler, okay?",
+      "translation_zh": "每個月多快四歐元——所有通勤族都會很有感，對吧？",
+      "intonation": [
+        {
+          "match": "okay?",
+          "contour": "(0%,+0%) (50%,+10%) (100%,+28%)"
+        }
+      ],
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s05",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "shocked",
+      "text": "真的嗎？全德交通月票又要漲價了！我記得去年才剛調過一次，快說說這次到底漲多少、還有沒有優惠方案？",
+      "pause_after_ms": 1050,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "調過": "條過"
+        },
+        "notes": "破音字「調過」為調整義，實聽原音誤讀 ㄉㄧㄠˋ，校正為 ㄊㄧㄠˊ（條過）；「還有」讀作 ㄏㄞˊ ㄧㄡˇ；「漲價」讀作 ㄓㄤˇ ㄐㄧㄚˋ"
+      }
+    },
+    {
+      "id": "s06",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Ab dem ersten Januar zweitausendsiebenundzwanzig wird das Deutschlandticket erneut teurer.",
+      "translation_zh": "從二零二七年一月一日開始，全德交通月票將再度漲價。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s07",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Der Preis steigt von dreiundsechzig auf sechsundsechzig Euro achtzig pro Monat.",
+      "translation_zh": "價格從每個月六十三歐元漲到六十六點八歐元。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s08",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Grund dafür ist ein neuer Preisindex, den die Verkehrsminister der Bundesländer beschlossen haben.",
+      "translation_zh": "原因是各邦交通部長所決定的新價格指數首次生效。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s09",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Insgesamt nutzen aktuell rund vierzehneinhalb Millionen Menschen in ganz Deutschland dieses digitale Ticket.",
+      "translation_zh": "目前全德國大約有一千四百五十萬人在使用這張數位月票。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s10",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Es gilt deutschlandweit im Nahverkehr, also in Bussen, Trams, U-Bahnen, S-Bahnen und Regionalzügen.",
+      "translation_zh": "它適用於全德國的短程大眾運輸，包含公車、路面電車、地鐵、郊區火車和區間車。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s11",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_ironic",
+      "rate": 0.74,
+      "text": "Im Fernverkehr darf man damit aber nicht fahren — schnelle Züge wie der ICE bleiben ausgeschlossen.",
+      "translation_zh": "但不能拿它來搭長途列車——像 ICE 這種高鐵快車是不包含在內的。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s12",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Bei vielen laufenden Abos passt sich der neue Preis ab Januar einfach automatisch an.",
+      "translation_zh": "很多現有的訂閱戶，一月起價格會直接自動調整。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s13",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Bei manchen älteren Verträgen brauchen die Anbieter jedoch zuerst eine aktive Zustimmung der Kunden.",
+      "translation_zh": "不過部分較舊的合約，業者必須先獲得顧客的主動同意。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s14",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Wer sein Abo pausieren möchte, muss es spätestens bis zum zehnten eines Monats kündigen.",
+      "translation_zh": "想暫停訂閱的人，最晚必須在每個月十號之前取消訂閱。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s15",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Günstiger bleibt es in Bayern für Studierende, Auszubildende und Freiwillige: Sie zahlen sechsundvierzig Euro achtzig.",
+      "translation_zh": "在巴伐利亞，學生、學徒和志工還是比較便宜：他們只要付四十六點八歐元。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s16",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Und eines ist überall gleich: Das Ticket ist persönlich und nicht übertragbar, sodass man es nicht teilen kann.",
+      "translation_zh": "還有一點各地都一樣：這張票是記名而且不可轉讓的，所以不能跟別人共用。",
+      "pause_after_ms": 1350
+    },
+    {
+      "id": "s17",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "shocked",
+      "text": "哇，從六十三漲到六十六點八歐元，換算台幣每個月超過兩千兩百塊了！跟台灣的月票比起來真的差蠻多。",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「差」（差蠻多）讀作 ㄔㄚˋ（台灣口語自然讀音）"
+      }
+    },
+    {
+      "id": "s18a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Ja, das stimmt! In Taiwan ist der Nahverkehr wirklich super günstig.",
+      "translation_zh": "沒錯！台灣的大眾運輸真的超級便宜。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s18b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.76,
+      "text": "Bei uns fing das Ticket vor dreieinhalb Jahren mit neunundvierzig Euro an.",
+      "translation_zh": "我們這邊這張票三年半前是從四十九歐元開始的。",
+      "pause_after_ms": 1150
+    },
+    {
+      "id": "s18c",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.76,
+      "text": "Erst achtundfünfzig, dann dreiundsechzig, und ab Januar sechsundsechzig Euro achtzig.",
+      "translation_zh": "先是五十八，接著六十三，一月起變成六十六點八歐元。",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s19",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "難怪德國人都在哀號！不過這張票還是很方便，因為短程大眾運輸全都包了。這個必學單字是：",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s20",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "der Nahverkehr. Das Ticket gilt nur im Nahverkehr.",
+      "translation_zh": "短程大眾運輸。這張票只適用於短程大眾運輸。",
+      "shadowing_hint": true,
+      "pause_after_ms": 3600,
+      "anki_clip_name": "vocab_01_nahverkehr",
+      "vocab_drill": {
+        "phrase": "der Nahverkehr",
+        "spell": "Nahverkehr",
+        "letter_gap_ms": 350,
+        "example": "Das Ticket gilt nur im Nahverkehr."
+      }
+    },
+    {
+      "id": "s21",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "講到漲價，新聞裡「從舊價漲到新價」超實用！記得用「從」搭配「到」再接動詞「上升」，房租、咖啡跟車票都能套用。我們來念「漲價」這個複合名詞：",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s22",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Preiserhöhung. Die Preiserhöhung gilt ab Januar.",
+      "translation_zh": "漲價、調漲。這次調漲從一月開始生效。",
+      "shadowing_hint": true,
+      "pause_after_ms": 3200,
+      "anki_clip_name": "vocab_02_preiserhoehung",
+      "vocab_drill": {
+        "phrase": "die Preiserhöhung",
+        "spell": "Preiserhöhung",
+        "letter_gap_ms": 350,
+        "example": "Die Preiserhöhung gilt ab Januar."
+      }
+    },
+    {
+      "id": "s23",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Der Preis steigt von dreiundsechzig auf sechsundsechzig Euro achtzig.",
+      "translation_zh": "價格從六十三歐元漲到六十六點八歐元。（重點句型：von ... auf ... steigen！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 4000
+    },
+    {
+      "id": "s24",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "curious",
+      "text": "可是新聞還提到一個超重要的提醒：有些人的舊合約如果不主動確認，可能會沒辦法續訂？那是什麼狀況？",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「重」（重要）讀作 ㄓㄨㄥˋ；「還提到」讀作 ㄏㄞˊ ㄊㄧˊ ㄉㄠˋ"
+      }
+    },
+    {
+      "id": "s25a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.77,
+      "text": "Genau! Manche Anbieter schicken dir jetzt eine E-Mail.",
+      "translation_zh": "沒錯！有些業者現在會寄一封電子郵件給你。",
+      "pause_after_ms": 1150
+    },
+    {
+      "id": "s25b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.76,
+      "text": "Ohne deine Zustimmung läuft das alte Abo sonst nicht weiter.",
+      "translation_zh": "沒有你的同意確認，原本的舊訂閱就不會繼續延續。",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s26",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "在德國收到業者的信真的不能當廣告刪掉！這個關鍵字就是「同意、核准」：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「當」（當廣告）讀作 ㄉㄤˋ（視作）"
+      }
+    },
+    {
+      "id": "s27",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Zustimmung. Viele Kunden geben ihre Zustimmung.",
+      "translation_zh": "同意、核准確認。很多顧客會送出他們的同意確認。",
+      "shadowing_hint": true,
+      "pause_after_ms": 3000,
+      "anki_clip_name": "vocab_03_zustimmung",
+      "vocab_drill": {
+        "phrase": "die Zustimmung",
+        "spell": "Zustimmung",
+        "letter_gap_ms": 350,
+        "example": "Viele Kunden geben ihre Zustimmung."
+      }
+    },
+    {
+      "id": "s28",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "而且德國的訂閱制跟台灣很不一樣，台灣不想買下個月不續就好，德國要主動取消，超過每個月十號就來不及了！",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s29",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "kündigen. Ich muss mein Abo bis zum zehnten kündigen.",
+      "translation_zh": "解約、取消訂閱。我必須在十號前取消我的訂閱。",
+      "shadowing_hint": true,
+      "pause_after_ms": 3800,
+      "anki_clip_name": "vocab_04_kuendigen",
+      "vocab_drill": {
+        "phrase": "kündigen",
+        "spell": "kündigen",
+        "letter_gap_ms": 350,
+        "example": "Ich muss mein Abo bis zum zehnten kündigen."
+      }
+    },
+    {
+      "id": "s30",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "curious",
+      "text": "那除了原價六十六點八歐元，在慕尼黑的學生或是上班族，有沒有機會買到比較便宜的月票？",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「便」（便宜）讀作 ㄆㄧㄢˊ ㄧˊ"
+      }
+    },
+    {
+      "id": "s31a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Klar, zum Glück gibt es Rabatte!",
+      "translation_zh": "當然，幸好有折扣優惠！",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s31b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.76,
+      "text": "Für Studierende in Bayern kostet das ermäßigte Ticket sechsundvierzig Euro achtzig.",
+      "translation_zh": "對巴伐利亞的學生來說，優惠月票只要四十六點八歐元。",
+      "pause_after_ms": 1150
+    },
+    {
+      "id": "s31c",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.76,
+      "text": "Und beim Jobticket mit Rabatt sind es dreiundsechzig Euro sechsundvierzig.",
+      "translation_zh": "至於有公司補助的員工優惠月票，則是六十三點四六歐元。",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s32",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "有補貼真的差很多！把「優惠價、打折的」這個形容詞記起來，裡面有兩個德國特殊字母，要特別聽清楚拼法：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「差」（差很多）讀作 ㄔㄚˋ；「折」（打折）讀作 ㄓㄜˊ"
+      }
+    },
+    {
+      "id": "s33",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "ermäßigt. Das Ticket ist für Studierende ermäßigt.",
+      "translation_zh": "優惠的、折價的。這張票對學生有優惠價。",
+      "shadowing_hint": true,
+      "pause_after_ms": 3400,
+      "anki_clip_name": "vocab_05_ermaessigt",
+      "vocab_drill": {
+        "phrase": "ermäßigt",
+        "spell": "ermäßigt",
+        "letter_gap_ms": 350,
+        "example": "Das Ticket ist für Studierende ermäßigt."
+      }
+    },
+    {
+      "id": "s34",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "aside",
+      "text": "還有這張月票跟台灣定期票一樣是記名的，不能借給朋友或家人刷卡，不然查票會被罰錢！這個形容詞是「可轉讓的」：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「轉」（可轉讓）讀作 ㄓㄨㄢˇ；「還有」讀作 ㄏㄞˊ ㄧㄡˇ"
+      }
+    },
+    {
+      "id": "s35",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "übertragbar. Das Deutschlandticket ist nicht übertragbar.",
+      "translation_zh": "可轉讓的。全德交通月票不可轉讓。",
+      "shadowing_hint": true,
+      "pause_after_ms": 3400,
+      "anki_clip_name": "vocab_06_uebertragbar",
+      "vocab_drill": {
+        "phrase": "übertragbar",
+        "spell": "übertragbar",
+        "letter_gap_ms": 350,
+        "example": "Das Deutschlandticket ist nicht übertragbar."
+      }
+    },
+    {
+      "id": "s36",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "最後再練一個超實用的句型「為了要」，跟上集兩邊主詞不同時不一樣，這次前後都是同一個人做事，只要把原形動詞丟到句尾：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「為」（為了要）讀作 ㄨㄟˋ"
+      }
+    },
+    {
+      "id": "s37",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Viele Leute geben ihre Zustimmung, um das Ticket weiter zu nutzen.",
+      "translation_zh": "很多人送出同意確認，為了繼續使用這張月票。（注意 um ... zu 動詞原形放句尾！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 4800
+    },
+    {
+      "id": "s38",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "就算變貴了，全德國還是靠這張票省下超多排碳量，對環保真的很有幫助。",
+      "pause_after_ms": 1000
+    },
+    {
+      "id": "s39",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.77,
+      "text": "Stimmt! Es spart jedes Jahr rund zweieinhalb Millionen Tonnen Kohlendioxid.",
+      "translation_zh": "沒錯！它每年可以減少大約兩百五十萬公噸的二氧化碳排放。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s40",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Ab dem ersten Januar zweitausendsiebenundzwanzig wird das Deutschlandticket erneut teurer.",
+      "translation_zh": "（回顧）從二零二七年一月一日開始，全德交通月票將再度漲價。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s41",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Der Preis steigt von dreiundsechzig auf sechsundsechzig Euro achtzig pro Monat.",
+      "translation_zh": "（回顧）價格從每個月六十三歐元漲到六十六點八歐元。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s42",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Grund dafür ist ein neuer Preisindex, den die Verkehrsminister der Bundesländer beschlossen haben.",
+      "translation_zh": "（回顧）原因是各邦交通部長所決定的新價格指數首次生效。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s43",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_amazed",
+      "rate": 0.84,
+      "text": "Insgesamt nutzen aktuell rund vierzehneinhalb Millionen Menschen in ganz Deutschland dieses digitale Ticket.",
+      "translation_zh": "（回顧）目前全德國大約有一千四百五十萬人在使用這張數位月票。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s44",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Es gilt deutschlandweit im Nahverkehr, also in Bussen, Trams, U-Bahnen, S-Bahnen und Regionalzügen.",
+      "translation_zh": "（回顧）它適用於全德國的短程大眾運輸，包含公車、路面電車、地鐵、郊區火車和區間車。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s45",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.84,
+      "text": "Im Fernverkehr darf man damit aber nicht fahren — schnelle Züge wie der ICE bleiben ausgeschlossen.",
+      "translation_zh": "（回顧）但不能拿它來搭長途列車——像 ICE 這種高鐵快車是不包含在內的。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s46",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Bei vielen laufenden Abos passt sich der neue Preis ab Januar einfach automatisch an.",
+      "translation_zh": "（回顧）很多現有的訂閱戶，一月起價格會直接自動調整。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s47",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Bei manchen älteren Verträgen brauchen die Anbieter jedoch zuerst eine aktive Zustimmung der Kunden.",
+      "translation_zh": "（回顧）不過部分較舊的合約，業者必須先獲得顧客的主動同意。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s48",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Wer sein Abo pausieren möchte, muss es spätestens bis zum zehnten eines Monats kündigen.",
+      "translation_zh": "（回顧）想暫停訂閱的人，最晚必須在每個月十號之前取消訂閱。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s49",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_amazed",
+      "rate": 0.84,
+      "text": "Günstiger bleibt es in Bayern für Studierende, Auszubildende und Freiwillige: Sie zahlen sechsundvierzig Euro achtzig.",
+      "translation_zh": "（回顧）在巴伐利亞，學生、學徒和志工還是比較便宜：他們只要付四十六點八歐元。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s50",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Und eines ist überall gleich: Das Ticket ist persönlich und nicht übertragbar, sodass man es nicht teilen kann.",
+      "translation_zh": "（回顧）還有一點各地都一樣：這張票是記名而且不可轉讓的，所以不能跟別人共用。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s51",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "curious",
+      "rate": 0.78,
+      "text": "Und was meinst du: Würdest du dir trotz der Preiserhöhung das Deutschlandticket kaufen, um flexibel durch Deutschland zu fahren?",
+      "translation_zh": "你覺得呢：就算漲價了，你還是會買全德交通月票，為了能彈性搭遍德國嗎？",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s52a",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Also ich behalte mein Abo auf jeden Fall.",
+      "translation_zh": "我的話絕對會繼續保留我的訂閱。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s52b",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Ich nutze es jeden Tag für die Arbeit, um Geld und Nerven zu sparen.",
+      "translation_zh": "我每天上班都會用，為了省錢又省心。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s53",
+      "section": "challenge",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "我也是，出門不用一直查票區真的很省心！祝大家聖誕快樂，我們下集見！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「樂」（快樂）讀作 ㄌㄜˋ"
+      }
+    },
+    {
+      "id": "s54",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.8,
+      "text": "Schöne Feiertage euch allen und bis zum nächsten Mal! Tschüss!",
+      "translation_zh": "祝大家假期愉快，我們下次見！掰掰！",
+      "pause_after_ms": 300
+    }
+  ]
+}

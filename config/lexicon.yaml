@@ -34,6 +34,7 @@ german_replacements:
   "WLAN": "WLAN"
   "S-Bahn": "S-Bahn"
   "U-Bahn": "U-Bahn"
+  "ICE": "I-Ce-E"
   "HBO Max": "Ha-Be-Oh Max"
   # Bavarian / Munich specific terms that standard German TTS may stumble on
   "Weinstubn": "Weinstuben"
@@ -47,6 +48,7 @@ german_ipa:
   "EU": "eːˈʔuː"
   "KI": "kaːˈʔiː"
   "MVG": "ɛmfaʊ̯ˈɡeː"
+  "ICE": "iːtseːˈeː"
   "WLAN": "ˈveːlaːn"
   "Chef": "ʃɛf"
   "Chance": "ˈʃɑ̃ːsə"
@@ -168,6 +170,12 @@ zh_tw_polyphone_overrides:
   "交還": "交環"
   "送還": "送環"
   "奉還": "奉環"
+  "調過": "條過"
+  "調漲": "條漲"
+  "調降": "條降"
+  "調價": "條價"
+  "調高": "條高"
+  "調低": "條低"
 
 # 9. Chinese pronunciation review watchlist (used by zh_pronunciation.py & linter.py)
 # Safe high-frequency phrases for polyphone 還 (hái) so genuine ambiguous occurrences trigger review alerts.
