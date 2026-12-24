@@ -3,7 +3,7 @@
 - **集數標題**：EP01｜慕尼黑聖誕市集實況：七歐熱紅酒、杯子押金跟排到崩潰的哈利波特市集！
 - **藍圖版本**：`v2.0`
 - **自動複查總結果**：**`PASS`**（通過 `5/5` 段）
-- **總長度**：`466.45s`｜雙語響度差：`0.18 dB`（小安 `-19.18 dBFS` vs Lukas `-19.36 dBFS`）
+- **總長度**：`465.14s`｜雙語響度差：`0.18 dB`（小安 `-19.15 dBFS` vs Lukas `-19.33 dBFS`）
 - **中文口語／破音字校正處數**：`3`｜**德文慢速拼讀單字組數**：`6`
 
 ## 一、五大標準段落複查總覽
@@ -12,9 +12,9 @@
 |---:|---|---|---:|---:|---|---|
 | 1 | **1. 開場直擊 Marienplatz** (`intro`) | `sections/01_intro.mp3` | 5 | 34.02s | -20.47 / -2.37 dBFS | ✅ PASS |
 | 2 | **2. 慕尼黑聖誕市集實況（慢速逐句）** (`story_slow`) | `sections/02_story_slow.mp3` | 11 | 79.01s | -20.61 / -2.28 dBFS | ✅ PASS |
-| 3 | **3. 熱紅酒、押金與爆紅人潮對談** (`breakdown`) | `sections/03_breakdown.mp3` | 26 | 247.58s | -21.2 / -1.91 dBFS | ✅ PASS |
-| 4 | **4. 完整回顧（自然清楚語速）** (`story_normal`) | `sections/04_story_normal.mp3` | 11 | 69.66s | -20.43 / -2.31 dBFS | ✅ PASS |
-| 5 | **5. 互動問答與道別** (`challenge`) | `sections/05_challenge.mp3` | 5 | 38.57s | -21.55 / -2.3 dBFS | ✅ PASS |
+| 3 | **3. 熱紅酒、押金與爆紅人潮對談** (`breakdown`) | `sections/03_breakdown.mp3` | 26 | 246.27s | -21.18 / -2.13 dBFS | ✅ PASS |
+| 4 | **4. 完整回顧（自然清楚語速）** (`story_normal`) | `sections/04_story_normal.mp3` | 11 | 69.66s | -20.36 / -2.09 dBFS | ✅ PASS |
+| 5 | **5. 互動問答與道別** (`challenge`) | `sections/05_challenge.mp3` | 5 | 38.57s | -21.5 / -2.22 dBFS | ✅ PASS |
 
 ## 二、逐段詳細複查清單（發音 × 教學細節 × 片狀音檔）
 
@@ -45,12 +45,12 @@
 - **🇩🇪 本段單字慢速拼讀實測驗證**：
   | 段落 | 單字片語 | 拼讀序列 | 實測最小字母間隔 | 平均間隔 | >=0.3s | Umlaut/ß 明講 |
   |---|---|---|---:|---:|:---:|:---:|
-  | `s20` | das Tassenpfand | `T · A · S · S · E · N · P · F · A · N · D` | 465ms | 486.5ms | ✅ | ✅ |
-  | `s24` | ehrlich gesagt | `E · H · R · L · I · C · H · / · G · E · S · A · G · T` | 460ms | 512.6ms | ✅ | ✅ |
-  | `s27` | der Christkindlmarkt | `C · H · R · I · S · T · K · I · N · D · L · M · A · R · K · T` | 447ms | 472.5ms | ✅ | ✅ |
-  | `s29` | auszeichnen | `A · U · S · Z · E · I · C · H · N · E · N` | 461ms | 483.6ms | ✅ | ✅ |
-  | `s33` | der Besucherandrang | `B · E · S · U · C · H · E · R · A · N · D · R · A · N · G` | 460ms | 479.0ms | ✅ | ✅ |
-  | `s35` | obwohl | `O · B · W · O · H · L` | 438ms | 468.2ms | ✅ | ✅ |
+  | `s20` | das Tassenpfand | `T · A · S · S · E · N · P · F · A · N · D` | 409ms | 422.4ms | ✅ | ✅ |
+  | `s24` | ehrlich gesagt | `E · H · R · L · I · C · H · / · G · E · S · A · G · T` | 410ms | 459.6ms | ✅ | ✅ |
+  | `s27` | der Christkindlmarkt | `C · H · R · I · S · T · K · I · N · D · L · M · A · R · K · T` | 414ms | 425.9ms | ✅ | ✅ |
+  | `s29` | auszeichnen | `A · U · S · Z · E · I · C · H · N · E · N` | 414ms | 426.0ms | ✅ | ✅ |
+  | `s33` | der Besucherandrang | `B · E · S · U · C · H · E · R · A · N · D · R · A · N · G` | 413ms | 424.3ms | ✅ | ✅ |
+  | `s35` | obwohl | `O · B · W · O · H · L` | 417ms | 428.6ms | ✅ | ✅ |
 - **🎙️ 實聽複查重點（發音）**：
   - [ ] 逐一聽查每組單字拼讀：`片語 → 片語 → 慢速字母（>=0.3s）→ 片語`，確認零英文腔字母、零吞音
   - [ ] 特別複查含 ä/ö/ü/ß 單字是否清楚唸出 A/O/U Umlaut 與 scharfes S

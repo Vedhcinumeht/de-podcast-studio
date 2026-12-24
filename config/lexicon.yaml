@@ -280,8 +280,8 @@ german_spelling:
   default_letter_gap_ms: 350
   use_alphabet_bank: true
   alphabet_bank_dir: "assets/audio/de_alphabet"
-  azure_spelling_voice: "de-DE-FlorianMultilingualNeural"
-  spelling_rate_pct: "-5%"
+  azure_spelling_voice: "de-DE-ConradNeural"
+  spelling_rate_pct: "-10%"
   special_letters:
     "ä": "A Umlaut"
     "ö": "O Umlaut"

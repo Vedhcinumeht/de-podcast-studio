@@ -3,7 +3,7 @@
 - **集數標題**：EP03｜德國交通月票元旦漲到 66.8 歐！舊合約沒按同意小心被停卡，台灣月票比一比
 - **藍圖版本**：`v2.0`
 - **自動複查總結果**：**`PASS`**（通過 `5/5` 段）
-- **總長度**：`560.53s`｜雙語響度差：`0.22 dB`（小安 `-19.24 dBFS` vs Lukas `-19.45 dBFS`）
+- **總長度**：`559.23s`｜雙語響度差：`0.23 dB`（小安 `-19.21 dBFS` vs Lukas `-19.43 dBFS`）
 - **中文口語／破音字校正處數**：`1`｜**德文慢速拼讀單字組數**：`6`
 
 ## 一、五大標準段落複查總覽
@@ -12,9 +12,9 @@
 |---:|---|---|---:|---:|---|---|
 | 1 | **1. 開場直擊月票漲價** (`intro`) | `sections/01_intro.mp3` | 5 | 40.94s | -20.14 / -1.28 dBFS | ✅ PASS |
 | 2 | **2. 全德月票新制實況（慢速逐句）** (`story_slow`) | `sections/02_story_slow.mp3` | 11 | 89.86s | -20.61 / -2.27 dBFS | ✅ PASS |
-| 3 | **3. 漲價、同意與取消死線對談** (`breakdown`) | `sections/03_breakdown.mp3` | 28 | 311.01s | -20.95 / -2.08 dBFS | ✅ PASS |
-| 4 | **4. 完整回顧（自然清楚語速）** (`story_normal`) | `sections/04_story_normal.mp3` | 11 | 79.65s | -20.4 / -2.16 dBFS | ✅ PASS |
-| 5 | **5. 互動問答與道別** (`challenge`) | `sections/05_challenge.mp3` | 5 | 41.47s | -21.54 / -2.26 dBFS | ✅ PASS |
+| 3 | **3. 漲價、同意與取消死線對談** (`breakdown`) | `sections/03_breakdown.mp3` | 28 | 309.71s | -20.94 / -2.13 dBFS | ✅ PASS |
+| 4 | **4. 完整回顧（自然清楚語速）** (`story_normal`) | `sections/04_story_normal.mp3` | 11 | 79.65s | -20.35 / -2.3 dBFS | ✅ PASS |
+| 5 | **5. 互動問答與道別** (`challenge`) | `sections/05_challenge.mp3` | 5 | 41.47s | -21.51 / -2.1 dBFS | ✅ PASS |
 
 ## 二、逐段詳細複查清單（發音 × 教學細節 × 片狀音檔）
 
@@ -43,12 +43,12 @@
 - **🇩🇪 本段單字慢速拼讀實測驗證**：
   | 段落 | 單字片語 | 拼讀序列 | 實測最小字母間隔 | 平均間隔 | >=0.3s | Umlaut/ß 明講 |
   |---|---|---|---:|---:|:---:|:---:|
-  | `s20` | der Nahverkehr | `N · A · H · V · E · R · K · E · H · R` | 463ms | 492.0ms | ✅ | ✅ |
-  | `s22` | die Preiserhöhung | `P · R · E · I · S · E · R · H · Ö (O-Umlaut) · H · U · N · G` | 461ms | 486.1ms | ✅ | ✅ |
-  | `s27` | die Zustimmung | `Z · U · S · T · I · M · M · U · N · G` | 442ms | 470.9ms | ✅ | ✅ |
-  | `s29` | kündigen | `K · Ü (U-Umlaut) · N · D · I · G · E · N` | 456ms | 480.9ms | ✅ | ✅ |
-  | `s33` | ermäßigt | `E · R · M · Ä (A-Umlaut) · ß (scharfes S) · I · G · T` | 447ms | 489.9ms | ✅ | ✅ |
-  | `s35` | übertragbar | `Ü (U-Umlaut) · B · E · R · T · R · A · G · B · A · R` | 451ms | 486.0ms | ✅ | ✅ |
+  | `s20` | der Nahverkehr | `N · A · H · V · E · R · K · E · H · R` | 413ms | 433.2ms | ✅ | ✅ |
+  | `s22` | die Preiserhöhung | `P · R · E · I · S · E · R · H · Ö (O-Umlaut) · H · U · N · G` | 409ms | 427.5ms | ✅ | ✅ |
+  | `s27` | die Zustimmung | `Z · U · S · T · I · M · M · U · N · G` | 416ms | 425.9ms | ✅ | ✅ |
+  | `s29` | kündigen | `K · Ü (U-Umlaut) · N · D · I · G · E · N` | 411ms | 422.0ms | ✅ | ✅ |
+  | `s33` | ermäßigt | `E · R · M · Ä (A-Umlaut) · ß (scharfes S) · I · G · T` | 415ms | 426.1ms | ✅ | ✅ |
+  | `s35` | übertragbar | `Ü (U-Umlaut) · B · E · R · T · R · A · G · B · A · R` | 414ms | 424.9ms | ✅ | ✅ |
 - **🎙️ 實聽複查重點（發音）**：
   - [ ] 逐一聽查每組單字拼讀：`片語 → 片語 → 慢速字母（>=0.3s）→ 片語`，確認零英文腔字母、零吞音
   - [ ] 特別複查含 ä/ö/ü/ß 單字是否清楚唸出 A/O/U Umlaut 與 scharfes S
