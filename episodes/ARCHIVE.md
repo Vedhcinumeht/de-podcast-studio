@@ -1,0 +1,31 @@
+# DE Podcast Studio — 節目歸檔總表（Archive Index）
+
+- **最後更新時間**：`2026-12-24 06:10 UTC`
+- **已收錄集數**：`3` 集（總時長 `25 分 07 秒`）
+- **德文慢速拼讀字母庫**：`assets/audio/de_alphabet/`（v2 `de-DE-ConradNeural` 30/30 零燒聲逐字聽審通過）
+- **線上歸檔目錄頁**：https://vedhcinumeht.github.io/de-podcast-studio/p/9e2eeacc9dddf302/
+- **30 字母發音庫檢驗台**：https://vedhcinumeht.github.io/de-podcast-studio/p/9e2eeacc9dddf302/alphabet.html?v=2
+- **Private Apple Podcasts RSS**：https://vedhcinumeht.github.io/de-podcast-studio/p/9e2eeacc9dddf302/feed.xml
+
+## 各集歸檔明細
+
+| 集數 ID | 日期 | 標題 | 時長 | MP3 大小 | 響度 / True Peak | 中文校音 / 拼讀 | 預估 Azure 計費字元 | 複查狀態 |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| `ep003_deutschlandticket_2027` | 2026-12-23 | EP03｜德國交通月票元旦漲到 66.8 歐！舊合約沒按同意小心被停卡，台灣月票比一比 | 09:19 | 6.41 MB | -16.11 LUFS / -1.50 dBTP | 1 校音 / 6 拼讀 | ~4,873 (中 1,214 + 德 3,659) | PASS |
+| `ep002_airport_silvester_dogs` | 2026-12-22 | EP02｜跨年救狗大作戰！慕尼黑機場免費停十二小時躲鞭炮，飯店竟然還有狗狗攝影師？ | 08:03 | 5.54 MB | -16.08 LUFS / -1.50 dBTP | 6 校音 / 6 拼讀 | ~4,350 (中 908 + 德 3,442) | PASS |
+| `ep001_munich_christmas` | 2026-12-22 | EP01｜慕尼黑聖誕市集實況：七歐熱紅酒、杯子押金跟排到崩潰的哈利波特市集！ | 07:45 | 5.33 MB | -16.10 LUFS / -1.50 dBTP | 3 校音 / 6 拼讀 | ~3,834 (中 812 + 德 3,022) | PASS |
+
+## 片狀音檔與報告路徑結構
+
+每一集在 `episodes/<episode_id>/build/` 底下皆完整歸檔：
+- `<episode_id>.mp3`：完整母帶（`-16 LUFS` / `-1.5 dBTP`）
+- `sections/01_intro.mp3` ～ `05_challenge.mp3`：五大標準段落獨立切片
+- `segments/*.mp3`：每一句獨立片狀音檔
+- `vocab_clips/*.mp3`：Anki 單字拼讀音檔
+- `<episode_id>_zh_pronunciation_report.md`：中文注音與台灣口語校音報告
+- `<episode_id>_review_report.md`：五大段落逐段品質複查報告
+
+## 本月單次生成 Azure TTS 估算總計（現有 3 集）
+
+- **單次正式產出合計**：約 **`13,057`** 個 Azure 計費字元（中文 1 字計 2 字元，德文/空白/標點計 1 字元；慢速拼讀一律由本機 30 字母庫拼接，消耗 `0` 字元）。
+- **平均每集正式產出**：約 **`4,352`** 字元（以 F0 免費層每月 `500,000` 標準 Neural 字元換算，約可覆蓋每天 1 集、單月 30 集以上；實際剩餘額度請以 Azure Portal → Metrics → `Synthesized Characters` 為準）。

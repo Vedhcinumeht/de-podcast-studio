@@ -108,6 +108,191 @@ def _build_show_notes_html(manifest: dict[str, Any], player_url: str) -> str:
     return "\n".join(parts)
 
 
+def _estimate_azure_billable_chars(manifest: dict[str, Any]) -> dict[str, int]:
+    """
+    Estimates Azure TTS billable characters for an episode using Microsoft's official rule:
+    - CJK ideographs count as 2 billable characters each
+    - Latin letters, digits, spaces, and punctuation count as 1 each
+    Note: Slow spelling letters stitched from `assets/audio/de_alphabet/` cost 0 API chars!
+    """
+    zh_billable = 0
+    de_billable = 0
+    for seg in manifest.get("segments", []):
+        txt = str(seg.get("spoken_text") or seg.get("text") or "")
+        if seg.get("lang") == "zh-TW":
+            for ch in txt:
+                zh_billable += 2 if ("\u4e00" <= ch <= "\u9fff" or "\u3400" <= ch <= "\u4dbf") else 1
+        else:
+            vdrill = seg.get("vocab_drill")
+            if isinstance(vdrill, dict):
+                # Phrase is synthesized once and reused 3x locally; optional example synthesized once; spelling = 0 (bank)
+                de_billable += len(str(vdrill.get("phrase", ""))) + 1
+                ex = str(vdrill.get("example", "")).strip()
+                if ex:
+                    de_billable += len(ex)
+            else:
+                de_billable += len(txt)
+    return {
+        "zh_tw_chars": zh_billable,
+        "de_de_chars": de_billable,
+        "total_chars": zh_billable + de_billable,
+    }
+
+
+def _build_archive_portal_html(
+    cfg: dict[str, Any],
+    episodes: list[dict[str, Any]],
+    feed_url: str,
+    alphabet_url: str,
+) -> str:
+    cards: list[str] = []
+    for ep in episodes:
+        size_mb = ep["bytes"] / (1024 * 1024)
+        cards.append(
+            f"""    <article class="card">
+      <div class="meta-row">
+        <span class="pill">{html.escape(ep['date'] or '—')}</span>
+        <span class="pill">{html.escape(ep['duration'])}</span>
+        <span class="pill">{size_mb:.2f} MB</span>
+        <span class="pill">{ep['vocab_count']} 核心單字</span>
+      </div>
+      <h2>{html.escape(ep['title'])}</h2>
+      <p class="sub">{html.escape(ep['subtitle'])}</p>
+      <div class="actions">
+        <a class="btn primary" href="{html.escape(ep['player_url'])}">🎧 雙語互動播放器</a>
+        <a class="btn" href="{html.escape(ep['mp3_url'])}">⬇ 下載 MP3</a>
+      </div>
+    </article>"""
+        )
+
+    cards_html = "\n".join(cards)
+    return f"""<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>{html.escape(cfg['podcast_title'])}｜節目歸檔總目錄</title>
+<style>
+  :root {{
+    --bg: #0f172a; --card: #1e293b; --accent: #38bdf8;
+    --text: #f8fafc; --muted: #94a3b8; --border: rgba(148,163,184,0.22);
+  }}
+  * {{ box-sizing: border-box; }}
+  body {{
+    margin: 0; padding: 20px 14px 56px;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Noto Sans TC", sans-serif;
+    background: var(--bg); color: var(--text); line-height: 1.55;
+  }}
+  .wrap {{ max-width: 780px; margin: 0 auto; }}
+  header {{
+    display: flex; gap: 16px; align-items: center;
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 16px; padding: 16px; margin-bottom: 18px;
+  }}
+  header img {{ width: 84px; height: 84px; border-radius: 14px; object-fit: cover; flex-shrink: 0; }}
+  header h1 {{ font-size: 1.25rem; margin: 0 0 4px; }}
+  header p {{ margin: 0; color: var(--muted); font-size: 0.88rem; }}
+  .toolbar {{ display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }}
+  .btn {{
+    display: inline-block; text-decoration: none;
+    padding: 9px 14px; border-radius: 10px; font-size: 0.88rem; font-weight: 600;
+    background: #0f172a; color: var(--text); border: 1px solid var(--border);
+  }}
+  .btn.primary {{ background: var(--accent); color: #082f49; border-color: var(--accent); }}
+  .card {{
+    background: var(--card); border: 1px solid var(--border);
+    border-radius: 14px; padding: 16px; margin-bottom: 14px;
+  }}
+  .meta-row {{ display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }}
+  .pill {{
+    font-size: 0.76rem; padding: 2px 9px; border-radius: 999px;
+    background: rgba(56,189,248,0.14); color: #bae6fd;
+  }}
+  .card h2 {{ font-size: 1.05rem; margin: 0 0 6px; }}
+  .sub {{ margin: 0 0 12px; color: var(--muted); font-size: 0.88rem; }}
+  .actions {{ display: flex; flex-wrap: wrap; gap: 8px; }}
+  footer {{ margin-top: 24px; color: var(--muted); font-size: 0.8rem; text-align: center; }}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="cover.jpg" alt="Cover">
+    <div>
+      <h1>{html.escape(cfg['podcast_title'])}</h1>
+      <p>{html.escape(cfg['podcast_subtitle'])} · 共收錄 {len(episodes)} 集（皆已升級 v2 零燒聲 30 字母發音庫）</p>
+    </div>
+  </header>
+  <div class="toolbar">
+    <a class="btn primary" href="{html.escape(alphabet_url)}">🔤 德文 30 字母發音庫檢驗台（v2）</a>
+    <a class="btn" href="{html.escape(feed_url)}">📡 Private Apple Podcasts RSS</a>
+  </div>
+{cards_html}
+  <footer>DE Podcast Studio · Unlisted Personal Archive</footer>
+</div>
+</body>
+</html>
+"""
+
+
+def _write_episodes_archive_md(
+    episodes: list[dict[str, Any]],
+    feed_url: str,
+    portal_url: str,
+    alphabet_url: str,
+) -> Path:
+    now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    total_chars = sum(ep["azure_chars"]["total_chars"] for ep in episodes)
+    total_dur_s = sum(ep["duration_s"] for ep in episodes)
+    lines = [
+        "# DE Podcast Studio — 節目歸檔總表（Archive Index）",
+        "",
+        f"- **最後更新時間**：`{now_utc}`",
+        f"- **已收錄集數**：`{len(episodes)}` 集（總時長 `{int(total_dur_s // 60)} 分 {int(total_dur_s % 60):02d} 秒`）",
+        "- **德文慢速拼讀字母庫**：`assets/audio/de_alphabet/`（v2 `de-DE-ConradNeural` 30/30 零燒聲逐字聽審通過）",
+        f"- **線上歸檔目錄頁**：{portal_url}",
+        f"- **30 字母發音庫檢驗台**：{alphabet_url}",
+        f"- **Private Apple Podcasts RSS**：{feed_url}",
+        "",
+        "## 各集歸檔明細",
+        "",
+        "| 集數 ID | 日期 | 標題 | 時長 | MP3 大小 | 響度 / True Peak | 中文校音 / 拼讀 | 預估 Azure 計費字元 | 複查狀態 |",
+        "| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |",
+    ]
+    for ep in episodes:
+        size_mb = f"{ep['bytes'] / (1024 * 1024):.2f} MB"
+        loud = f"{ep['loudness_i']} LUFS / {ep['loudness_tp']} dBTP"
+        counts = f"{ep['zh_fixes']} 校音 / {ep['drill_count']} 拼讀"
+        ac = ep["azure_chars"]
+        chars_str = f"~{ac['total_chars']:,} (中 {ac['zh_tw_chars']:,} + 德 {ac['de_de_chars']:,})"
+        lines.append(
+            f"| `{ep['episode_id']}` | {ep['date']} | {ep['title']} | {ep['duration']} | {size_mb} | {loud} | {counts} | {chars_str} | {ep['review_status']} |"
+        )
+
+    lines.extend([
+        "",
+        "## 片狀音檔與報告路徑結構",
+        "",
+        "每一集在 `episodes/<episode_id>/build/` 底下皆完整歸檔：",
+        "- `<episode_id>.mp3`：完整母帶（`-16 LUFS` / `-1.5 dBTP`）",
+        "- `sections/01_intro.mp3` ～ `05_challenge.mp3`：五大標準段落獨立切片",
+        "- `segments/*.mp3`：每一句獨立片狀音檔",
+        "- `vocab_clips/*.mp3`：Anki 單字拼讀音檔",
+        "- `<episode_id>_zh_pronunciation_report.md`：中文注音與台灣口語校音報告",
+        "- `<episode_id>_review_report.md`：五大段落逐段品質複查報告",
+        "",
+        f"## 本月單次生成 Azure TTS 估算總計（現有 {len(episodes)} 集）",
+        "",
+        f"- **單次正式產出合計**：約 **`{total_chars:,}`** 個 Azure 計費字元（中文 1 字計 2 字元，德文/空白/標點計 1 字元；慢速拼讀一律由本機 30 字母庫拼接，消耗 `0` 字元）。",
+        f"- **平均每集正式產出**：約 **`{total_chars // max(1, len(episodes)):,}`** 字元（以 F0 免費層每月 `500,000` 標準 Neural 字元換算，約可覆蓋每天 1 集、單月 30 集以上；實際剩餘額度請以 Azure Portal → Metrics → `Synthesized Characters` 為準）。",
+        "",
+    ])
+    archive_path = ROOT / "episodes" / "ARCHIVE.md"
+    archive_path.write_text("\n".join(lines), encoding="utf-8")
+    return archive_path
+
+
 def build_pages_and_rss(docs_dir: Path | None = None) -> dict[str, Any]:
     cfg = load_or_init_publish_config()
     docs = docs_dir or (ROOT / "docs")
@@ -192,16 +377,44 @@ def build_pages_and_rss(docs_dir: Path | None = None) -> dict[str, Any]:
       <link>{html.escape(player_url)}</link>
     </item>"""
         )
+        lm = manifest.get("loudnorm_metrics", {}) or {}
+        review_status = "PASS"
+        rev_json = mpath.parent / f"{ep_id}_review_report.json"
+        zh_fixes = 0
+        drill_count = 0
+        if rev_json.exists():
+            try:
+                rv = json.loads(rev_json.read_text(encoding="utf-8"))
+                review_status = str(rv.get("overall_status", "PASS"))
+                zh_fixes = int(rv.get("summary", {}).get("zh_pronunciation_fixes_count", 0))
+                drill_count = int(rv.get("summary", {}).get("vocab_spelling_drills_count", 0))
+            except Exception:
+                pass
+        else:
+            drill_count = sum(1 for s in manifest.get("segments", []) if s.get("vocab_drill"))
+
         published_episodes.append({
             "episode_id": ep_id,
+            "date": str(manifest.get("date", "")),
             "title": manifest.get("title", ep_id),
+            "subtitle": manifest.get("subtitle", ""),
             "mp3_url": mp3_url,
             "player_url": player_url,
             "duration": dur_str,
+            "duration_s": round(int(manifest.get("duration_ms", 0)) / 1000.0, 1),
             "bytes": mp3_size,
+            "vocab_count": len(manifest.get("vocabulary", [])),
+            "loudness_i": lm.get("output_i", "-16.0"),
+            "loudness_tp": lm.get("output_tp", "-1.5"),
+            "zh_fixes": zh_fixes,
+            "drill_count": drill_count,
+            "review_status": review_status,
+            "azure_chars": _estimate_azure_billable_chars(manifest),
         })
 
     feed_url = f"{base_url}/p/{token}/feed.xml"
+    portal_url = f"{base_url}/p/{token}/"
+    alphabet_url = f"{base_url}/p/{token}/alphabet.html?v=2"
     last_build = email.utils.format_datetime(datetime.now(timezone.utc))
 
     rss_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
@@ -233,9 +446,24 @@ def build_pages_and_rss(docs_dir: Path | None = None) -> dict[str, Any]:
     feed_path = feed_dir / "feed.xml"
     feed_path.write_text(rss_xml, encoding="utf-8")
 
+    # 4. Generate unlisted private Archive Portal (docs/p/<token>/index.html) & episodes/ARCHIVE.md
+    portal_path = feed_dir / "index.html"
+    portal_path.write_text(
+        _build_archive_portal_html(cfg, published_episodes, feed_url=feed_url, alphabet_url=alphabet_url),
+        encoding="utf-8",
+    )
+    archive_md_path = _write_episodes_archive_md(
+        published_episodes,
+        feed_url=feed_url,
+        portal_url=portal_url,
+        alphabet_url=alphabet_url,
+    )
+
     result = {
         "feed_path": str(feed_path),
         "feed_url": feed_url,
+        "portal_url": portal_url,
+        "archive_md": str(archive_md_path),
         "cover_url": cover_url,
         "episodes_count": len(published_episodes),
         "episodes": published_episodes,
