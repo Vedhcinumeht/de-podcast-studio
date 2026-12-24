@@ -51,7 +51,17 @@ DEFAULT_DISPLAY_LABELS: dict[str, str] = {
     "-": "-",
 }
 
-# Edge-TTS phonetic fallback names (used ONLY if Azure Speech is unavailable)
+DEFAULT_ALPHABET_BANK_DIR = Path(__file__).resolve().parent / "assets" / "audio" / "de_alphabet"
+
+ALPHABET_BANK_CODES: dict[str, str] = {
+    **{chr(ord("a") + i): chr(ord("a") + i) for i in range(26)},
+    "ä": "ae",
+    "ö": "oe",
+    "ü": "ue",
+    "ß": "ss",
+}
+
+# Edge-TTS phonetic fallback names (used ONLY if alphabet bank & Azure Speech are both unavailable)
 EDGE_FALLBACK_LETTERS: dict[str, str] = {
     "a": "A", "b": "B", "c": "C", "d": "D", "e": "E",
     "f": "F", "g": "G", "h": "Ha", "i": "I", "j": "Jott",
@@ -60,6 +70,119 @@ EDGE_FALLBACK_LETTERS: dict[str, str] = {
     "u": "U", "v": "V", "w": "W", "x": "X", "y": "Ypsilon",
     "z": "Z",
 }
+
+
+def resolve_alphabet_bank_dir(lexicon: dict[str, Any] | None = None) -> Path:
+    cfg = (lexicon or {}).get("german_spelling", {}) or {}
+    raw = str(cfg.get("alphabet_bank_dir", "")).strip()
+    if not raw:
+        return DEFAULT_ALPHABET_BANK_DIR
+    p = Path(raw)
+    if not p.is_absolute():
+        p = Path(__file__).resolve().parent / p
+    return p
+
+
+def verify_alphabet_bank(bank_dir: Path | None = None) -> dict[str, Any]:
+    """
+    Validates that the permanent 30-letter German pronunciation bank (A-Z, Ä, Ö, Ü, ß)
+    is complete, non-empty, and marked audited in manifest.json.
+    """
+    bdir = bank_dir or DEFAULT_ALPHABET_BANK_DIR
+    manifest_path = bdir / "manifest.json"
+    missing_files: list[str] = []
+    unaudited_chars: list[str] = []
+    manifest_data: dict[str, Any] = {}
+
+    if manifest_path.exists():
+        try:
+            manifest_data = json.loads(manifest_path.read_text(encoding="utf-8"))
+        except Exception:
+            manifest_data = {}
+
+    letters_meta = manifest_data.get("letters", {}) if isinstance(manifest_data, dict) else {}
+    for ch, code in ALPHABET_BANK_CODES.items():
+        mp3_path = bdir / f"{code}.mp3"
+        if not mp3_path.exists() or mp3_path.stat().st_size < 1024:
+            missing_files.append(f"{code}.mp3")
+        meta = letters_meta.get(ch, {})
+        if not meta.get("audited", False):
+            unaudited_chars.append(ch)
+
+    manifest_hash = (
+        hashlib.sha256(manifest_path.read_bytes()).hexdigest()[:12]
+        if manifest_path.exists()
+        else "missing"
+    )
+    ok = (len(missing_files) == 0) and (len(unaudited_chars) == 0) and bool(manifest_data.get("audited", False))
+    return {
+        "ok": ok,
+        "bank_dir": str(bdir),
+        "voice": manifest_data.get("voice", ""),
+        "total_expected": len(ALPHABET_BANK_CODES),
+        "present_count": len(ALPHABET_BANK_CODES) - len(missing_files),
+        "missing_files": missing_files,
+        "unaudited_chars": unaudited_chars,
+        "audited_at": manifest_data.get("audited_at", ""),
+        "manifest_hash": manifest_hash,
+    }
+
+
+def can_stitch_from_bank(tokens: list[dict[str, str]], bank_dir: Path) -> bool:
+    for tok in tokens:
+        if tok["kind"] == "space":
+            continue
+        code = ALPHABET_BANK_CODES.get(tok["char"].lower())
+        if not code:
+            return False
+        if not (bank_dir / f"{code}.mp3").exists():
+            return False
+    return any(t["kind"] != "space" for t in tokens)
+
+
+def stitch_spelling_from_bank(
+    spec: VocabDrillSpec,
+    lexicon: dict[str, Any] | None,
+    out_path: Path,
+    bank_dir: Path | None = None,
+) -> Path:
+    """
+    Deterministically stitches a slow German spelling sequence from the pre-audited
+    30-letter audio bank with exact inter-letter silence (>= 300ms).
+    """
+    bdir = bank_dir or resolve_alphabet_bank_dir(lexicon)
+    tokens, _, _ = tokenize_german_spelling(spec.spell, lexicon)
+    letter_gap_ms = max(300, int(spec.letter_gap_ms))
+    word_gap_ms = max(720, letter_gap_ms + 340)
+
+    clip_cache: dict[str, AudioSegment] = {}
+    stitched = AudioSegment.silent(duration=30, frame_rate=44100).set_channels(2)
+    sil_letter = AudioSegment.silent(duration=letter_gap_ms, frame_rate=44100).set_channels(2)
+    sil_word = AudioSegment.silent(duration=word_gap_ms, frame_rate=44100).set_channels(2)
+
+    prev_kind = ""
+    for tok in tokens:
+        if tok["kind"] == "space":
+            if prev_kind and prev_kind != "space":
+                stitched += sil_word
+            prev_kind = "space"
+            continue
+
+        code = ALPHABET_BANK_CODES[tok["char"].lower()]
+        if code not in clip_cache:
+            c = AudioSegment.from_mp3(str(bdir / f"{code}.mp3")).set_frame_rate(44100).set_channels(2)
+            clip_cache[code] = c
+
+        if prev_kind in ("letter", "special"):
+            stitched += sil_letter
+        stitched += clip_cache[code]
+        prev_kind = tok["kind"]
+
+    stitched += AudioSegment.silent(duration=40, frame_rate=44100).set_channels(2)
+    tmp = out_path.with_suffix(".tmp.mp3")
+    stitched.export(str(tmp), format="mp3", bitrate="192k")
+    tmp.replace(out_path)
+    return out_path
 
 
 @dataclass
@@ -361,20 +484,38 @@ async def synthesize_vocab_drill_segment(
                 await synth_edge_fn(phrase_spoken, profile.voice_id, rate_str, edge_pitch, volume, phrase_path)
                 await asyncio.sleep(0.14)
 
-    # 2. Synthesize slow letter-by-letter spelling clip
-    if profile.provider == "azure":
+    # 2. Synthesize or stitch slow letter-by-letter spelling clip
+    # Preferred path: stitch deterministically from the pre-audited 30-letter audio bank
+    use_bank = bool(cfg.get("use_alphabet_bank", True))
+    bank_dir = resolve_alphabet_bank_dir(lexicon)
+    tokens, _, _ = tokenize_german_spelling(spec.spell, lexicon)
+    bank_info = verify_alphabet_bank(bank_dir) if use_bank else {"ok": False}
+
+    spelling_source = "alphabet_bank"
+    if use_bank and can_stitch_from_bank(tokens, bank_dir):
+        spell_key = _hash_key({
+            "v": 6,
+            "kind": "spell_bank",
+            "bank_hash": bank_info.get("manifest_hash", "none"),
+            "spell": spec.spell,
+            "gap": spec.letter_gap_ms,
+        })
+        spell_path = drill_cache_dir / f"spell_{spell_key}.mp3"
+        if not spell_path.exists():
+            stitch_spelling_from_bank(spec, lexicon, spell_path, bank_dir=bank_dir)
+    elif profile.provider == "azure":
+        spelling_source = "azure_ssml"
         spell_ssml = build_azure_spelling_ssml(spec, lexicon, voice_id=azure_spell_voice)
-        spell_key = _hash_key({"v": 5, "kind": "spell_az", "ssml": spell_ssml})
+        spell_key = _hash_key({"v": 6, "kind": "spell_az", "ssml": spell_ssml})
         spell_path = drill_cache_dir / f"spell_{spell_key}.mp3"
         if not spell_path.exists():
             async with sem:
                 await synth_azure_fn(spell_ssml, region=region, api_key=api_key, out_path=spell_path)
                 await asyncio.sleep(0.4)
     else:
-        # Edge TTS fallback: synthesize each unique letter once and stitch with exact letter_gap_ms silence
-        tokens, _, _ = tokenize_german_spelling(spec.spell, lexicon)
+        spelling_source = "edge_stitched"
         spell_key = _hash_key({
-            "v": 5, "kind": "spell_edge", "voice": profile.voice_id,
+            "v": 6, "kind": "spell_edge", "voice": profile.voice_id,
             "spell": spec.spell, "gap": spec.letter_gap_ms,
         })
         spell_path = drill_cache_dir / f"spell_{spell_key}.mp3"
@@ -425,9 +566,10 @@ async def synthesize_vocab_drill_segment(
                     await synth_edge_fn(example_spoken, profile.voice_id, rate_str, edge_pitch, volume, example_path)
                     await asyncio.sleep(0.14)
 
-    # 4. Assemble seamlessly with RMS loudness matching across phrase + spelling + example
+    # 4. Assemble seamlessly with loudness matching across phrase + spelling + example
     combined_key = _hash_key({
-        "v": 5,
+        "v": 6,
+        "source": spelling_source,
         "phrase": phrase_path.name,
         "spell": spell_path.name,
         "example": example_path.name if example_path else "",
@@ -436,7 +578,9 @@ async def synthesize_vocab_drill_segment(
 
     if not combined_path.exists():
         ph_clip = _norm_clip_rms(_trim_clip(AudioSegment.from_mp3(str(phrase_path)).set_frame_rate(44100).set_channels(2)), -18.5)
-        sp_clip = _norm_clip_rms(_trim_clip(AudioSegment.from_mp3(str(spell_path)).set_frame_rate(44100).set_channels(2), pad_start=30, pad_end=50), -18.5)
+        raw_sp = _trim_clip(AudioSegment.from_mp3(str(spell_path)).set_frame_rate(44100).set_channels(2), pad_start=25, pad_end=35)
+        # Bank letters are already individually RMS-normalized to -18.2 dBFS; avoid over-boosting due to inter-letter silence
+        sp_clip = raw_sp if spelling_source == "alphabet_bank" else _norm_clip_rms(raw_sp, -18.5)
 
         sil_rep = AudioSegment.silent(duration=500, frame_rate=44100).set_channels(2)
         sil_spell = AudioSegment.silent(duration=620, frame_rate=44100).set_channels(2)
@@ -461,7 +605,13 @@ async def synthesize_vocab_drill_segment(
         "special_chars_expanded": spec.special_chars_expanded,
         "target_letter_gap_ms": spec.letter_gap_ms,
         "example": spec.example,
-        "spelling_voice": azure_spell_voice if profile.provider == "azure" else profile.voice_id,
+        "spelling_source": spelling_source,
+        "alphabet_bank_audited": bool(bank_info.get("ok", False)) if spelling_source == "alphabet_bank" else False,
+        "spelling_voice": (
+            bank_info.get("voice") or azure_spell_voice
+            if spelling_source == "alphabet_bank"
+            else (azure_spell_voice if profile.provider == "azure" else profile.voice_id)
+        ),
         "spelling_audio_path": str(spell_path),
         "acoustic_gap_audit": gap_stats,
     }

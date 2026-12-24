@@ -270,8 +270,10 @@ zh_tw_safe_3rd_reduplications:
 german_spelling:
   min_letter_gap_ms: 300
   default_letter_gap_ms: 350
+  use_alphabet_bank: true
+  alphabet_bank_dir: "assets/audio/de_alphabet"
   azure_spelling_voice: "de-DE-FlorianMultilingualNeural"
-  spelling_rate_pct: "-15%"
+  spelling_rate_pct: "-5%"
   special_letters:
     "ä": "A Umlaut"
     "ö": "O Umlaut"

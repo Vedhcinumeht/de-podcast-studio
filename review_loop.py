@@ -25,6 +25,7 @@ from typing import Any
 import yaml
 from pydub import AudioSegment
 
+from de_spelling import resolve_alphabet_bank_dir, verify_alphabet_bank
 from linter import lint_script, load_blueprint, load_lexicon
 from zh_pronunciation import resolve_zh_pronunciation
 
@@ -96,6 +97,16 @@ def review_episode(
                 global_failures.append(line)
             else:
                 global_warnings.append(line)
+
+    # Verify pre-audited 30-letter German pronunciation bank when enabled
+    spelling_cfg = (lexicon.get("german_spelling") or {})
+    if bool(spelling_cfg.get("use_alphabet_bank", True)):
+        bank_audit = verify_alphabet_bank(resolve_alphabet_bank_dir(lexicon))
+        if not bank_audit["ok"]:
+            global_failures.append(
+                f"德文 30 字母發音庫未通過檢驗：present={bank_audit['present_count']}/30, "
+                f"missing={bank_audit['missing_files']}, unaudited={bank_audit['unaudited_chars']}"
+            )
 
     # Speaker loudness balance check
     zh_rms: list[float] = []

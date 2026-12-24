@@ -3,7 +3,7 @@
 - **集數標題**：EP02｜跨年救狗大作戰！慕尼黑機場免費停十二小時躲鞭炮，飯店竟然還有狗狗攝影師？
 - **藍圖版本**：`v2.0`
 - **自動複查總結果**：**`PASS`**（通過 `5/5` 段）
-- **總長度**：`491.12s`｜雙語響度差：`0.26 dB`（小安 `-19.19 dBFS` vs Lukas `-19.45 dBFS`）
+- **總長度**：`484.16s`｜雙語響度差：`0.27 dB`（小安 `-19.16 dBFS` vs Lukas `-19.43 dBFS`）
 - **中文口語／破音字校正處數**：`6`｜**德文慢速拼讀單字組數**：`6`
 
 ## 一、五大標準段落複查總覽
@@ -12,9 +12,9 @@
 |---:|---|---|---:|---:|---|---|
 | 1 | **1. 開場直擊慕尼黑機場** (`intro`) | `sections/01_intro.mp3` | 5 | 40.81s | -20.27 / -2.25 dBFS | ✅ PASS |
 | 2 | **2. 狗狗跨年避難所（慢速逐句）** (`story_slow`) | `sections/02_story_slow.mp3` | 11 | 87.97s | -20.6 / -2.21 dBFS | ✅ PASS |
-| 3 | **3. 鞭炮禁令、免費停車與單字對談** (`breakdown`) | `sections/03_breakdown.mp3` | 22 | 242.02s | -20.93 / -2.16 dBFS | ✅ PASS |
-| 4 | **4. 完整回顧（自然清楚語速）** (`story_normal`) | `sections/04_story_normal.mp3` | 11 | 77.4s | -20.53 / -2.18 dBFS | ✅ PASS |
-| 5 | **5. 互動問答與道別** (`challenge`) | `sections/05_challenge.mp3` | 5 | 45.33s | -21.39 / -2.29 dBFS | ✅ PASS |
+| 3 | **3. 鞭炮禁令、免費停車與單字對談** (`breakdown`) | `sections/03_breakdown.mp3` | 22 | 235.06s | -20.92 / -2.14 dBFS | ✅ PASS |
+| 4 | **4. 完整回顧（自然清楚語速）** (`story_normal`) | `sections/04_story_normal.mp3` | 11 | 77.4s | -20.48 / -2.27 dBFS | ✅ PASS |
+| 5 | **5. 互動問答與道別** (`challenge`) | `sections/05_challenge.mp3` | 5 | 45.33s | -21.34 / -2.13 dBFS | ✅ PASS |
 
 ## 二、逐段詳細複查清單（發音 × 教學細節 × 片狀音檔）
 
@@ -49,12 +49,12 @@
 - **🇩🇪 本段單字慢速拼讀實測驗證**：
   | 段落 | 單字片語 | 拼讀序列 | 實測最小字母間隔 | 平均間隔 | >=0.3s | Umlaut/ß 明講 |
   |---|---|---|---:|---:|:---:|:---:|
-  | `s20` | der Böller | `B · Ö (O-Umlaut) · L · L · E · R` | 488ms | 529.6ms | ✅ | ✅ |
-  | `s22` | das Feuerwerksverbot | `F · E · U · E · R · W · E · R · K · S · V · E · R · B · O · T` | 486ms | 547.5ms | ✅ | ✅ |
-  | `s24b` | der Vierbeiner | `V · I · E · R · B · E · I · N · E · R` | 478ms | 525.4ms | ✅ | ✅ |
-  | `s26` | entwerten lassen | `E · N · T · W · E · R · T · E · N · / · L · A · S · S · E · N` | 460ms | 562.3ms | ✅ | ✅ |
-  | `s30` | ausgebucht | `A · U · S · G · E · B · U · C · H · T` | 479ms | 522.1ms | ✅ | ✅ |
-  | `s32` | damit | `D · A · M · I · T` | 468ms | 515.0ms | ✅ | ✅ |
+  | `s20` | der Böller | `B · Ö (O-Umlaut) · L · L · E · R` | 449ms | 481.2ms | ✅ | ✅ |
+  | `s22` | das Feuerwerksverbot | `F · E · U · E · R · W · E · R · K · S · V · E · R · B · O · T` | 448ms | 484.9ms | ✅ | ✅ |
+  | `s24b` | der Vierbeiner | `V · I · E · R · B · E · I · N · E · R` | 446ms | 468.4ms | ✅ | ✅ |
+  | `s26` | entwerten lassen | `E · N · T · W · E · R · T · E · N · / · L · A · S · S · E · N` | 453ms | 502.2ms | ✅ | ✅ |
+  | `s30` | ausgebucht | `A · U · S · G · E · B · U · C · H · T` | 452ms | 475.0ms | ✅ | ✅ |
+  | `s32` | damit | `D · A · M · I · T` | 455ms | 474.5ms | ✅ | ✅ |
 - **🎙️ 實聽複查重點（發音）**：
   - [ ] 逐一聽查每組單字拼讀：`片語 → 片語 → 慢速字母（>=0.3s）→ 片語`，確認零英文腔字母、零吞音
   - [ ] 特別複查含 ä/ö/ü/ß 單字是否清楚唸出 A/O/U Umlaut 與 scharfes S

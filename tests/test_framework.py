@@ -96,6 +96,29 @@ class FrameworkTests(unittest.TestCase):
         self.assertTrue(rep2.ok)
         self.assertEqual(rep2.issues, [])
 
+    def test_30_letter_german_alphabet_bank_audited_and_stitches(self) -> None:
+        import tempfile
+        from de_spelling import measure_spelling_gaps, stitch_spelling_from_bank, verify_alphabet_bank
+
+        bank = verify_alphabet_bank()
+        self.assertTrue(bank["ok"], f"Alphabet bank failed audit: {bank}")
+        self.assertEqual(bank["present_count"], 30)
+        self.assertEqual(bank["missing_files"], [])
+        self.assertEqual(bank["unaudited_chars"], [])
+
+        with tempfile.TemporaryDirectory() as td:
+            for word in ("Böller", "Straße", "Tassenpfand"):
+                spec, errs = parse_vocab_drill(
+                    {"text": word, "vocab_drill": {"phrase": word, "spell": word, "letter_gap_ms": 350}},
+                    self.lexicon,
+                )
+                self.assertEqual(errs, [])
+                out_mp3 = Path(td) / f"{word}.mp3"
+                stitch_spelling_from_bank(spec, self.lexicon, out_mp3)
+                gaps = measure_spelling_gaps(out_mp3, spec.letter_count)
+                self.assertTrue(gaps["meets_300ms_floor"], f"{word} gap audit failed: {gaps}")
+                self.assertGreaterEqual(gaps["min_gap_ms"], 300)
+
 
 if __name__ == "__main__":
     unittest.main()
