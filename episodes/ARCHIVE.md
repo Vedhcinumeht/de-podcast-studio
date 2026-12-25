@@ -1,6 +1,6 @@
 # DE Podcast Studio — 節目歸檔總表（Archive Index）
 
-- **最後更新時間**：`2026-12-25 01:05 UTC`
+- **最後更新時間**：`2026-12-25 01:14 UTC`
 - **已收錄集數**：`4` 集（總時長 `35 分 47 秒`）
 - **德文慢速拼讀字母庫**：`assets/audio/de_alphabet/`（v2 `de-DE-ConradNeural` 30/30 零燒聲逐字聽審通過）
 - **線上歸檔目錄頁**：https://vedhcinumeht.github.io/de-podcast-studio/p/9e2eeacc9dddf302/

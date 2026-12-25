@@ -443,6 +443,19 @@ def build_pages_and_rss(docs_dir: Path | None = None) -> dict[str, Any]:
     alphabet_url = f"{base_url}/p/{token}/alphabet.html?v=2"
     last_build = email.utils.format_datetime(datetime.now(timezone.utc))
 
+    apple_connect = bool(cfg.get("apple_podcasts_connect", False))
+    block_tag = "" if apple_connect else "    <itunes:block>yes</itunes:block>\n"
+    owner_name = str(cfg.get("owner_name") or cfg.get("author") or "Host")
+    owner_email = str(cfg.get("owner_email") or "").strip()
+    owner_xml = ""
+    if owner_email:
+        owner_xml = (
+            "    <itunes:owner>\n"
+            f"      <itunes:name>{html.escape(owner_name)}</itunes:name>\n"
+            f"      <itunes:email>{html.escape(owner_email)}</itunes:email>\n"
+            "    </itunes:owner>\n"
+        )
+
     rss_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
@@ -456,12 +469,12 @@ def build_pages_and_rss(docs_dir: Path | None = None) -> dict[str, Any]:
     <language>{html.escape(cfg["language"])}</language>
     <description>{html.escape(cfg["podcast_description"])}</description>
     <lastBuildDate>{last_build}</lastBuildDate>
+    <podcast:locked>yes</podcast:locked>
     <itunes:author>{html.escape(cfg["author"])}</itunes:author>
-    <itunes:subtitle>{html.escape(cfg["podcast_subtitle"])}</itunes:subtitle>
+{owner_xml}    <itunes:subtitle>{html.escape(cfg["podcast_subtitle"])}</itunes:subtitle>
     <itunes:summary>{html.escape(cfg["podcast_description"])}</itunes:summary>
     <itunes:explicit>false</itunes:explicit>
-    <itunes:block>yes</itunes:block>
-    <itunes:type>episodic</itunes:type>
+{block_tag}    <itunes:type>episodic</itunes:type>
     <itunes:image href="{html.escape(cover_url)}" />
     <itunes:category text="{html.escape(cfg["category"])}">
       <itunes:category text="{html.escape(cfg["subcategory"])}" />
