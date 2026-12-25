@@ -133,12 +133,12 @@ class FrameworkTests(unittest.TestCase):
         vtt = generate_vtt(manifest)
         self.assertTrue(vtt.startswith("WEBVTT\n"))
         self.assertIn("<v 小安>", vtt)
-        self.assertIn("<v Lukas>", vtt)
-        self.assertIn("拼讀：B · Ö (O-Umlaut) · L · L · E · R", vtt)
+        self.assertIn("<v Lukas>Hallo zusammen! Ich bin Lukas. （大家好！我是 Lukas。）</v>", vtt)
+        self.assertIn("［拼讀：B · Ö (O-Umlaut) · L · L · E · R］</v>", vtt)
 
         srt = generate_srt(manifest)
         self.assertIn("1\n00:00:", srt)
-        self.assertIn("Lukas：der Böller", srt)
+        self.assertIn("Lukas：der Böller, die Böller. （鞭炮、爆竹（單數 / 複數））", srt)
 
         js = generate_podcastindex_json(manifest)
         self.assertEqual(js["version"], "1.0.0")

@@ -44,20 +44,32 @@ def _fmt_mmss(ms: int) -> str:
     return f"{m:02d}:{s:02d}"
 
 
-def _build_cue_lines(seg: dict[str, Any]) -> tuple[str, list[str]]:
+def _build_cue_text(seg: dict[str, Any]) -> tuple[str, str]:
+    """
+    Formats a single subtitle/transcript cue as one unified speaker utterance:
+    - zh-TW: original Traditional Chinese text
+    - de-DE: German text + inline parenthetical Taiwanese Chinese translation
+             (and slow spelling bracket for vocab_drill), all kept inside one
+             `<v Lukas>...</v>` span so Apple Podcasts & Pocket Casts never drop translations.
+    """
     speaker = SPEAKER_NAMES.get(str(seg.get("speaker", "")), str(seg.get("speaker", "Host")))
     text = str(seg.get("text", "")).strip()
-    lines: list[str] = [text] if text else []
+    if not text:
+        return speaker, ""
+
+    if seg.get("lang") != "de-DE":
+        return speaker, text
+
+    parts: list[str] = [text]
+    trans = str(seg.get("translation_zh", "")).strip()
+    if trans:
+        parts.append(f"（{trans}）")
 
     vdrill = seg.get("vocab_drill")
     if isinstance(vdrill, dict) and vdrill.get("display_spelling"):
-        lines.append(f"拼讀：{vdrill['display_spelling']}")
+        parts.append(f"［拼讀：{vdrill['display_spelling']}］")
 
-    trans = str(seg.get("translation_zh", "")).strip()
-    if seg.get("lang") == "de-DE" and trans:
-        lines.append(trans)
-
-    return speaker, lines
+    return speaker, " ".join(parts)
 
 
 def _extract_cues(manifest: dict[str, Any]) -> list[dict[str, Any]]:
@@ -72,8 +84,8 @@ def _extract_cues(manifest: dict[str, Any]) -> list[dict[str, Any]]:
             next_start = int(segs[idx + 1].get("start_ms", end_ms))
             if end_ms > next_start and next_start > start_ms + 100:
                 end_ms = next_start
-        speaker, lines = _build_cue_lines(seg)
-        if not lines:
+        speaker, body = _build_cue_text(seg)
+        if not body:
             continue
         cues.append({
             "id": seg.get("id", f"c{idx+1}"),
@@ -82,7 +94,7 @@ def _extract_cues(manifest: dict[str, Any]) -> list[dict[str, Any]]:
             "lang": seg.get("lang", ""),
             "start_ms": start_ms,
             "end_ms": end_ms,
-            "lines": lines,
+            "body": body,
         })
         prev_end = end_ms
     return cues
@@ -121,10 +133,8 @@ def generate_vtt(manifest: dict[str, Any]) -> str:
     for cue in cues:
         start_s = _fmt_vtt_ts(cue["start_ms"])
         end_s = _fmt_vtt_ts(cue["end_ms"])
-        first_line = f"<v {cue['speaker']}>{cue['lines'][0]}</v>"
-        body = "\n".join([first_line, *cue["lines"][1:]])
         out.append(f"{start_s} --> {end_s}")
-        out.append(body)
+        out.append(f"<v {cue['speaker']}>{cue['body']}</v>")
         out.append("")
     return "\n".join(out)
 
@@ -135,11 +145,9 @@ def generate_srt(manifest: dict[str, Any]) -> str:
     for idx, cue in enumerate(cues, start=1):
         start_s = _fmt_srt_ts(cue["start_ms"])
         end_s = _fmt_srt_ts(cue["end_ms"])
-        first_line = f"{cue['speaker']}：{cue['lines'][0]}"
-        body = "\n".join([first_line, *cue["lines"][1:]])
         out.append(str(idx))
         out.append(f"{start_s} --> {end_s}")
-        out.append(body)
+        out.append(f"{cue['speaker']}：{cue['body']}")
         out.append("")
     return "\n".join(out)
 
@@ -153,7 +161,7 @@ def generate_podcastindex_json(manifest: dict[str, Any]) -> dict[str, Any]:
                 "speaker": cue["speaker"],
                 "startTime": round(cue["start_ms"] / 1000.0, 3),
                 "endTime": round(cue["end_ms"] / 1000.0, 3),
-                "body": "\n".join(cue["lines"]),
+                "body": cue["body"],
             }
             for cue in cues
         ],
@@ -198,9 +206,8 @@ def build_show_notes_transcript_html(manifest: dict[str, Any]) -> str:
         for cue in cues:
             ts = _fmt_mmss(cue["start_ms"])
             sp = html_lib.escape(cue["speaker"])
-            main = html_lib.escape(cue["lines"][0])
-            extras = "".join(f"<br/><em>{html_lib.escape(ln)}</em>" for ln in cue["lines"][1:])
-            parts.append(f"<p><strong>{ts} [{sp}]</strong> {main}{extras}</p>")
+            body = html_lib.escape(cue["body"])
+            parts.append(f"<p><strong>{ts} [{sp}]</strong> {body}</p>")
 
     return "\n".join(parts)
 

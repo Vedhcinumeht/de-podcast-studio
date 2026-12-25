@@ -4,18 +4,15 @@
 
 2
 00:00:15,216 --> 00:00:17,642
-Lukas：Hallo zusammen! Ich bin Lukas.
-大家好！我是 Lukas。
+Lukas：Hallo zusammen! Ich bin Lukas. （大家好！我是 Lukas。）
 
 3
 00:00:18,742 --> 00:00:24,272
-Lukas：Wer nach vierzehn Uhr noch Milch oder Eier braucht, hat heute in Bayern Pech gehabt.
-下午兩點後如果還需要牛奶或雞蛋，今天在巴伐利亞就只能自認倒楣了。
+Lukas：Wer nach vierzehn Uhr noch Milch oder Eier braucht, hat heute in Bayern Pech gehabt. （下午兩點後如果還需要牛奶或雞蛋，今天在巴伐利亞就只能自認倒楣了。）
 
 4
 00:00:25,422 --> 00:00:30,188
-Lukas：Denn danach bleiben die meisten Supermärkte drei ganze Tage geschlossen, okay?
-因為那之後大多數超市會整整關門三天，懂吧？
+Lukas：Denn danach bleiben die meisten Supermärkte drei ganze Tage geschlossen, okay? （因為那之後大多數超市會整整關門三天，懂吧？）
 
 5
 00:00:31,388 --> 00:00:42,254
@@ -23,58 +20,47 @@ Lukas：Denn danach bleiben die meisten Supermärkte drei ganze Tage geschlossen
 
 6
 00:00:45,614 --> 00:00:54,168
-Lukas：Heute ist Donnerstag, der vierundzwanzigste Dezember, und ganz Deutschland bereitet sich auf das lange Weihnachtswochenende vor.
-今天是十二月二十四日星期四，全德國都在為這個超長的聖誕連假做準備。
+Lukas：Heute ist Donnerstag, der vierundzwanzigste Dezember, und ganz Deutschland bereitet sich auf das lange Weihnachtswochenende vor. （今天是十二月二十四日星期四，全德國都在為這個超長的聖誕連假做準備。）
 
 7
 00:00:55,418 --> 00:01:03,462
-Lukas：Viele Supermärkte schließen heute schon um vierzehn Uhr, obwohl Heiligabend eigentlich kein gesetzlicher Feiertag ist.
-雖然平安夜其實不是法定假日，但許多超市今天下午兩點就會關門。
+Lukas：Viele Supermärkte schließen heute schon um vierzehn Uhr, obwohl Heiligabend eigentlich kein gesetzlicher Feiertag ist. （雖然平安夜其實不是法定假日，但許多超市今天下午兩點就會關門。）
 
 8
 00:01:04,712 --> 00:01:11,350
-Lukas：In Bayern regelt ein eigenes Ladenschlussgesetz genau diese verkürzte Öffnungszeit an Heiligabend.
-在巴伐利亞，有專屬的商店打烊法明確規定了平安夜這種縮短的營業時間。
+Lukas：In Bayern regelt ein eigenes Ladenschlussgesetz genau diese verkürzte Öffnungszeit an Heiligabend. （在巴伐利亞，有專屬的商店打烊法明確規定了平安夜這種縮短的營業時間。）
 
 9
 00:01:12,600 --> 00:01:20,376
-Lukas：Auf Heiligabend folgen direkt die beiden Weihnachtsfeiertage am Freitag und Samstag und danach sofort der Sonntag.
-平安夜後面緊接著星期五、星期六兩天聖誕假日，再來馬上就是星期日。
+Lukas：Auf Heiligabend folgen direkt die beiden Weihnachtsfeiertage am Freitag und Samstag und danach sofort der Sonntag. （平安夜後面緊接著星期五、星期六兩天聖誕假日，再來馬上就是星期日。）
 
 10
 00:01:21,626 --> 00:01:28,006
-Lukas：Deshalb bleiben die normalen Geschäfte drei volle Tage zu und öffnen erst am Montag wieder.
-因此一般的商店會連續關閉整整三天，要等到星期一才會重新開門。
+Lukas：Deshalb bleiben die normalen Geschäfte drei volle Tage zu und öffnen erst am Montag wieder. （因此一般的商店會連續關閉整整三天，要等到星期一才會重新開門。）
 
 11
 00:01:29,256 --> 00:01:37,774
-Lukas：Zwischen dem Ladenschluss heute und dem achtundzwanzigsten Dezember liegen also fast neunzig Stunden ohne normalen Einkauf.
-從今天打烊到十二月二十八日之間，有將近九十個小時無法照常採買。
+Lukas：Zwischen dem Ladenschluss heute und dem achtundzwanzigsten Dezember liegen also fast neunzig Stunden ohne normalen Einkauf. （從今天打烊到十二月二十八日之間，有將近九十個小時無法照常採買。）
 
 12
 00:01:39,024 --> 00:01:47,026
-Lukas：Damit niemand vor einem leeren Kühlschrank steht, öffneten viele Discounter gestern und heute schon ab sieben Uhr morgens.
-為了讓大家不會站在空蕩蕩的冰箱前面發愁，許多平價超市昨天和今天早上七點就開門了。
+Lukas：Damit niemand vor einem leeren Kühlschrank steht, öffneten viele Discounter gestern und heute schon ab sieben Uhr morgens. （為了讓大家不會站在空蕩蕩的冰箱前面發愁，許多平價超市昨天和今天早上七點就開門了。）
 
 13
 00:01:48,276 --> 00:01:55,788
-Lukas：Wer dennoch Milch oder Nudeln vergessen hat, findet in München glücklicherweise einige praktische Ausnahmen.
-如果還是忘記買牛奶或義大利麵，幸好在慕尼黑還有幾個實用的例外管道。
+Lukas：Wer dennoch Milch oder Nudeln vergessen hat, findet in München glücklicherweise einige praktische Ausnahmen. （如果還是忘記買牛奶或義大利麵，幸好在慕尼黑還有幾個實用的例外管道。）
 
 14
 00:01:57,038 --> 00:02:06,234
-Lukas：An großen Bahnhöfen wie dem Hauptbahnhof und am Flughafen dürfen spezielle Märkte auch über Weihnachten für Reisende öffnen.
-在火車總站等大型車站以及機場，特定的超市在聖誕節期間也能為旅客營業。
+Lukas：An großen Bahnhöfen wie dem Hauptbahnhof und am Flughafen dürfen spezielle Märkte auch über Weihnachten für Reisende öffnen. （在火車總站等大型車站以及機場，特定的超市在聖誕節期間也能為旅客營業。）
 
 15
 00:02:07,484 --> 00:02:16,850
-Lukas：Außerdem hilft im Notfall eine Tankstelle oder ein Verkaufsautomat, und manche Bäckereien öffnen am Freitag und Sonntag für drei Stunden.
-此外緊急時也能找加油站或自動販賣機，部分麵包店在星期五和星期日還會營業三個小時。
+Lukas：Außerdem hilft im Notfall eine Tankstelle oder ein Verkaufsautomat, und manche Bäckereien öffnen am Freitag und Sonntag für drei Stunden. （此外緊急時也能找加油站或自動販賣機，部分麵包店在星期五和星期日還會營業三個小時。）
 
 16
 00:02:18,100 --> 00:02:27,641
-Lukas：Nur am Samstag, dem zweiten Weihnachtsfeiertag, bleiben auch die meisten Bäckereien geschlossen — und an Silvester endet der Verkauf oft früher.
-只有星期六的聖誕節第二天，大多數麵包店也會休息——而且跨年當天很多店家也會提早結束營業。
+Lukas：Nur am Samstag, dem zweiten Weihnachtsfeiertag, bleiben auch die meisten Bäckereien geschlossen — und an Silvester endet der Verkauf oft früher. （只有星期六的聖誕節第二天，大多數麵包店也會休息——而且跨年當天很多店家也會提早結束營業。）
 
 17
 00:02:31,001 --> 00:02:43,105
@@ -82,13 +68,11 @@ Lukas：Nur am Samstag, dem zweiten Weihnachtsfeiertag, bleiben auch die meisten
 
 18
 00:02:44,105 --> 00:02:48,171
-Lukas：Ich weiß! Als ich in Taiwan war, war ich total begeistert.
-我知道！我去台灣的時候真的超級驚艷。
+Lukas：Ich weiß! Als ich in Taiwan war, war ich total begeistert. （我知道！我去台灣的時候真的超級驚艷。）
 
 19
 00:02:49,271 --> 00:02:54,741
-Lukas：Egal ob es spät in der Nacht war oder ein Feiertag — die Läden hatten einfach immer offen.
-不管是深夜還是假日——商店竟然永遠都開著。
+Lukas：Egal ob es spät in der Nacht war oder ein Feiertag — die Läden hatten einfach immer offen. （不管是深夜還是假日——商店竟然永遠都開著。）
 
 20
 00:02:55,941 --> 00:03:05,591
@@ -96,9 +80,7 @@ Lukas：Egal ob es spät in der Nacht war oder ein Feiertag — die Läden hatte
 
 21
 00:03:06,591 --> 00:03:23,539
-Lukas：die Öffnungszeit. Bitte prüfe die Öffnungszeit vorher.
-拼讀：Ö (O-Umlaut) · F · F · N · U · N · G · S · Z · E · I · T
-營業時間。請事前先確認營業時間。
+Lukas：die Öffnungszeit. Bitte prüfe die Öffnungszeit vorher. （營業時間。請事前先確認營業時間。） ［拼讀：Ö (O-Umlaut) · F · F · N · U · N · G · S · Z · E · I · T］
 
 22
 00:03:27,729 --> 00:03:38,103
@@ -106,13 +88,11 @@ Lukas：die Öffnungszeit. Bitte prüfe die Öffnungszeit vorher.
 
 23
 00:03:39,103 --> 00:03:43,751
-Lukas：Gute Frage! Viele verwechseln Heiligabend mit den Feiertagen.
-好問題！很多人都會把平安夜跟國定假日搞混。
+Lukas：Gute Frage! Viele verwechseln Heiligabend mit den Feiertagen. （好問題！很多人都會把平安夜跟國定假日搞混。）
 
 24
 00:03:44,851 --> 00:03:51,211
-Lukas：In Deutschland ist der vierundzwanzigste Dezember ein normaler Werktag, aber es gilt ein strenges Gesetz.
-在德國，十二月二十四日是一般工作日，但有嚴格的法律規定。
+Lukas：In Deutschland ist der vierundzwanzigste Dezember ein normaler Werktag, aber es gilt ein strenges Gesetz. （在德國，十二月二十四日是一般工作日，但有嚴格的法律規定。）
 
 25
 00:03:52,411 --> 00:04:01,879
@@ -120,9 +100,7 @@ Lukas：In Deutschland ist der vierundzwanzigste Dezember ein normaler Werktag, 
 
 26
 00:04:02,879 --> 00:04:17,170
-Lukas：der Feiertag. Der erste Weihnachtstag ist ein gesetzlicher Feiertag.
-拼讀：F · E · I · E · R · T · A · G
-國定假日。聖誕節第一天是法定國定假日。
+Lukas：der Feiertag. Der erste Weihnachtstag ist ein gesetzlicher Feiertag. （國定假日。聖誕節第一天是法定國定假日。） ［拼讀：F · E · I · E · R · T · A · G］
 
 27
 00:04:21,560 --> 00:04:33,366
@@ -130,8 +108,7 @@ Lukas：der Feiertag. Der erste Weihnachtstag ist ein gesetzlicher Feiertag.
 
 28
 00:04:34,366 --> 00:04:39,706
-Lukas：Die Supermärkte schließen um vierzehn Uhr, obwohl Heiligabend kein Feiertag ist.
-超市在下午兩點關門，雖然平安夜並不是法定假日。（重點句型：obwohl 動詞放句尾！）
+Lukas：Die Supermärkte schließen um vierzehn Uhr, obwohl Heiligabend kein Feiertag ist. （超市在下午兩點關門，雖然平安夜並不是法定假日。（重點句型：obwohl 動詞放句尾！））
 
 29
 00:04:45,096 --> 00:04:55,730
@@ -139,9 +116,7 @@ Lukas：Die Supermärkte schließen um vierzehn Uhr, obwohl Heiligabend kein Fei
 
 30
 00:04:56,730 --> 00:05:10,516
-Lukas：schließen. Die meisten Supermärkte schließen um vierzehn Uhr.
-拼讀：S · C · H · L · I · E · ß (scharfes S) · E · N
-關門、關閉。大多數超市在下午兩點關門。
+Lukas：schließen. Die meisten Supermärkte schließen um vierzehn Uhr. （關門、關閉。大多數超市在下午兩點關門。） ［拼讀：S · C · H · L · I · E · ß (scharfes S) · E · N］
 
 31
 00:05:14,506 --> 00:05:25,082
@@ -149,9 +124,7 @@ Lukas：schließen. Die meisten Supermärkte schließen um vierzehn Uhr.
 
 32
 00:05:26,082 --> 00:05:42,093
-Lukas：der Kühlschrank. Mein Kühlschrank ist vor Weihnachten komplett voll.
-拼讀：K · Ü (U-Umlaut) · H · L · S · C · H · R · A · N · K
-冰箱。我的冰箱在聖誕節前塞得滿滿的。
+Lukas：der Kühlschrank. Mein Kühlschrank ist vor Weihnachten komplett voll. （冰箱。我的冰箱在聖誕節前塞得滿滿的。） ［拼讀：K · Ü (U-Umlaut) · H · L · S · C · H · R · A · N · K］
 
 33
 00:05:46,683 --> 00:05:58,007
@@ -159,8 +132,7 @@ Lukas：der Kühlschrank. Mein Kühlschrank ist vor Weihnachten komplett voll.
 
 34
 00:05:59,007 --> 00:06:01,633
-Lukas：Die Geschäfte öffnen erst am Montag wieder.
-商店要等到星期一才會重新開門。（重點句型：erst + 時間 + wieder！）
+Lukas：Die Geschäfte öffnen erst am Montag wieder. （商店要等到星期一才會重新開門。（重點句型：erst + 時間 + wieder！））
 
 35
 00:06:05,823 --> 00:06:14,393
@@ -168,18 +140,15 @@ Lukas：Die Geschäfte öffnen erst am Montag wieder.
 
 36
 00:06:15,393 --> 00:06:19,225
-Lukas：Keine Panik! Für den Notfall gibt es zum Glück Ausnahmen.
-別慌張！幸好緊急情況下還是有例外管道。
+Lukas：Keine Panik! Für den Notfall gibt es zum Glück Ausnahmen. （別慌張！幸好緊急情況下還是有例外管道。）
 
 37
 00:06:20,325 --> 00:06:28,173
-Lukas：Am Hauptbahnhof, am Ostbahnhof und am Flughafen sind spezielle Supermärkte auch an den Feiertagen offen.
-在火車總站、東站還有機場，特定的超市在假日期間也會營業。
+Lukas：Am Hauptbahnhof, am Ostbahnhof und am Flughafen sind spezielle Supermärkte auch an den Feiertagen offen. （在火車總站、東站還有機場，特定的超市在假日期間也會營業。）
 
 38
 00:06:29,323 --> 00:06:34,465
-Lukas：Außerdem gibt es in manchen Stadtteilen Automaten für Eier, Milch und Nudeln.
-此外部分市區裡還有自動販賣機，可以買到雞蛋、牛奶和麵條。
+Lukas：Außerdem gibt es in manchen Stadtteilen Automaten für Eier, Milch und Nudeln. （此外部分市區裡還有自動販賣機，可以買到雞蛋、牛奶和麵條。）
 
 39
 00:06:35,665 --> 00:06:43,261
@@ -187,9 +156,7 @@ Lukas：Außerdem gibt es in manchen Stadtteilen Automaten für Eier, Milch und 
 
 40
 00:06:44,261 --> 00:06:57,248
-Lukas：die Ausnahme. Es gibt in München einige Ausnahmen.
-拼讀：A · U · S · N · A · H · M · E
-例外、特例。在慕尼黑有幾個例外管道。
+Lukas：die Ausnahme. Es gibt in München einige Ausnahmen. （例外、特例。在慕尼黑有幾個例外管道。） ［拼讀：A · U · S · N · A · H · M · E］
 
 41
 00:07:01,238 --> 00:07:11,958
@@ -197,9 +164,7 @@ Lukas：die Ausnahme. Es gibt in München einige Ausnahmen.
 
 42
 00:07:12,958 --> 00:07:26,771
-Lukas：die Bäckerei. Am Sonntag hat die Bäckerei drei Stunden offen.
-拼讀：B · Ä (A-Umlaut) · C · K · E · R · E · I
-麵包店。星期日麵包店會營業三個小時。
+Lukas：die Bäckerei. Am Sonntag hat die Bäckerei drei Stunden offen. （麵包店。星期日麵包店會營業三個小時。） ［拼讀：B · Ä (A-Umlaut) · C · K · E · R · E · I］
 
 43
 00:07:31,761 --> 00:07:39,617
@@ -207,9 +172,7 @@ Lukas：die Bäckerei. Am Sonntag hat die Bäckerei drei Stunden offen.
 
 44
 00:07:40,617 --> 00:07:55,372
-Lukas：die Tankstelle. Im Notfall hilft die Tankstelle um die Ecke.
-拼讀：T · A · N · K · S · T · E · L · L · E
-加油站。緊急情況下轉角的加油站就能救急。
+Lukas：die Tankstelle. Im Notfall hilft die Tankstelle um die Ecke. （加油站。緊急情況下轉角的加油站就能救急。） ［拼讀：T · A · N · K · S · T · E · L · L · E］
 
 45
 00:08:00,362 --> 00:08:07,920
@@ -217,78 +180,63 @@ Lukas：die Tankstelle. Im Notfall hilft die Tankstelle um die Ecke.
 
 46
 00:08:08,920 --> 00:08:17,350
-Lukas：Nein, in Bayern ist Silvester normal bis zwanzig Uhr erlaubt, aber viele Läden schließen trotzdem früher, etwa um sechzehn Uhr.
-不會，在巴伐利亞跨年依法可以開到晚上八點，但很多店家還是會提早關門，大約下午四點。
+Lukas：Nein, in Bayern ist Silvester normal bis zwanzig Uhr erlaubt, aber viele Läden schließen trotzdem früher, etwa um sechzehn Uhr. （不會，在巴伐利亞跨年依法可以開到晚上八點，但很多店家還是會提早關門，大約下午四點。）
 
 47
 00:08:20,860 --> 00:08:28,484
-Lukas：Heute ist Donnerstag, der vierundzwanzigste Dezember, und ganz Deutschland bereitet sich auf das lange Weihnachtswochenende vor.
-（回顧）今天是十二月二十四日星期四，全德國都在為這個超長的聖誕連假做準備。
+Lukas：Heute ist Donnerstag, der vierundzwanzigste Dezember, und ganz Deutschland bereitet sich auf das lange Weihnachtswochenende vor. （（回顧）今天是十二月二十四日星期四，全德國都在為這個超長的聖誕連假做準備。）
 
 48
 00:08:29,584 --> 00:08:36,406
-Lukas：Viele Supermärkte schließen heute schon um vierzehn Uhr, obwohl Heiligabend eigentlich kein gesetzlicher Feiertag ist.
-（回顧）雖然平安夜其實不是法定假日，但許多超市今天下午兩點就會關門。
+Lukas：Viele Supermärkte schließen heute schon um vierzehn Uhr, obwohl Heiligabend eigentlich kein gesetzlicher Feiertag ist. （（回顧）雖然平安夜其實不是法定假日，但許多超市今天下午兩點就會關門。）
 
 49
 00:08:37,506 --> 00:08:43,410
-Lukas：In Bayern regelt ein eigenes Ladenschlussgesetz genau diese verkürzte Öffnungszeit an Heiligabend.
-（回顧）在巴伐利亞，有專屬的商店打烊法明確規定了平安夜這種縮短的營業時間。
+Lukas：In Bayern regelt ein eigenes Ladenschlussgesetz genau diese verkürzte Öffnungszeit an Heiligabend. （（回顧）在巴伐利亞，有專屬的商店打烊法明確規定了平安夜這種縮短的營業時間。）
 
 50
 00:08:44,510 --> 00:08:51,362
-Lukas：Auf Heiligabend folgen direkt die beiden Weihnachtsfeiertage am Freitag und Samstag und danach sofort der Sonntag.
-（回顧）平安夜後面緊接著星期五、星期六兩天聖誕假日，再來馬上就是星期日。
+Lukas：Auf Heiligabend folgen direkt die beiden Weihnachtsfeiertage am Freitag und Samstag und danach sofort der Sonntag. （（回顧）平安夜後面緊接著星期五、星期六兩天聖誕假日，再來馬上就是星期日。）
 
 51
 00:08:52,462 --> 00:08:58,217
-Lukas：Deshalb bleiben die normalen Geschäfte drei volle Tage zu und öffnen erst am Montag wieder.
-（回顧）因此一般的商店會連續關閉整整三天，要等到星期一才會重新開門。
+Lukas：Deshalb bleiben die normalen Geschäfte drei volle Tage zu und öffnen erst am Montag wieder. （（回顧）因此一般的商店會連續關閉整整三天，要等到星期一才會重新開門。）
 
 52
 00:08:59,317 --> 00:09:07,141
-Lukas：Zwischen dem Ladenschluss heute und dem achtundzwanzigsten Dezember liegen also fast neunzig Stunden ohne normalen Einkauf.
-（回顧）從今天打烊到十二月二十八日之間，有將近九十個小時無法照常採買。
+Lukas：Zwischen dem Ladenschluss heute und dem achtundzwanzigsten Dezember liegen also fast neunzig Stunden ohne normalen Einkauf. （（回顧）從今天打烊到十二月二十八日之間，有將近九十個小時無法照常採買。）
 
 53
 00:09:08,241 --> 00:09:15,491
-Lukas：Damit niemand vor einem leeren Kühlschrank steht, öffneten viele Discounter gestern und heute schon ab sieben Uhr morgens.
-（回顧）為了讓大家不會站在空蕩蕩的冰箱前面發愁，許多平價超市昨天和今天早上七點就開門了。
+Lukas：Damit niemand vor einem leeren Kühlschrank steht, öffneten viele Discounter gestern und heute schon ab sieben Uhr morgens. （（回顧）為了讓大家不會站在空蕩蕩的冰箱前面發愁，許多平價超市昨天和今天早上七點就開門了。）
 
 54
 00:09:16,591 --> 00:09:23,203
-Lukas：Wer dennoch Milch oder Nudeln vergessen hat, findet in München glücklicherweise einige praktische Ausnahmen.
-（回顧）如果還是忘記買牛奶或義大利麵，幸好在慕尼黑還有幾個實用的例外管道。
+Lukas：Wer dennoch Milch oder Nudeln vergessen hat, findet in München glücklicherweise einige praktische Ausnahmen. （（回顧）如果還是忘記買牛奶或義大利麵，幸好在慕尼黑還有幾個實用的例外管道。）
 
 55
 00:09:24,303 --> 00:09:32,223
-Lukas：An großen Bahnhöfen wie dem Hauptbahnhof und am Flughafen dürfen spezielle Märkte auch über Weihnachten für Reisende öffnen.
-（回顧）在火車總站等大型車站以及機場，特定的超市在聖誕節期間也能為旅客營業。
+Lukas：An großen Bahnhöfen wie dem Hauptbahnhof und am Flughafen dürfen spezielle Märkte auch über Weihnachten für Reisende öffnen. （（回顧）在火車總站等大型車站以及機場，特定的超市在聖誕節期間也能為旅客營業。）
 
 56
 00:09:33,323 --> 00:09:41,763
-Lukas：Außerdem hilft im Notfall eine Tankstelle oder ein Verkaufsautomat, und manche Bäckereien öffnen am Freitag und Sonntag für drei Stunden.
-（回顧）此外緊急時也能找加油站或自動販賣機，部分麵包店在星期五和星期日還會營業三個小時。
+Lukas：Außerdem hilft im Notfall eine Tankstelle oder ein Verkaufsautomat, und manche Bäckereien öffnen am Freitag und Sonntag für drei Stunden. （（回顧）此外緊急時也能找加油站或自動販賣機，部分麵包店在星期五和星期日還會營業三個小時。）
 
 57
 00:09:42,863 --> 00:09:51,413
-Lukas：Nur am Samstag, dem zweiten Weihnachtsfeiertag, bleiben auch die meisten Bäckereien geschlossen — und an Silvester endet der Verkauf oft früher.
-（回顧）只有星期六的聖誕節第二天，大多數麵包店也會休息——而且跨年當天很多店家也會提早結束營業。
+Lukas：Nur am Samstag, dem zweiten Weihnachtsfeiertag, bleiben auch die meisten Bäckereien geschlossen — und an Silvester endet der Verkauf oft früher. （（回顧）只有星期六的聖誕節第二天，大多數麵包店也會休息——而且跨年當天很多店家也會提早結束營業。）
 
 58
 00:09:54,623 --> 00:10:01,571
-Lukas：Und was machst du, wenn dein Kühlschrank an einem Feiertag plötzlich leer ist — gehst du zur Bäckerei oder zur Tankstelle?
-如果某個假日你的冰箱突然空了，你會怎麼辦——會去麵包店還是去加油站呢？
+Lukas：Und was machst du, wenn dein Kühlschrank an einem Feiertag plötzlich leer ist — gehst du zur Bäckerei oder zur Tankstelle? （如果某個假日你的冰箱突然空了，你會怎麼辦——會去麵包店還是去加油站呢？）
 
 59
 00:10:07,161 --> 00:10:11,845
-Lukas：Also ich schaue vorher immer auf die Öffnungszeiten und kaufe alles rechtzeitig ein.
-我的話，事前都會先看清楚營業時間，然後提早把東西買齊。
+Lukas：Also ich schaue vorher immer auf die Öffnungszeiten und kaufe alles rechtzeitig ein. （我的話，事前都會先看清楚營業時間，然後提早把東西買齊。）
 
 60
 00:10:12,945 --> 00:10:18,531
-Lukas：Und wenn ich doch etwas vergesse, fahre ich kurz zur Tankstelle, obwohl es dort teurer ist.
-萬一真的忘記什麼，我就會順路去一下加油站，雖然那邊比較貴。
+Lukas：Und wenn ich doch etwas vergesse, fahre ich kurz zur Tankstelle, obwohl es dort teurer ist. （萬一真的忘記什麼，我就會順路去一下加油站，雖然那邊比較貴。）
 
 61
 00:10:19,781 --> 00:10:29,301
@@ -296,5 +244,4 @@ Lukas：Und wenn ich doch etwas vergesse, fahre ich kurz zur Tankstelle, obwohl 
 
 62
 00:10:30,301 --> 00:10:34,521
-Lukas：Frohe Weihnachten euch allen und bis zum nächsten Mal! Tschüss!
-祝大家聖誕快樂，我們下次見！掰掰！
+Lukas：Frohe Weihnachten euch allen und bis zum nächsten Mal! Tschüss! （祝大家聖誕快樂，我們下次見！掰掰！）
