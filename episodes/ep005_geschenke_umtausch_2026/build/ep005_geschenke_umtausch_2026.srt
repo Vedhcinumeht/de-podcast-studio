@@ -1,0 +1,227 @@
+1
+00:00:03,400 --> 00:00:14,840
+小安：哈囉大家好，我是小安！今天是聖誕節第一天，大家昨晚拆禮物開心嗎？還是有人已經偷偷在想，這件毛衣到底能不能拿去退？
+
+2
+00:00:15,840 --> 00:00:18,340
+Lukas：Hallo zusammen! Ich bin Lukas. （大家好！我是 Lukas。）
+
+3
+00:00:19,440 --> 00:00:24,316
+Lukas：Ab Montag startet in Deutschland wieder die große Rückgabewelle in den Geschäften. （從星期一開始，德國各大商店又會迎來一年一度的退貨大潮。）
+
+4
+00:00:25,466 --> 00:00:29,034
+Lukas：Aber viele glauben dabei an einen riesigen Mythos, okay? （可是很多人對此都抱著一個超大的迷思，懂嗎？）
+
+5
+00:00:30,234 --> 00:00:41,374
+小安：難道在德國，買到全新的東西也不能隨便退換嗎？趁星期一商店重新開門前，快來聽聽德國超容易踩雷的退貨規則！
+
+6
+00:00:44,734 --> 00:00:53,380
+Lukas：Heute ist Freitag, der fünfundzwanzigste Dezember, und viele Menschen in Deutschland haben gestern Abend ihre Weihnachtsgeschenke ausgepackt. （今天是十二月二十五日星期五，很多德國人昨天晚上都拆開了他們的聖誕禮物。）
+
+7
+00:00:54,630 --> 00:01:03,650
+Lukas：Laut einer Umfrage des Handelsverbands wollten die Deutschen in diesem Jahr im Durchschnitt zweihundertzweiundsechzig Euro für Geschenke ausgeben. （根據德國零售協會的調查，今年德國人平均計畫花費兩百六十二歐元買禮物。）
+
+8
+00:01:04,900 --> 00:01:13,108
+Lukas：Doch sobald die Geschäfte am Montag wieder öffnen, beginnt für falsche Größen oder doppelte Geschenke die große Rückgabewelle. （不過只要星期一商店一重新開門，針對尺寸不合或重複禮物的退貨潮就要開始了。）
+
+9
+00:01:14,358 --> 00:01:21,240
+Lukas：Viele Kundinnen und Kunden denken, dass sie ein unbenutztes Produkt im Laden immer einfach umtauschen können. （許多顧客都以為，沒使用過的商品在實體店裡一定能直接退換貨。）
+
+10
+00:01:22,490 --> 00:01:30,218
+Lukas：Das stimmt aber nicht: Ist die Ware fehlerfrei, muss der Händler sie im Geschäft gesetzlich nicht zurücknehmen. （但這其實不對：只要商品沒有瑕疵，店家在實體店裡依法並不需要收回去。）
+
+11
+00:01:31,468 --> 00:01:39,144
+Lukas：Ein Umtausch im Laden funktioniert nur aus freiwilliger Kulanz, und oft bekommt man nur einen Gutschein statt Bargeld. （在實體店退換貨純粹靠店家自願通融，而且很多時候只會拿到禮券而不是現金。）
+
+12
+00:01:40,394 --> 00:01:48,976
+Lukas：Wer die Chance auf eine Rückgabe erhöhen möchte, sollte den Artikel unbenutzt lassen und unbedingt den Kassenbon mitbringen. （想提高退貨成功的機會，最好保持商品完全沒用過，而且一定要帶收據去。）
+
+13
+00:01:50,226 --> 00:01:58,124
+Lukas：Im Online-Handel sieht die Lage anders aus, denn dort gilt meistens ein gesetzliches Widerrufsrecht von vierzehn Tagen. （網購的情況就不一樣了，因為網路購物通常享有法定的十四天撤銷退貨權。）
+
+14
+00:01:59,374 --> 00:02:10,394
+Lukas：Seit Juni zweitausendsechsundzwanzig müssen viele Onlineshops außerdem einen eigenen Button zum Widerrufen anbieten, damit Käufer schnell eine Bestätigung erhalten. （從二零二六年六月起，許多網購平台還必須提供專屬的撤銷按鈕，讓買家能迅速收到確認通知。）
+
+15
+00:02:11,644 --> 00:02:21,754
+Lukas：Bei gewöhnlichen Gutscheinen gilt eine Frist von drei Jahren, sodass ein Gutschein aus diesem Jahr meistens bis Ende zweitausendneunundzwanzig gültig bleibt. （一般禮券的有效期限是三年，所以今年買的禮券大多可以一直用到二零二九年底。）
+
+16
+00:02:23,004 --> 00:02:33,104
+Lukas：Ist ein Geschenk kaputt, haben Käufer zwei Jahre Gewährleistung — und seit Ende Juli verlängert eine Reparatur die Frist sogar um zwölf Monate. （如果禮物是壞的，買家享有兩年法定保固——而且自七月底起，選擇維修還能再延長十二個月。）
+
+17
+00:02:36,464 --> 00:02:47,128
+小安：拆完禮物覺得尺寸不合或重複拿到，很多台灣朋友以為拿去實體店就一定能退換貨！其實在德國完全不是這樣！
+
+18
+00:02:48,128 --> 00:02:52,386
+Lukas：Genau! Das ist der größte Irrtum nach Weihnachten in Deutschland. （沒錯！這就是德國聖誕節過後最大的誤解。）
+
+19
+00:02:53,486 --> 00:02:58,490
+Lukas：Ein Pullover kann völlig neu sein, trotzdem darf der Laden nein sagen. （一件毛衣就算完全全新，店家還是可以說不退。）
+
+20
+00:02:59,690 --> 00:03:12,517
+小安：哇，剛剛那個表示「即使如此，還是」這層轉折的副詞超實用！記得它放句首時，動詞要乖乖守在第二位啊！我們來跟念這個核心句型：
+
+21
+00:03:13,517 --> 00:03:18,471
+Lukas：Der Pullover ist völlig neu, trotzdem muss der Händler ihn nicht zurücknehmen. （這件毛衣是全新的，即使如此，店家還是不必接受退貨。（重點句型：trotzdem 後動詞放第二位！））
+
+22
+00:03:24,061 --> 00:03:34,401
+小安：先把今天最關鍵的動詞「退換貨」收進單字本！它是個可分動詞，講「我把禮物拿去換」時，字首會跑到句尾：
+
+23
+00:03:35,401 --> 00:03:49,267
+Lukas：umtauschen. Ich möchte diesen Pullover umtauschen. （退換貨。我想把這件毛衣拿去退換。） ［拼讀：U · M · T · A · U · S · C · H · E · N］
+
+24
+00:03:53,657 --> 00:04:04,177
+小安：那如果商家真的願意幫你換，他們通常會先問你要什麼呢？沒錯，就是收銀收據！我們台灣叫發票，德國叫：
+
+25
+00:04:05,177 --> 00:04:18,400
+Lukas：der Kassenbon. Bitte hebe den Kassenbon gut auf. （收銀收據、發票。請把收據好好保存起來。） ［拼讀：K · A · S · S · E · N · B · O · N］
+
+26
+00:04:22,790 --> 00:04:34,250
+小安：而且德國法規沒有規定實體店一定要讓沒瑕疵的商品退貨，店家願意讓你換，完全是出於「善意通融」！這個超道地的字叫做：
+
+27
+00:04:35,250 --> 00:04:47,283
+Lukas：die Kulanz. Der Laden tauscht das Geschenk aus Kulanz um. （善意通融。店家是出於善意通融才讓你退換禮物的。） ［拼讀：K · U · L · A · N · Z］
+
+28
+00:04:52,073 --> 00:05:04,483
+小安：學這個字真的超重要，代表以後去櫃台態度客氣一點比較容易成功！再來「退貨」這個名詞也很常用，注意裡面有個帶兩點的母音字母：
+
+29
+00:05:05,483 --> 00:05:19,105
+Lukas：die Rückgabe. Ohne Beleg ist die Rückgabe oft schwer. （退貨、歸還。沒有購買證明的話，退貨通常很困難。） ［拼讀：R · Ü (U-Umlaut) · C · K · G · A · B · E］
+
+30
+00:05:23,495 --> 00:05:35,089
+小安：講到衣服跟鞋子最容易出錯的，當然就是「尺寸」！這個字超值得拿出來拼讀，因為一次就包含兩個德文特殊字母，仔細聽：
+
+31
+00:05:36,089 --> 00:05:47,985
+Lukas：die Größe. Leider hat der Pullover die falsche Größe. （尺寸。可惜這件毛衣的尺寸不對。） ［拼讀：G · R · Ö (O-Umlaut) · ß (scharfes S) · E］
+
+32
+00:05:52,375 --> 00:06:03,865
+小安：那如果是網購的禮物呢？在台灣有七天鑑賞期，在德國竟然有十四天！不過聽說二零二六年開始多了一個新規定，真的嗎？
+
+33
+00:06:04,865 --> 00:06:12,533
+Lukas：Richtig! Seit Juni zweitausendsechsundzwanzig gibt es im Onlineshop einen speziellen Button zum Widerrufen. （對！從二零二六年六月起，網購平台必須設置專屬的撤銷按鈕。）
+
+34
+00:06:13,633 --> 00:06:19,919
+Lukas：Man darf das Paket nicht einfach stumm zurückschicken, sondern muss den Vertrag zuerst klar widerrufen. （你不能只是默默把包裹寄回去，必須先明確宣告撤銷契約。）
+
+35
+00:06:21,069 --> 00:06:28,005
+Lukas：Und Achtung: Die Rücksendung ist nicht automatisch kostenlos, wenn der Shop vorher darauf hingewiesen hat. （而且注意喔：如果店家事前已經告知，退貨運費並不會自動免費。）
+
+36
+00:06:29,205 --> 00:06:41,657
+小安：天啊，連不能默默把包裹寄回去、退貨運費也不保證免費，真的超容易踩雷！而且實體店就算給退，常常也只退「禮券」不退現金：
+
+37
+00:06:42,657 --> 00:06:56,040
+Lukas：der Gutschein. Der Gutschein bleibt drei Jahre gültig. （禮券。這張禮券可以有效使用三年。） ［拼讀：G · U · T · S · C · H · E · I · N］
+
+38
+00:07:00,430 --> 00:07:13,516
+小安：記得二零二六年買的禮券，通常有效到二零二九年底，別急著以為過期！最後記住「店家、零售商」這個字，裡面有另一個帶兩點的字母：
+
+39
+00:07:14,516 --> 00:07:28,087
+Lukas：der Händler. Der Händler muss defekte Ware reparieren oder ersetzen. （店家、零售商。店家必須維修或更換有瑕疵的商品。） ［拼讀：H · Ä (A-Umlaut) · N · D · L · E · R］
+
+40
+00:07:32,877 --> 00:07:45,989
+小安：如果是商品本身壞掉，記得二零二六年七月三十一號開始的新福利：選擇「維修」的話，保固會多延長十二個月！來跟念這個搭配「選擇」的句子：
+
+41
+00:07:46,989 --> 00:07:51,281
+Lukas：Wenn das Geschenk kaputt ist, kannst du dich für eine Reparatur entscheiden. （如果禮物壞掉了，你可以選擇送修。（重點句型：sich für + 第四格 entscheiden！））
+
+42
+00:07:59,131 --> 00:08:07,363
+Lukas：Heute ist Freitag, der fünfundzwanzigste Dezember, und viele Menschen in Deutschland haben gestern Abend ihre Weihnachtsgeschenke ausgepackt. （（回顧）今天是十二月二十五日星期五，很多德國人昨天晚上都拆開了他們的聖誕禮物。）
+
+43
+00:08:08,463 --> 00:08:16,399
+Lukas：Laut einer Umfrage des Handelsverbands wollten die Deutschen in diesem Jahr im Durchschnitt zweihundertzweiundsechzig Euro für Geschenke ausgeben. （（回顧）根據德國零售協會的調查，今年德國人平均計畫花費兩百六十二歐元買禮物。）
+
+44
+00:08:17,499 --> 00:08:24,675
+Lukas：Doch sobald die Geschäfte am Montag wieder öffnen, beginnt für falsche Größen oder doppelte Geschenke die große Rückgabewelle. （（回顧）不過只要星期一商店一重新開門，針對尺寸不合或重複禮物的退貨潮就要開始了。）
+
+45
+00:08:25,775 --> 00:08:31,939
+Lukas：Viele Kundinnen und Kunden denken, dass sie ein unbenutztes Produkt im Laden immer einfach umtauschen können. （（回顧）許多顧客都以為，沒使用過的商品在實體店裡一定能直接退換貨。）
+
+46
+00:08:33,039 --> 00:08:39,773
+Lukas：Das stimmt aber nicht: Ist die Ware fehlerfrei, muss der Händler sie im Geschäft gesetzlich nicht zurücknehmen. （（回顧）但這其實不對：只要商品沒有瑕疵，店家在實體店裡依法並不需要收回去。）
+
+47
+00:08:40,873 --> 00:08:47,719
+Lukas：Ein Umtausch im Laden funktioniert nur aus freiwilliger Kulanz, und oft bekommt man nur einen Gutschein statt Bargeld. （（回顧）在實體店退換貨純粹靠店家自願通融，而且很多時候只會拿到禮券而不是現金。）
+
+48
+00:08:48,819 --> 00:08:56,669
+Lukas：Wer die Chance auf eine Rückgabe erhöhen möchte, sollte den Artikel unbenutzt lassen und unbedingt den Kassenbon mitbringen. （（回顧）想提高退貨成功的機會，最好保持商品完全沒用過，而且一定要帶收據去。）
+
+49
+00:08:57,769 --> 00:09:04,937
+Lukas：Im Online-Handel sieht die Lage anders aus, denn dort gilt meistens ein gesetzliches Widerrufsrecht von vierzehn Tagen. （（回顧）網購的情況就不一樣了，因為網路購物通常享有法定的十四天撤銷退貨權。）
+
+50
+00:09:06,037 --> 00:09:15,945
+Lukas：Seit Juni zweitausendsechsundzwanzig müssen viele Onlineshops außerdem einen eigenen Button zum Widerrufen anbieten, damit Käufer schnell eine Bestätigung erhalten. （（回顧）從二零二六年六月起，許多網購平台還必須提供專屬的撤銷按鈕，讓買家能迅速收到確認通知。）
+
+51
+00:09:17,045 --> 00:09:26,305
+Lukas：Bei gewöhnlichen Gutscheinen gilt eine Frist von drei Jahren, sodass ein Gutschein aus diesem Jahr meistens bis Ende zweitausendneunundzwanzig gültig bleibt. （（回顧）一般禮券的有效期限是三年，所以今年買的禮券大多可以一直用到二零二九年底。）
+
+52
+00:09:27,405 --> 00:09:35,805
+Lukas：Ist ein Geschenk kaputt, haben Käufer zwei Jahre Gewährleistung — und seit Ende Juli verlängert eine Reparatur die Frist sogar um zwölf Monate. （（回顧）如果禮物是壞的，買家享有兩年法定保固——而且自七月底起，選擇維修還能再延長十二個月。）
+
+53
+00:09:39,015 --> 00:09:45,349
+Lukas：Und was machst du, wenn ein Weihnachtsgeschenk die falsche Größe hat — möchtest du es umtauschen oder lieber behalten? （如果某個聖誕禮物的尺寸不對，你會怎麼辦——會想拿去退換，還是乾脆留著呢？）
+
+54
+00:09:50,939 --> 00:09:56,509
+Lukas：Also ich frage vorher nett nach einem Kassenbon und entscheide mich meistens für einen Gutschein. （我的話，我會先客氣地要收據，而且大多時候會選擇換成禮券。）
+
+55
+00:09:57,609 --> 00:10:04,184
+Lukas：Und wenn der Händler nicht umtauscht, verkaufe ich die Sache einfach weiter oder verschenke sie an Freunde. （萬一店家不給退換，我就乾脆把它轉賣掉，或是轉送給朋友。）
+
+56
+00:10:05,434 --> 00:10:15,810
+小安：哈哈轉賣或再送給朋友也很實用！祝大家聖誕假期溫暖放鬆，禮券跟收據可別急著丟啊，我們下集見！
+
+57
+00:10:16,810 --> 00:10:20,998
+Lukas：Frohe Weihnachten euch allen und bis zum nächsten Mal! Tschüss! （祝大家聖誕快樂，我們下次見！掰掰！）
