@@ -18,6 +18,11 @@ from pathlib import Path
 from typing import Any
 
 from build_player import build_player_html
+from build_transcripts import (
+    build_show_notes_transcript_html,
+    embed_id3_chapters,
+    write_episode_transcripts,
+)
 
 
 ROOT = Path(__file__).parent
@@ -105,6 +110,10 @@ def _build_show_notes_html(manifest: dict[str, Any], player_url: str) -> str:
             parts.append(f'<li><a href="{eu}">{eu}</a></li>')
         parts.append("</ul>")
 
+    transcript_html = build_show_notes_transcript_html(manifest)
+    if transcript_html:
+        parts.append(transcript_html)
+
     return "\n".join(parts)
 
 
@@ -160,6 +169,7 @@ def _build_archive_portal_html(
       <p class="sub">{html.escape(ep['subtitle'])}</p>
       <div class="actions">
         <a class="btn primary" href="{html.escape(ep['player_url'])}">🎧 雙語互動播放器</a>
+        <a class="btn" href="{html.escape(ep['vtt_url'])}">💬 字幕 (.vtt)</a>
         <a class="btn" href="{html.escape(ep['mp3_url'])}">⬇ 下載 MP3</a>
       </div>
     </article>"""
@@ -341,11 +351,19 @@ def build_pages_and_rss(docs_dir: Path | None = None) -> dict[str, Any]:
         if not src_mp3.exists():
             continue
 
-        # Copy MP3 into GitHub Pages unlisted directory
+        # Embed ID3v2.3 chapters (zero audio re-encoding via ffmpeg -c:a copy) into published MP3
         dst_mp3 = ep_out_dir / f"{ep_id}.mp3"
-        shutil.copy2(src_mp3, dst_mp3)
+        embed_id3_chapters(src_mp3, dst_mp3, manifest)
         mp3_size = dst_mp3.stat().st_size
         mp3_url = f"{base_url}/p/{token}/episodes/{ep_id}.mp3"
+
+        # Generate WebVTT, SRT, Podcasting 2.0 JSON transcript & chapters in BOTH build/ and docs/
+        write_episode_transcripts(mpath, mpath.parent)
+        write_episode_transcripts(mpath, ep_out_dir)
+        vtt_url = f"{base_url}/p/{token}/episodes/{ep_id}.vtt"
+        srt_url = f"{base_url}/p/{token}/episodes/{ep_id}.srt"
+        transcript_json_url = f"{base_url}/p/{token}/episodes/{ep_id}_transcript.json"
+        chapters_json_url = f"{base_url}/p/{token}/episodes/{ep_id}_chapters.json"
 
         # Build standalone interactive HTML player alongside MP3
         dst_player = ep_out_dir / f"{ep_id}_player.html"
@@ -370,6 +388,10 @@ def build_pages_and_rss(docs_dir: Path | None = None) -> dict[str, Any]:
       <description>{desc_esc}</description>
       <content:encoded><![CDATA[{notes_html}]]></content:encoded>
       <enclosure url="{html.escape(mp3_url)}" length="{mp3_size}" type="audio/mpeg" />
+      <podcast:transcript url="{html.escape(vtt_url)}" type="text/vtt" language="de" rel="captions" />
+      <podcast:transcript url="{html.escape(srt_url)}" type="application/srt" language="de" />
+      <podcast:transcript url="{html.escape(transcript_json_url)}" type="application/json" language="de" />
+      <podcast:chapters url="{html.escape(chapters_json_url)}" type="application/json+chapters" />
       <itunes:title>{title_esc}</itunes:title>
       <itunes:duration>{dur_str}</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
@@ -400,6 +422,10 @@ def build_pages_and_rss(docs_dir: Path | None = None) -> dict[str, Any]:
             "subtitle": manifest.get("subtitle", ""),
             "mp3_url": mp3_url,
             "player_url": player_url,
+            "vtt_url": vtt_url,
+            "srt_url": srt_url,
+            "transcript_json_url": transcript_json_url,
+            "chapters_json_url": chapters_json_url,
             "duration": dur_str,
             "duration_s": round(int(manifest.get("duration_ms", 0)) / 1000.0, 1),
             "bytes": mp3_size,
@@ -421,7 +447,8 @@ def build_pages_and_rss(docs_dir: Path | None = None) -> dict[str, Any]:
 <rss version="2.0"
      xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
      xmlns:content="http://purl.org/rss/1.0/modules/content/"
-     xmlns:atom="http://www.w3.org/2005/Atom">
+     xmlns:atom="http://www.w3.org/2005/Atom"
+     xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
     <title>{html.escape(cfg["podcast_title"])}</title>
     <link>{html.escape(base_url)}</link>

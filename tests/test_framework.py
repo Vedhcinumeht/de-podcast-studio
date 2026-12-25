@@ -119,6 +119,35 @@ class FrameworkTests(unittest.TestCase):
                 self.assertTrue(gaps["meets_300ms_floor"], f"{word} gap audit failed: {gaps}")
                 self.assertGreaterEqual(gaps["min_gap_ms"], 300)
 
+    def test_transcript_vtt_srt_json_and_chapters(self) -> None:
+        from build_transcripts import (
+            generate_chapters_json,
+            generate_podcastindex_json,
+            generate_srt,
+            generate_vtt,
+        )
+
+        mpath = ROOT / "episodes/ep002_airport_silvester_dogs/build/ep002_airport_silvester_dogs_manifest.json"
+        manifest = json.loads(mpath.read_text(encoding="utf-8"))
+
+        vtt = generate_vtt(manifest)
+        self.assertTrue(vtt.startswith("WEBVTT\n"))
+        self.assertIn("<v 小安>", vtt)
+        self.assertIn("<v Lukas>", vtt)
+        self.assertIn("拼讀：B · Ö (O-Umlaut) · L · L · E · R", vtt)
+
+        srt = generate_srt(manifest)
+        self.assertIn("1\n00:00:", srt)
+        self.assertIn("Lukas：der Böller", srt)
+
+        js = generate_podcastindex_json(manifest)
+        self.assertEqual(js["version"], "1.0.0")
+        self.assertEqual(len(js["segments"]), len(manifest["segments"]))
+
+        ch = generate_chapters_json(manifest)
+        self.assertEqual(ch["version"], "1.2.0")
+        self.assertEqual(len(ch["chapters"]), 5)
+
 
 if __name__ == "__main__":
     unittest.main()
