@@ -1,0 +1,831 @@
+{
+  "episode_id": "ep006_my_bahncard_sammelklage_2026",
+  "title": "EP06｜滿 27 歲火車卡自動變貴三倍？德國消保總會告德鐵！集體訴訟怎麼登記、退費單字一次學",
+  "subtitle": "Alltagsgespräch Deutschland 2026: My BahnCard ab 27, Sammelklage & Rückzahlung",
+  "level": "A2 → B1 慢速逐句日常對話",
+  "date": "2026-12-26",
+  "source_urls": [
+    "https://www.sammelklagen.de/verfahren/deutschebahn",
+    "https://www.verbraucherzentrale.de/wissen/vertraege-reklamation/kundenrechte/my-bahncard-automatisch-auf-teurere-bahncard-umgestellt-betroffene-koennten-geld-zurueckerhalten-128029",
+    "https://www.netz-trends.de/my-bahncard-sammelklage-dezember-2026/",
+    "https://verbraucherschutzforum.berlin/2026-12-25/sammelklage-gegen-deutsche-bahn-verbraucherschuetzer-wollen-mehrkosten-fuer-bahncard-kunden-zurueckholen-456452/",
+    "https://www.bahn.de/angebot/bahncard/junge-reisende/mybahncard"
+  ],
+  "section_titles": {
+    "intro": "1. 開場直擊青年火車卡陷阱",
+    "story_slow": "2. 德鐵集體訴訟實況（慢速逐句）",
+    "breakdown": "3. 漲價陷阱、訴訟重點與單字拼讀",
+    "story_normal": "4. 完整回顧（自然清楚語速）",
+    "challenge": "5. 互動問答與道別"
+  },
+  "grammar_focus": {
+    "title": "日常聊天現學現賣的 B1 句型：ohne ... zu（在沒⋯⋯的情況下）＋ sobald（一⋯⋯就⋯⋯）",
+    "points": [
+      {
+        "pattern": "..., ohne + ... + zu + 動詞原形（句尾）",
+        "explanation_tw": "表達「沒經過某動作就做了另一件事」超實用！記得前後主詞必須是同一個人或同一家公司，而且 zu 緊接原形動詞放在句尾。",
+        "example_de": "Die Bahn erhöht den Preis, ohne vorher ausdrücklich zu fragen.",
+        "example_tw": "德鐵在沒有事先明確詢問的情況下就調高了價格。"
+      },
+      {
+        "pattern": "Sobald + 主詞 + ... + 動詞（句尾）, 動詞（V2）+ 主詞 + ...",
+        "explanation_tw": "講到「一發生某件事，馬上就會⋯⋯」時最俐落的連接詞！sobald 子句動詞踢到最後，後面主要子句的動詞馬上接在逗號後面。",
+        "example_de": "Sobald das Register öffnet, können sich Betroffene kostenlos anmelden.",
+        "example_tw": "訴訟名冊一開放，受影響的人就能免費登記。"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "german": "der Rabatt, die Rabatte",
+      "gender": "der",
+      "ipa": "/ʁaˈbat/",
+      "meaning_tw": "折扣、優惠折數（車票與購物超高頻名詞）",
+      "example_de": "Mit der Karte bekommst du fünfzig Prozent Rabatt.",
+      "example_tw": "用這張卡你可以享有五折優惠。",
+      "anki_clip_name": "vocab_01_rabatt"
+    },
+    {
+      "german": "der Tarifwechsel, die Tarifwechsel",
+      "gender": "der",
+      "ipa": "/taˈʁiːfˌvɛksl̩/",
+      "meaning_tw": "資費方案轉換（手機、電力或火車卡合約必備詞）",
+      "example_de": "Vor dem Tarifwechsel sollte man die Preise genau prüfen.",
+      "example_tw": "在轉換資費方案前，應該仔細核對價格。",
+      "anki_clip_name": "vocab_02_tarifwechsel"
+    },
+    {
+      "german": "die Verlängerung, die Verlängerungen",
+      "gender": "die",
+      "ipa": "/fɛɐ̯ˈlɛŋəʁʊŋ/",
+      "meaning_tw": "續約、延長（德國自動續約陷阱必考詞，含 Ä A-Umlaut）",
+      "example_de": "Prüfe das Datum vor der automatischen Verlängerung.",
+      "example_tw": "在自動續約之前，先確認一下到期日期。",
+      "anki_clip_name": "vocab_03_verlaengerung"
+    },
+    {
+      "german": "die Sammelklage, die Sammelklagen",
+      "gender": "die",
+      "ipa": "/ˈzaml̩ˌklaːɡə/",
+      "meaning_tw": "集體訴訟（消費者共同向企業求償的法律行動）",
+      "example_de": "Gegen die Firma läuft jetzt eine große Sammelklage.",
+      "example_tw": "現在有一樁大型集體訴訟正在針對這家公司進行。",
+      "anki_clip_name": "vocab_04_sammelklage"
+    },
+    {
+      "german": "die Möglichkeit, die Möglichkeiten",
+      "gender": "die",
+      "ipa": "/ˈmøːklɪçkaɪ̯t/",
+      "meaning_tw": "可能性、機會、管道（A2→B1 必背抽象名詞，含 Ö O-Umlaut）",
+      "example_de": "Es gibt eine kostenlose Möglichkeit zur Anmeldung.",
+      "example_tw": "有一個可以免費登記的管道。",
+      "anki_clip_name": "vocab_05_moeglichkeit"
+    },
+    {
+      "german": "die Rückzahlung, die Rückzahlungen",
+      "gender": "die",
+      "ipa": "/ˈʁʏkˌtsaːlʊŋ/",
+      "meaning_tw": "退款、退費（消費維權新聞高頻名詞，含 Ü U-Umlaut）",
+      "example_de": "Viele Kundinnen hoffen jetzt auf eine faire Rückzahlung.",
+      "example_tw": "許多顧客現在都希望拿到合理的退費。",
+      "anki_clip_name": "vocab_06_rueckzahlung"
+    },
+    {
+      "german": "regelmäßig",
+      "gender": "adj",
+      "ipa": "/ˈʁeːɡl̩ˌmɛːsɪç/",
+      "meaning_tw": "定期地、有規律地（同時含 Ä A-Umlaut 與 ß scharfes S）",
+      "example_de": "Ich prüfe meine Verträge und Rechnungen regelmäßig.",
+      "example_tw": "我會定期檢查我的合約跟帳單。",
+      "anki_clip_name": "vocab_07_regelmaessig"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s01",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "excited",
+      "text": "哈囉大家好，我是小安！聖誕假期接近尾聲，大家準備好跨年了嗎？今天要聊一個滿二十七歲的人聽了絕對會嚇一跳的德國火車新聞！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「假」（假期）讀作 ㄐㄧㄚˋ；「了」（了嗎）讀作 ㄌㄜ˙；「了」（聽了）讀作 ㄌㄜ˙；「嚇」（嚇一跳）讀作 ㄒㄧㄚˋ"
+      }
+    },
+    {
+      "id": "s02",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Hallo zusammen! Ich bin Lukas.",
+      "translation_zh": "大家好！我是 Lukas。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s03",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.78,
+      "text": "Hast du eine günstige BahnCard für junge Leute bis sechsundzwanzig Jahre?",
+      "translation_zh": "你有辦給二十六歲以下年輕人的優惠火車卡嗎？",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s04",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Ab siebenundzwanzig zahlst du plötzlich bis zu zweihunderteinundfünfzig Euro mehr, okay?",
+      "translation_zh": "滿二十七歲後，你會突然一年多付最高兩百五十一歐元，懂嗎？",
+      "intonation": [
+        {
+          "match": "okay?",
+          "contour": "(0%,+0%) (50%,+10%) (100%,+28%)"
+        }
+      ],
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s05",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "shocked",
+      "text": "什麼！生日一過就自動多扣快九千台幣？德國消費者保護總會剛正式提告德國鐵路了，快來聽聽發生什麼事！",
+      "pause_after_ms": 1050,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「正式」「德國鐵路」「台幣」讀音自然；無三聲疊字與破音字陷阱"
+      }
+    },
+    {
+      "id": "s06",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Am dreiundzwanzigsten Dezember zweitausendsechsundzwanzig hat der Verbraucherzentrale Bundesverband eine große Sammelklage gegen die Deutsche Bahn eingereicht.",
+      "translation_zh": "在二零二六年十二月二十三日，德國消費者保護總會對德國鐵路提起了大型集體訴訟。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s07",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Im Mittelpunkt steht die sogenannte My BahnCard für junge Reisende bis einschließlich sechsundzwanzig Jahre.",
+      "translation_zh": "這次案件的焦點是專為二十六歲（含）以下年輕旅客設計的青年優惠火車卡。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s08",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Mit dieser günstigen Jahreskarte bekommt man fünfundzwanzig oder fünfzig Prozent Rabatt auf viele Fernverkehrsfahrkarten.",
+      "translation_zh": "有了這張划算的年卡，購買許多長途火車票都能享有七五折或五折優惠。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s09",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Doch wer das Abonnement nicht spätestens vier Wochen vor Ablauf kündigt, verlängert es automatisch um ein weiteres Jahr.",
+      "translation_zh": "不過如果沒有最晚在到期前四週取消訂閱，合約就會自動再延長一年。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s10",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_ironic",
+      "rate": 0.74,
+      "text": "Nach dem siebenundzwanzigsten Geburtstag stellt die Bahn den Vertrag ohne ausdrückliche Zustimmung auf den regulären Tarif um.",
+      "translation_zh": "過了二十七歲生日後，德鐵會在沒有經過明確同意的情況下，把合約直接轉成一般原價方案。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s11",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Dadurch zahlen Betroffene bei der Verlängerung zwischen dreiundzwanzig und zweihunderteinundfünfzig Euro mehr pro Jahr.",
+      "translation_zh": "因此受影響的顧客在續約時，每年要多付二十三到兩百五十一歐元。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s12",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Bei der BahnCard fünfzig in der zweiten Klasse steigt der Jahrespreis von neunundsiebzig Euro neunzig auf zweihundertvierundvierzig Euro.",
+      "translation_zh": "以二等艙半價火車卡為例，年費從七十九點九歐元暴漲到兩百四十四歐元。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s13",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Die Verbraucherschützer halten diesen automatischen Tarifwechsel für unzulässig und fordern eine direkte Rückzahlung der Mehrkosten.",
+      "translation_zh": "消保團體認為這種自動轉換資費方案的作法不合法，並要求直接退還多收的費用。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s14",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Die Klage läuft vor dem Oberlandesgericht Frankfurt am Main, damit Kundinnen und Kunden ihr Geld zurückbekommen.",
+      "translation_zh": "這起訴訟在法蘭克福高等法院進行，希望讓顧客把錢拿回來。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s15",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Sobald das offizielle Klageregister öffnet, gibt es eine kostenlose Möglichkeit, sich ohne Anwalt anzumelden.",
+      "translation_zh": "官方訴訟登記名冊一開放，大家就有管道能免費登記參加，而且不需要請律師。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s16",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Bis dahin sollte man alle Verträge, Rechnungen und Zahlungsbelege gut aufbewahren und seine Abos regelmäßig prüfen.",
+      "translation_zh": "在那之前，應該把所有合約、帳單跟付款證明保存好，並且定期檢查自己的訂閱項目。",
+      "pause_after_ms": 1350
+    },
+    {
+      "id": "s17",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "shocked",
+      "text": "天啊，在台灣買高鐵學生票頂多資格不符不能買，哪有滿二十七歲悄悄就自動續約、還漲價變三倍的道理！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「還漲價」（hái zhǎng jià）讀作 ㄏㄞˊ ㄓㄤˇ ㄐㄧㄚˋ；改寫「不聲不響」→「悄悄就」使斷句更順暢"
+      }
+    },
+    {
+      "id": "s18a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Genau! Viele junge Leute sind total überrascht.",
+      "translation_zh": "沒錯！很多年輕人都超級震驚。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s18b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.76,
+      "text": "Bei der BahnCard fünfzig springt der Preis von neunundsiebzig Euro neunzig auf zweihundertvierundvierzig Euro!",
+      "translation_zh": "半價火車卡的價格直接從七十九點九歐元跳到兩百四十四歐元！",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s19",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "多出超過一百六十四歐元真的超心痛的啊！這個「沒先問一聲就漲價」的結構超好用，記得把動詞丟到句尾：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「超過」「心痛」「結構」讀音自然；無「耶」與破音字風險"
+      }
+    },
+    {
+      "id": "s20",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Die Bahn erhöht den Preis, ohne vorher ausdrücklich zu fragen.",
+      "translation_zh": "德鐵在沒有事先明確詢問的情況下就調高了價格。（重點句型：ohne ... zu + 原形動詞放句尾！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s21",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "來收第一個生活超高頻名詞，就是火車卡打折跟百貨週年慶都必用的「折扣」！仔細聽德文的重音落在後面：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "打折": "打哲"
+        },
+        "notes": "實聽發現 HsiaoChen 誤讀「打折」為 ㄉㄚˇ ㄕㄜˊ，以「打哲」鎖定 ㄉㄚˇ ㄓㄜˊ；破音字「重音」讀作 ㄓㄨㄥˋ ㄧㄣ"
+      }
+    },
+    {
+      "id": "s22",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "der Rabatt. Mit der Karte bekommst du fünfzig Prozent Rabatt.",
+      "translation_zh": "折扣。用這張卡你可以享有五折優惠。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4400,
+      "anki_clip_name": "vocab_01_rabatt",
+      "vocab_drill": {
+        "phrase": "der Rabatt",
+        "spell": "Rabatt",
+        "letter_gap_ms": 350,
+        "example": "Mit der Karte bekommst du fünfzig Prozent Rabatt."
+      }
+    },
+    {
+      "id": "s23",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "接下來這個複合名詞，在德國換手機門號、電費或火車卡都一定會看到，叫做「資費方案轉換」，我們慢慢拼：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「轉換」讀作 ㄓㄨㄢˇ ㄏㄨㄢˋ；「慢慢」為四聲疊字無三聲變調問題"
+      }
+    },
+    {
+      "id": "s24",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "der Tarifwechsel. Vor dem Tarifwechsel sollte man die Preise genau prüfen.",
+      "translation_zh": "資費方案轉換。在轉換資費方案前，應該仔細核對價格。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4800,
+      "anki_clip_name": "vocab_02_tarifwechsel",
+      "vocab_drill": {
+        "phrase": "der Tarifwechsel",
+        "spell": "Tarifwechsel",
+        "letter_gap_ms": 350,
+        "example": "Vor dem Tarifwechsel sollte man die Preise genau prüfen."
+      }
+    },
+    {
+      "id": "s25",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "在德國生活最怕忘記取消的，就是合約自動「續約」！這個名詞裡面有一個上面帶兩點的母音字母，聽清楚怎麼拼：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「續約」「母音」「清楚」讀音自然無破音字異常"
+      }
+    },
+    {
+      "id": "s26",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Verlängerung. Prüfe das Datum vor der automatischen Verlängerung.",
+      "translation_zh": "續約、延長。在自動續約之前，先確認一下到期日期。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4000,
+      "anki_clip_name": "vocab_03_verlaengerung",
+      "vocab_drill": {
+        "phrase": "die Verlängerung",
+        "spell": "Verlängerung",
+        "letter_gap_ms": 350,
+        "example": "Prüfe das Datum vor der automatischen Verlängerung."
+      }
+    },
+    {
+      "id": "s27",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "curious",
+      "text": "那到底要怎麼看自己會不會被多扣錢啊？比如說我一月八號生日，卡片一月十號開始新的一年，這樣會算成原價嗎？",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「會不會」讀作 ㄏㄨㄟˋ ㄅㄨˊ ㄏㄨㄟˋ；「一月八號」「算成」讀音自然"
+      }
+    },
+    {
+      "id": "s28a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.77,
+      "text": "Ein Beispiel: Du wirst am achten Januar siebenundzwanzig und dein neues Abojahr startet am zehnten.",
+      "translation_zh": "舉個例：你一月八日滿二十七歲，而新的訂閱年度在一月十日開始。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s28b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.76,
+      "text": "Dann gilt sofort der teure Normalpreis, wenn du nicht vier Wochen vorher kündigst.",
+      "translation_zh": "只要你沒在四週前解約，系統就會立刻套用比較貴的普通原價。",
+      "pause_after_ms": 1150
+    },
+    {
+      "id": "s28c",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.76,
+      "text": "Nur die My BahnCard hundert hat eine feste Laufzeit ohne automatische Verlängerung.",
+      "translation_zh": "只有全年無限制搭乘的青年百卡是固定一年期，不會自動續約。",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s29",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "幸好德國有一個超強的消費者保護總會幫大家出頭，他們這次提起的不是個人官司，而是大家一起討公道的「集體訴訟」：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「超強」讀作 ㄔㄠ ㄑㄧㄤˊ；「出頭」「公道」無異常"
+      }
+    },
+    {
+      "id": "s30",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Sammelklage. Gegen die Firma läuft jetzt eine große Sammelklage.",
+      "translation_zh": "集體訴訟。現在有一樁大型集體訴訟正在針對這家公司進行。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4400,
+      "anki_clip_name": "vocab_04_sammelklage",
+      "vocab_drill": {
+        "phrase": "die Sammelklage",
+        "spell": "Sammelklage",
+        "letter_gap_ms": 350,
+        "example": "Gegen die Firma läuft jetzt eine große Sammelklage."
+      }
+    },
+    {
+      "id": "s31",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "最讚的是，等聯邦司法局開放登記名冊後，不用請律師就能免費參加！這個超實用的名詞「機會、管道」，注意裡面帶兩點的母音：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「聯邦司法局」「名冊」「律師」「母音」讀音自然"
+      }
+    },
+    {
+      "id": "s32",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Möglichkeit. Es gibt eine kostenlose Möglichkeit zur Anmeldung.",
+      "translation_zh": "可能性、機會、管道。有一個可以免費登記的管道。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4000,
+      "anki_clip_name": "vocab_05_moeglichkeit",
+      "vocab_drill": {
+        "phrase": "die Möglichkeit",
+        "spell": "Möglichkeit",
+        "letter_gap_ms": 350,
+        "example": "Es gibt eine kostenlose Möglichkeit zur Anmeldung."
+      }
+    },
+    {
+      "id": "s33",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "趁機把今天第二個必學句型也收起來，表示「一發生什麼事，就立刻怎樣」！記得前半句動詞放最後，逗號後面立刻接動詞：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「趁機」「逗號」讀音自然；無三聲疊字與破音字陷阱"
+      }
+    },
+    {
+      "id": "s34",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Sobald das Register öffnet, können sich Betroffene kostenlos anmelden.",
+      "translation_zh": "訴訟名冊一開放，受影響的人就能免費登記。（重點句型：sobald 子句動詞放句尾！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s35",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "受影響的朋友現在記得先把合約、帳單跟扣款紀錄存好，如果未來勝訴，就有機會拿回「退費」！聽聽這個字怎麼拼：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「扣款紀錄」「勝訴」讀音自然；「拿回」無破音字異常"
+      }
+    },
+    {
+      "id": "s36",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Rückzahlung. Viele Kundinnen hoffen jetzt auf eine faire Rückzahlung.",
+      "translation_zh": "退款、退費。許多顧客現在都希望拿到合理的退費。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4400,
+      "anki_clip_name": "vocab_06_rueckzahlung",
+      "vocab_drill": {
+        "phrase": "die Rückzahlung",
+        "spell": "Rückzahlung",
+        "letter_gap_ms": 350,
+        "example": "Viele Kundinnen hoffen jetzt auf eine faire Rückzahlung."
+      }
+    },
+    {
+      "id": "s37",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "最後這個詞超值得存下來，不只提醒我們「定期」檢查帳單跟合約，裡面還一次出現兩個德文特殊字母，仔細聽：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「還一次」（hái yī cì）讀作 ㄏㄞˊ；「仔細」讀作 ㄗˇ ㄒㄧˋ"
+      }
+    },
+    {
+      "id": "s38",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "regelmäßig. Ich prüfe meine Verträge und Rechnungen regelmäßig.",
+      "translation_zh": "定期地、有規律地。我會定期檢查我的合約跟帳單。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4000,
+      "anki_clip_name": "vocab_07_regelmaessig",
+      "vocab_drill": {
+        "phrase": "regelmäßig",
+        "spell": "regelmäßig",
+        "letter_gap_ms": 350,
+        "example": "Ich prüfe meine Verträge und Rechnungen regelmäßig."
+      }
+    },
+    {
+      "id": "s39",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Am dreiundzwanzigsten Dezember zweitausendsechsundzwanzig hat der Verbraucherzentrale Bundesverband eine große Sammelklage gegen die Deutsche Bahn eingereicht.",
+      "translation_zh": "（回顧）在二零二六年十二月二十三日，德國消費者保護總會對德國鐵路提起了大型集體訴訟。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s40",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Im Mittelpunkt steht die sogenannte My BahnCard für junge Reisende bis einschließlich sechsundzwanzig Jahre.",
+      "translation_zh": "（回顧）這次案件的焦點是專為二十六歲（含）以下年輕旅客設計的青年優惠火車卡。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s41",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Mit dieser günstigen Jahreskarte bekommt man fünfundzwanzig oder fünfzig Prozent Rabatt auf viele Fernverkehrsfahrkarten.",
+      "translation_zh": "（回顧）有了這張划算的年卡，購買許多長途火車票都能享有七五折或五折優惠。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s42",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Doch wer das Abonnement nicht spätestens vier Wochen vor Ablauf kündigt, verlängert es automatisch um ein weiteres Jahr.",
+      "translation_zh": "（回顧）不過如果沒有最晚在到期前四週取消訂閱，合約就會自動再延長一年。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s43",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.84,
+      "text": "Nach dem siebenundzwanzigsten Geburtstag stellt die Bahn den Vertrag ohne ausdrückliche Zustimmung auf den regulären Tarif um.",
+      "translation_zh": "（回顧）過了二十七歲生日後，德鐵會在沒有經過明確同意的情況下，把合約直接轉成一般原價方案。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s44",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Dadurch zahlen Betroffene bei der Verlängerung zwischen dreiundzwanzig und zweihunderteinundfünfzig Euro mehr pro Jahr.",
+      "translation_zh": "（回顧）因此受影響的顧客在續約時，每年要多付二十三到兩百五十一歐元。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s45",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_amazed",
+      "rate": 0.84,
+      "text": "Bei der BahnCard fünfzig in der zweiten Klasse steigt der Jahrespreis von neunundsiebzig Euro neunzig auf zweihundertvierundvierzig Euro.",
+      "translation_zh": "（回顧）以二等艙半價火車卡為例，年費從七十九點九歐元暴漲到兩百四十四歐元。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s46",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Die Verbraucherschützer halten diesen automatischen Tarifwechsel für unzulässig und fordern eine direkte Rückzahlung der Mehrkosten.",
+      "translation_zh": "（回顧）消保團體認為這種自動轉換資費方案的作法不合法，並要求直接退還多收的費用。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s47",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Die Klage läuft vor dem Oberlandesgericht Frankfurt am Main, damit Kundinnen und Kunden ihr Geld zurückbekommen.",
+      "translation_zh": "（回顧）這起訴訟在法蘭克福高等法院進行，希望讓顧客把錢拿回來。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s48",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Sobald das offizielle Klageregister öffnet, gibt es eine kostenlose Möglichkeit, sich ohne Anwalt anzumelden.",
+      "translation_zh": "（回顧）官方訴訟登記名冊一開放，大家就有管道能免費登記參加，而且不需要請律師。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s49",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Bis dahin sollte man alle Verträge, Rechnungen und Zahlungsbelege gut aufbewahren und seine Abos regelmäßig prüfen.",
+      "translation_zh": "（回顧）在那之前，應該把所有合約、帳單跟付款證明保存好，並且定期檢查自己的訂閱項目。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s50",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "curious",
+      "rate": 0.78,
+      "text": "Und wie machst du das bei deinen Verträgen — kündigst du automatisch verlängerte Abos sofort oder vergisst du manchmal die Frist?",
+      "translation_zh": "那你平常怎麼處理自己的合約呢——你會立刻取消自動續約，還是偶爾也會忘記期限？",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s51a",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Also ich trage mir alle Fristen in den Kalender ein und prüfe meine Abos regelmäßig.",
+      "translation_zh": "我的話，我會把所有期限都記在行事曆裡，而且定期檢查我的訂閱項目。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s51b",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Sobald mir ein Tarifwechsel zu teuer erscheint, reagiere ich sofort, ohne zu warten.",
+      "translation_zh": "只要我覺得某個方案轉換太貴，我就會立刻處理，不會拖延等待。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s52",
+      "section": "challenge",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "把到期日提前記在行事曆裡真的超重要！今年只剩最後幾天，記得檢查一下自己的訂閱合約啊，我們下集見！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "行事曆": "形事曆"
+        },
+        "notes": "實聽發現 HsiaoChen 誤讀「行事曆」為 ㄏㄤˊ ㄕˋ ㄌㄧˋ，以「形事曆」鎖定台灣標準讀音 ㄒㄧㄥˊ ㄕˋ ㄌㄧˋ；「一下」讀作 ㄧˊ ㄒㄧㄚˋ"
+      }
+    },
+    {
+      "id": "s53",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.8,
+      "text": "Kommt gut durch den letzten Samstag des Jahres und bis zum nächsten Mal! Tschüss!",
+      "translation_zh": "祝大家好好享受今年最後一個星期六，我們下次見！掰掰！",
+      "pause_after_ms": 300
+    }
+  ]
+}

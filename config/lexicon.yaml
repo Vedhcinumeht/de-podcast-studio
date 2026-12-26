@@ -176,6 +176,8 @@ zh_tw_polyphone_overrides:
   "調價": "條價"
   "調高": "條高"
   "調低": "條低"
+  "打折": "打哲"
+  "行事曆": "形事曆"
 
 # 9. Chinese pronunciation review watchlist (used by zh_pronunciation.py & linter.py)
 # Safe high-frequency phrases for polyphone 還 (hái) so genuine ambiguous occurrences trigger review alerts.

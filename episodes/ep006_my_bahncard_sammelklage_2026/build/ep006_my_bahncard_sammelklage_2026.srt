@@ -1,0 +1,227 @@
+1
+00:00:03,400 --> 00:00:16,128
+小安：哈囉大家好，我是小安！聖誕假期接近尾聲，大家準備好跨年了嗎？今天要聊一個滿二十七歲的人聽了絕對會嚇一跳的德國火車新聞！
+
+2
+00:00:17,128 --> 00:00:19,638
+Lukas：Hallo zusammen! Ich bin Lukas. （大家好！我是 Lukas。）
+
+3
+00:00:20,738 --> 00:00:25,260
+Lukas：Hast du eine günstige BahnCard für junge Leute bis sechsundzwanzig Jahre? （你有辦給二十六歲以下年輕人的優惠火車卡嗎？）
+
+4
+00:00:26,360 --> 00:00:32,212
+Lukas：Ab siebenundzwanzig zahlst du plötzlich bis zu zweihunderteinundfünfzig Euro mehr, okay? （滿二十七歲後，你會突然一年多付最高兩百五十一歐元，懂嗎？）
+
+5
+00:00:33,412 --> 00:00:44,272
+小安：什麼！生日一過就自動多扣快九千台幣？德國消費者保護總會剛正式提告德國鐵路了，快來聽聽發生什麼事！
+
+6
+00:00:47,632 --> 00:00:58,294
+Lukas：Am dreiundzwanzigsten Dezember zweitausendsechsundzwanzig hat der Verbraucherzentrale Bundesverband eine große Sammelklage gegen die Deutsche Bahn eingereicht. （在二零二六年十二月二十三日，德國消費者保護總會對德國鐵路提起了大型集體訴訟。）
+
+7
+00:00:59,544 --> 00:01:06,916
+Lukas：Im Mittelpunkt steht die sogenannte My BahnCard für junge Reisende bis einschließlich sechsundzwanzig Jahre. （這次案件的焦點是專為二十六歲（含）以下年輕旅客設計的青年優惠火車卡。）
+
+8
+00:01:08,166 --> 00:01:16,748
+Lukas：Mit dieser günstigen Jahreskarte bekommt man fünfundzwanzig oder fünfzig Prozent Rabatt auf viele Fernverkehrsfahrkarten. （有了這張划算的年卡，購買許多長途火車票都能享有七五折或五折優惠。）
+
+9
+00:01:17,998 --> 00:01:25,594
+Lukas：Doch wer das Abonnement nicht spätestens vier Wochen vor Ablauf kündigt, verlängert es automatisch um ein weiteres Jahr. （不過如果沒有最晚在到期前四週取消訂閱，合約就會自動再延長一年。）
+
+10
+00:01:26,844 --> 00:01:35,394
+Lukas：Nach dem siebenundzwanzigsten Geburtstag stellt die Bahn den Vertrag ohne ausdrückliche Zustimmung auf den regulären Tarif um. （過了二十七歲生日後，德鐵會在沒有經過明確同意的情況下，把合約直接轉成一般原價方案。）
+
+11
+00:01:36,644 --> 00:01:44,430
+Lukas：Dadurch zahlen Betroffene bei der Verlängerung zwischen dreiundzwanzig und zweihunderteinundfünfzig Euro mehr pro Jahr. （因此受影響的顧客在續約時，每年要多付二十三到兩百五十一歐元。）
+
+12
+00:01:45,680 --> 00:01:55,030
+Lukas：Bei der BahnCard fünfzig in der zweiten Klasse steigt der Jahrespreis von neunundsiebzig Euro neunzig auf zweihundertvierundvierzig Euro. （以二等艙半價火車卡為例，年費從七十九點九歐元暴漲到兩百四十四歐元。）
+
+13
+00:01:56,280 --> 00:02:04,692
+Lukas：Die Verbraucherschützer halten diesen automatischen Tarifwechsel für unzulässig und fordern eine direkte Rückzahlung der Mehrkosten. （消保團體認為這種自動轉換資費方案的作法不合法，並要求直接退還多收的費用。）
+
+14
+00:02:05,942 --> 00:02:13,578
+Lukas：Die Klage läuft vor dem Oberlandesgericht Frankfurt am Main, damit Kundinnen und Kunden ihr Geld zurückbekommen. （這起訴訟在法蘭克福高等法院進行，希望讓顧客把錢拿回來。）
+
+15
+00:02:14,828 --> 00:02:22,330
+Lukas：Sobald das offizielle Klageregister öffnet, gibt es eine kostenlose Möglichkeit, sich ohne Anwalt anzumelden. （官方訴訟登記名冊一開放，大家就有管道能免費登記參加，而且不需要請律師。）
+
+16
+00:02:23,580 --> 00:02:31,654
+Lukas：Bis dahin sollte man alle Verträge, Rechnungen und Zahlungsbelege gut aufbewahren und seine Abos regelmäßig prüfen. （在那之前，應該把所有合約、帳單跟付款證明保存好，並且定期檢查自己的訂閱項目。）
+
+17
+00:02:35,014 --> 00:02:45,102
+小安：天啊，在台灣買高鐵學生票頂多資格不符不能買，哪有滿二十七歲悄悄就自動續約、還漲價變三倍的道理！
+
+18
+00:02:46,102 --> 00:02:49,270
+Lukas：Genau! Viele junge Leute sind total überrascht. （沒錯！很多年輕人都超級震驚。）
+
+19
+00:02:50,370 --> 00:02:57,383
+Lukas：Bei der BahnCard fünfzig springt der Preis von neunundsiebzig Euro neunzig auf zweihundertvierundvierzig Euro! （半價火車卡的價格直接從七十九點九歐元跳到兩百四十四歐元！）
+
+20
+00:02:58,583 --> 00:03:08,329
+小安：多出超過一百六十四歐元真的超心痛的啊！這個「沒先問一聲就漲價」的結構超好用，記得把動詞丟到句尾：
+
+21
+00:03:09,329 --> 00:03:13,755
+Lukas：Die Bahn erhöht den Preis, ohne vorher ausdrücklich zu fragen. （德鐵在沒有事先明確詢問的情況下就調高了價格。（重點句型：ohne ... zu + 原形動詞放句尾！））
+
+22
+00:03:19,345 --> 00:03:29,811
+小安：來收第一個生活超高頻名詞，就是火車卡打折跟百貨週年慶都必用的「折扣」！仔細聽德文的重音落在後面：
+
+23
+00:03:30,811 --> 00:03:42,637
+Lukas：der Rabatt. Mit der Karte bekommst du fünfzig Prozent Rabatt. （折扣。用這張卡你可以享有五折優惠。） ［拼讀：R · A · B · A · T · T］
+
+24
+00:03:47,627 --> 00:03:57,373
+小安：接下來這個複合名詞，在德國換手機門號、電費或火車卡都一定會看到，叫做「資費方案轉換」，我們慢慢拼：
+
+25
+00:03:58,373 --> 00:04:16,121
+Lukas：der Tarifwechsel. Vor dem Tarifwechsel sollte man die Preise genau prüfen. （資費方案轉換。在轉換資費方案前，應該仔細核對價格。） ［拼讀：T · A · R · I · F · W · E · C · H · S · E · L］
+
+26
+00:04:21,511 --> 00:04:31,939
+小安：在德國生活最怕忘記取消的，就是合約自動「續約」！這個名詞裡面有一個上面帶兩點的母音字母，聽清楚怎麼拼：
+
+27
+00:04:32,939 --> 00:04:50,156
+Lukas：die Verlängerung. Prüfe das Datum vor der automatischen Verlängerung. （續約、延長。在自動續約之前，先確認一下到期日期。） ［拼讀：V · E · R · L · Ä (A-Umlaut) · N · G · E · R · U · N · G］
+
+28
+00:04:54,746 --> 00:05:05,054
+小安：那到底要怎麼看自己會不會被多扣錢啊？比如說我一月八號生日，卡片一月十號開始新的一年，這樣會算成原價嗎？
+
+29
+00:05:06,054 --> 00:05:13,076
+Lukas：Ein Beispiel: Du wirst am achten Januar siebenundzwanzig und dein neues Abojahr startet am zehnten. （舉個例：你一月八日滿二十七歲，而新的訂閱年度在一月十日開始。）
+
+30
+00:05:14,176 --> 00:05:19,140
+Lukas：Dann gilt sofort der teure Normalpreis, wenn du nicht vier Wochen vorher kündigst. （只要你沒在四週前解約，系統就會立刻套用比較貴的普通原價。）
+
+31
+00:05:20,290 --> 00:05:25,632
+Lukas：Nur die My BahnCard hundert hat eine feste Laufzeit ohne automatische Verlängerung. （只有全年無限制搭乘的青年百卡是固定一年期，不會自動續約。）
+
+32
+00:05:26,832 --> 00:05:37,686
+小安：幸好德國有一個超強的消費者保護總會幫大家出頭，他們這次提起的不是個人官司，而是大家一起討公道的「集體訴訟」：
+
+33
+00:05:38,686 --> 00:05:55,003
+Lukas：die Sammelklage. Gegen die Firma läuft jetzt eine große Sammelklage. （集體訴訟。現在有一樁大型集體訴訟正在針對這家公司進行。） ［拼讀：S · A · M · M · E · L · K · L · A · G · E］
+
+34
+00:05:59,993 --> 00:06:12,529
+小安：最讚的是，等聯邦司法局開放登記名冊後，不用請律師就能免費參加！這個超實用的名詞「機會、管道」，注意裡面帶兩點的母音：
+
+35
+00:06:13,529 --> 00:06:29,707
+Lukas：die Möglichkeit. Es gibt eine kostenlose Möglichkeit zur Anmeldung. （可能性、機會、管道。有一個可以免費登記的管道。） ［拼讀：M · Ö (O-Umlaut) · G · L · I · C · H · K · E · I · T］
+
+36
+00:06:34,297 --> 00:06:46,255
+小安：趁機把今天第二個必學句型也收起來，表示「一發生什麼事，就立刻怎樣」！記得前半句動詞放最後，逗號後面立刻接動詞：
+
+37
+00:06:47,255 --> 00:06:51,867
+Lukas：Sobald das Register öffnet, können sich Betroffene kostenlos anmelden. （訴訟名冊一開放，受影響的人就能免費登記。（重點句型：sobald 子句動詞放句尾！））
+
+38
+00:06:57,457 --> 00:07:08,469
+小安：受影響的朋友現在記得先把合約、帳單跟扣款紀錄存好，如果未來勝訴，就有機會拿回「退費」！聽聽這個字怎麼拼：
+
+39
+00:07:09,469 --> 00:07:26,348
+Lukas：die Rückzahlung. Viele Kundinnen hoffen jetzt auf eine faire Rückzahlung. （退款、退費。許多顧客現在都希望拿到合理的退費。） ［拼讀：R · Ü (U-Umlaut) · C · K · Z · A · H · L · U · N · G］
+
+40
+00:07:31,338 --> 00:07:42,000
+小安：最後這個詞超值得存下來，不只提醒我們「定期」檢查帳單跟合約，裡面還一次出現兩個德文特殊字母，仔細聽：
+
+41
+00:07:43,000 --> 00:07:59,355
+Lukas：regelmäßig. Ich prüfe meine Verträge und Rechnungen regelmäßig. （定期地、有規律地。我會定期檢查我的合約跟帳單。） ［拼讀：R · E · G · E · L · M · Ä (A-Umlaut) · ß (scharfes S) · I · G］
+
+42
+00:08:06,205 --> 00:08:15,435
+Lukas：Am dreiundzwanzigsten Dezember zweitausendsechsundzwanzig hat der Verbraucherzentrale Bundesverband eine große Sammelklage gegen die Deutsche Bahn eingereicht. （（回顧）在二零二六年十二月二十三日，德國消費者保護總會對德國鐵路提起了大型集體訴訟。）
+
+43
+00:08:16,535 --> 00:08:22,619
+Lukas：Im Mittelpunkt steht die sogenannte My BahnCard für junge Reisende bis einschließlich sechsundzwanzig Jahre. （（回顧）這次案件的焦點是專為二十六歲（含）以下年輕旅客設計的青年優惠火車卡。）
+
+44
+00:08:23,719 --> 00:08:31,111
+Lukas：Mit dieser günstigen Jahreskarte bekommt man fünfundzwanzig oder fünfzig Prozent Rabatt auf viele Fernverkehrsfahrkarten. （（回顧）有了這張划算的年卡，購買許多長途火車票都能享有七五折或五折優惠。）
+
+45
+00:08:32,211 --> 00:08:38,883
+Lukas：Doch wer das Abonnement nicht spätestens vier Wochen vor Ablauf kündigt, verlängert es automatisch um ein weiteres Jahr. （（回顧）不過如果沒有最晚在到期前四週取消訂閱，合約就會自動再延長一年。）
+
+46
+00:08:39,983 --> 00:08:47,363
+Lukas：Nach dem siebenundzwanzigsten Geburtstag stellt die Bahn den Vertrag ohne ausdrückliche Zustimmung auf den regulären Tarif um. （（回顧）過了二十七歲生日後，德鐵會在沒有經過明確同意的情況下，把合約直接轉成一般原價方案。）
+
+47
+00:08:48,463 --> 00:08:54,953
+Lukas：Dadurch zahlen Betroffene bei der Verlängerung zwischen dreiundzwanzig und zweihunderteinundfünfzig Euro mehr pro Jahr. （（回顧）因此受影響的顧客在續約時，每年要多付二十三到兩百五十一歐元。）
+
+48
+00:08:56,053 --> 00:09:03,907
+Lukas：Bei der BahnCard fünfzig in der zweiten Klasse steigt der Jahrespreis von neunundsiebzig Euro neunzig auf zweihundertvierundvierzig Euro. （（回顧）以二等艙半價火車卡為例，年費從七十九點九歐元暴漲到兩百四十四歐元。）
+
+49
+00:09:05,007 --> 00:09:12,529
+Lukas：Die Verbraucherschützer halten diesen automatischen Tarifwechsel für unzulässig und fordern eine direkte Rückzahlung der Mehrkosten. （（回顧）消保團體認為這種自動轉換資費方案的作法不合法，並要求直接退還多收的費用。）
+
+50
+00:09:13,629 --> 00:09:20,101
+Lukas：Die Klage läuft vor dem Oberlandesgericht Frankfurt am Main, damit Kundinnen und Kunden ihr Geld zurückbekommen. （（回顧）這起訴訟在法蘭克福高等法院進行，希望讓顧客把錢拿回來。）
+
+51
+00:09:21,201 --> 00:09:27,787
+Lukas：Sobald das offizielle Klageregister öffnet, gibt es eine kostenlose Möglichkeit, sich ohne Anwalt anzumelden. （（回顧）官方訴訟登記名冊一開放，大家就有管道能免費登記參加，而且不需要請律師。）
+
+52
+00:09:28,887 --> 00:09:36,557
+Lukas：Bis dahin sollte man alle Verträge, Rechnungen und Zahlungsbelege gut aufbewahren und seine Abos regelmäßig prüfen. （（回顧）在那之前，應該把所有合約、帳單跟付款證明保存好，並且定期檢查自己的訂閱項目。）
+
+53
+00:09:39,767 --> 00:09:47,300
+Lukas：Und wie machst du das bei deinen Verträgen — kündigst du automatisch verlängerte Abos sofort oder vergisst du manchmal die Frist? （那你平常怎麼處理自己的合約呢——你會立刻取消自動續約，還是偶爾也會忘記期限？）
+
+54
+00:09:52,890 --> 00:09:58,320
+Lukas：Also ich trage mir alle Fristen in den Kalender ein und prüfe meine Abos regelmäßig. （我的話，我會把所有期限都記在行事曆裡，而且定期檢查我的訂閱項目。）
+
+55
+00:09:59,420 --> 00:10:05,334
+Lukas：Sobald mir ein Tarifwechsel zu teuer erscheint, reagiere ich sofort, ohne zu warten. （只要我覺得某個方案轉換太貴，我就會立刻處理，不會拖延等待。）
+
+56
+00:10:06,584 --> 00:10:16,850
+小安：把到期日提前記在行事曆裡真的超重要！今年只剩最後幾天，記得檢查一下自己的訂閱合約啊，我們下集見！
+
+57
+00:10:17,850 --> 00:10:22,850
+Lukas：Kommt gut durch den letzten Samstag des Jahres und bis zum nächsten Mal! Tschüss! （祝大家好好享受今年最後一個星期六，我們下次見！掰掰！）
