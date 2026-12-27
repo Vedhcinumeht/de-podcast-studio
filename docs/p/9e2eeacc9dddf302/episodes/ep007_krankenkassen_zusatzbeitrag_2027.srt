@@ -1,0 +1,239 @@
+1
+00:00:03,400 --> 00:00:15,948
+小安：哈囉大家好，我是小安！跨年前最後一個週末，你是不是也收到一堆明年帳單通知？今天要聊一件台灣人去德國常嚇一跳的健保大事！
+
+2
+00:00:16,948 --> 00:00:19,374
+Lukas：Hallo zusammen! Ich bin Lukas. （大家好！我是 Lukas。）
+
+3
+00:00:20,474 --> 00:00:25,432
+Lukas：Wusstest du, dass man in Deutschland zwischen fast neunzig Krankenkassen wählen kann? （你知道在德國可以從將近九十家健保公司當中自由挑選嗎？）
+
+4
+00:00:26,532 --> 00:00:30,578
+Lukas：Ab Januar wird es bei zwanzig Kassen sogar günstiger, okay? （從一月開始，有二十家健保公司甚至還會變便宜，懂嗎？）
+
+5
+00:00:31,778 --> 00:00:41,566
+小安：什麼！健保居然快九十家可以選，明年還有二十家要降價？這在台灣簡直不敢想像，快來聽發生什麼事！
+
+6
+00:00:44,926 --> 00:00:53,172
+Lukas：Am ersten Januar zweitausendsiebenundzwanzig stehen bei vielen gesetzlichen Krankenkassen in Deutschland wichtige Änderungen an. （在二零二七年一月一日，德國許多法定健保公司將迎來重要變動。）
+
+7
+00:00:54,422 --> 00:01:01,546
+Lukas：Eine aktuelle Auswertung des Vergleichsportals Verivox zeigt überraschende Zahlen für den Jahreswechsel. （比較網站 Verivox 的最新統計，顯示了跨年之際令人驚訝的數字。）
+
+8
+00:01:02,796 --> 00:01:09,878
+Lukas：Während mindestens zwanzig Kassen ihren Zusatzbeitrag senken, erhöhen zehn Anbieter ihre Preise. （相較於至少二十家健保公司調降附加保費，有十家業者調漲了價格。）
+
+9
+00:01:11,128 --> 00:01:17,978
+Lukas：Achtundvierzig weitere Kassen halten ihren Beitrag stabil, darunter auch die Techniker Krankenkasse. （另外四十八家健保公司維持保費不變，其中包括規模最大的 Techniker Krankenkasse。）
+
+10
+00:01:19,228 --> 00:01:24,766
+Lukas：Durch eine Senkung sparen Durchschnittsverdiener bis zu zweihundertdreißig Euro pro Jahr. （透過這波調降，一般收入者每年最高可省下兩百三十歐元。）
+
+11
+00:01:26,016 --> 00:01:32,426
+Lukas：Die Beitragssätze unterscheiden sich stark, sodass sich ein Wechsel zu einer günstigen Kasse lohnen kann. （各家費率差距很大，因此換到比較划算的健保公司可能很值得。）
+
+12
+00:01:33,676 --> 00:01:41,036
+Lukas：Rund fünfundneunzig Prozent der medizinischen Leistungen sind nämlich gesetzlich festgelegt und überall gleich. （因為大約百分之九十五的醫療給付內容都是法律規定好的，在哪一家都一樣。）
+
+13
+00:01:42,286 --> 00:01:49,374
+Lukas：Außerdem lohnt sich ein Blick auf Zusatzleistungen wie professionelle Zahnreinigungen oder Reiseimpfungen. （此外也值得留意附加給付，例如專業洗牙或旅遊疫苗。）
+
+14
+00:01:50,624 --> 00:01:57,332
+Lukas：Falls deine Kasse eine Erhöhung beschließt, hast du ein besonderes Recht zur Kündigung bis Ende Januar. （萬一你的健保公司決定調漲，你在明年一月底前享有特別解約權。）
+
+15
+00:01:58,582 --> 00:02:06,924
+Lukas：Viele Versicherte warten jedoch vergeblich auf einen Brief, weil die Informationspflicht erst kurz vor Weihnachten zurückkam. （然而許多投保人可能會白等通知信，因為個別通知義務在聖誕節前不久才剛恢復。）
+
+16
+00:02:08,174 --> 00:02:14,708
+Lukas：Prüfe deshalb den neuen Beitragssatz selbst und nutze bei Bedarf dein Sonderkündigungsrecht rechtzeitig. （因此請自行查詢新的保費費率，並視需要及早行使特別解約權。）
+
+17
+00:02:18,068 --> 00:02:29,188
+小安：在台灣只要拿一張全民健保卡就走遍全台，沒想到在德國居然有將近九十家法定健保可以自由挑選，明年還要大洗牌！
+
+18
+00:02:30,188 --> 00:02:34,222
+Lukas：Genau! In Deutschland gibt es sehr viele gesetzliche Kassen. （沒錯！在德國有非常多法定健保公司。）
+
+19
+00:02:35,322 --> 00:02:43,478
+Lukas：Von achtundsiebzig geprüften Kassen senken zwanzig ihren Beitrag, achtundvierzig bleiben stabil und nur zehn erhöhen. （在七十八家已公布的健保公司當中，有二十家調降、四十八家維持不變，只有十家調漲。）
+
+20
+00:02:44,678 --> 00:02:55,639
+小安：還有大約十家還沒公布新費率。今天第一個必收的核心名詞就是「健保公司」，注意它是陰性名詞，我們慢速拼一次：
+
+21
+00:02:56,639 --> 00:03:14,003
+Lukas：die Krankenkasse. Ich bin bei einer großen Krankenkasse versichert. （健保公司。我在一家大型健保公司投保。） ［拼讀：K · R · A · N · K · E · N · K · A · S · S · E］
+
+22
+00:03:18,793 --> 00:03:32,715
+小安：為什麼每家健保費會不一樣？其實德國統一的基本費率是百分之十四點六，跟台灣一樣由員工跟公司各付一半，差別就在各家自訂的「附加保費」：
+
+23
+00:03:33,715 --> 00:03:52,780
+Lukas：der Zusatzbeitrag. Der Zusatzbeitrag ändert sich oft zum Jahreswechsel. （附加保費。附加保費常在跨年之際有所變動。） ［拼讀：Z · U · S · A · T · Z · B · E · I · T · R · A · G］
+
+24
+00:03:57,770 --> 00:04:09,552
+小安：順便收下今天第一個對比句型！想表達「相較於這群降價、另一群卻漲價」，用這個連接詞把動詞丟到句尾最道地：
+
+25
+00:04:10,552 --> 00:04:16,684
+Lukas：Während zwanzig Kassen ihren Zusatzbeitrag senken, erhöhen zehn Anbieter ihre Preise. （相較於有二十家健保公司調降附加保費，有十家業者調漲了價格。（重點句型：während 對比子句動詞放句尾！））
+
+26
+00:04:22,274 --> 00:04:34,550
+小安：今年元旦有這麼多規則跟費率異動，一定要認識「變動、變更」這個超高頻名詞！它的字首有一個帶兩點的特殊母音，聽清楚怎麼拼：
+
+27
+00:04:35,550 --> 00:04:48,744
+Lukas：die Änderung. Hast du schon von der neuen Änderung gehört? （變動、變更。你已經聽說這項新的變動了嗎？） ［拼讀：Ä (A-Umlaut) · N · D · E · R · U · N · G］
+
+28
+00:04:53,834 --> 00:05:05,798
+小安：說到明年費率，有十家健保公司宣布調漲，這個「調漲、提高」的名詞也超常用，裡面藏著另一個帶兩點的母音，我們一起拼拼看：
+
+29
+00:05:06,798 --> 00:05:20,924
+Lukas：die Erhöhung. Nach der Erhöhung vergleiche ich sofort die Preise. （調漲、提高。調漲之後，我立刻比較了各家價格。） ［拼讀：E · R · H · Ö (O-Umlaut) · H · U · N · G］
+
+30
+00:05:25,714 --> 00:05:37,678
+小安：不過聽說就算明年降價或凍漲，對台灣人來講還是會擔心一件事：挑比較便宜的那一家，看病或住院會不會比較沒保障？
+
+31
+00:05:38,678 --> 00:05:41,936
+Lukas：Das ist eine sehr gute Frage, aber keine Sorge! （這是個非常好的問題，但完全不用擔心！）
+
+32
+00:05:43,036 --> 00:05:50,254
+Lukas：Ungefähr fünfundneunzig Prozent aller Leistungen sind gesetzlich festgelegt und bei jeder Kasse genau gleich. （大約百分之九十五的給付內容都由法律明定，在每一家健保公司都完全一樣。）
+
+33
+00:05:51,404 --> 00:05:57,394
+Lukas：Nur bei Extras wie professioneller Zahnreinigung oder Reiseimpfungen gibt es kleine Unterschiede. （只有在專業洗牙或旅遊疫苗這類額外福利上，才會有一些小差別。）
+
+34
+00:05:58,594 --> 00:06:10,692
+小安：原來基本保障高達九成五都一模一樣！那就立刻把「划算的、實惠的」這個形容詞記起來，裡面有第三種帶兩點的母音，慢慢拼：
+
+35
+00:06:11,692 --> 00:06:23,479
+Lukas：günstig. Eine günstige Kasse kann genauso gut sein. （划算的、實惠的。一家划算的健保公司也可能同樣好用。） ［拼讀：G · Ü (U-Umlaut) · N · S · T · I · G］
+
+36
+00:06:28,069 --> 00:06:38,741
+小安：剛剛提到九成五都一樣的醫療「給付內容」，在工作跟合約裡也常指福利或表現，是很棒的進階名詞，聽一遍拼法：
+
+37
+00:06:39,741 --> 00:06:53,189
+Lukas：die Leistung. Welche medizinische Leistung ist mir wirklich wichtig? （給付內容、表現。哪一項醫療給付對我來說真的重要？） ［拼讀：L · E · I · S · T · U · N · G］
+
+38
+00:06:57,979 --> 00:07:09,627
+小安：另外也教大家一個寫作跟講新聞都超加分的連接副詞「此外、而且」，裡面出現了德文專屬的特殊字母，注意聽怎麼唸：
+
+39
+00:07:10,627 --> 00:07:23,603
+Lukas：außerdem. Außerdem bezahlt meine Kasse die Reiseimpfung. （此外、而且。此外，我的健保公司還會支付旅遊疫苗費用。） ［拼讀：A · U · ß (scharfes S) · E · R · D · E · M］
+
+40
+00:07:28,393 --> 00:07:42,733
+小安：更有趣的是德國這次的公文插曲：政府夏天原本取消寄信通知，十二月十八號又恢復規定，只剩兩週要寄給六百多萬人！好在我們有「解約」的權利：
+
+41
+00:07:43,733 --> 00:07:58,694
+Lukas：die Kündigung. Bei einer Erhöhung ist eine schnelle Kündigung möglich. （解約、退保。遇到調漲時，可以快速辦理退保解約。） ［拼讀：K · Ü (U-Umlaut) · N · D · I · G · U · N · G］
+
+42
+00:08:03,484 --> 00:08:15,184
+小安：把今天第二個條件句型收好！想說「如果、萬一發生什麼事，就⋯⋯」，動詞一樣放在前半句最後，後面逗號立刻接動詞：
+
+43
+00:08:16,184 --> 00:08:22,098
+Lukas：Falls deine Kasse den Beitrag erhöht, hast du bis Ende Januar ein Sonderkündigungsrecht. （萬一你的健保公司調漲保費，直到一月底前你都享有特別解約權。（重點句型：falls 條件子句動詞放句尾！））
+
+44
+00:08:27,688 --> 00:08:42,360
+小安：提醒一下高薪族，明年因為計算保費的薪資上限也提高到七萬六千五百歐元，還是有可能多繳一點。別光等信箱，現在就準備用自然語速再聽一次新聞吧！
+
+45
+00:08:45,670 --> 00:08:53,202
+Lukas：Am ersten Januar zweitausendsiebenundzwanzig stehen bei vielen gesetzlichen Krankenkassen in Deutschland wichtige Änderungen an. （（回顧）在二零二七年一月一日，德國許多法定健保公司將迎來重要變動。）
+
+46
+00:08:54,302 --> 00:09:00,516
+Lukas：Eine aktuelle Auswertung des Vergleichsportals Verivox zeigt überraschende Zahlen für den Jahreswechsel. （（回顧）比較網站 Verivox 的最新統計，顯示了跨年之際令人驚訝的數字。）
+
+47
+00:09:01,616 --> 00:09:07,928
+Lukas：Während mindestens zwanzig Kassen ihren Zusatzbeitrag senken, erhöhen zehn Anbieter ihre Preise. （（回顧）相較於至少二十家健保公司調降附加保費，有十家業者調漲了價格。）
+
+48
+00:09:09,028 --> 00:09:15,216
+Lukas：Achtundvierzig weitere Kassen halten ihren Beitrag stabil, darunter auch die Techniker Krankenkasse. （（回顧）另外四十八家健保公司維持保費不變，其中包括規模最大的 Techniker Krankenkasse。）
+
+49
+00:09:16,316 --> 00:09:21,232
+Lukas：Durch eine Senkung sparen Durchschnittsverdiener bis zu zweihundertdreißig Euro pro Jahr. （（回顧）透過這波調降，一般收入者每年最高可省下兩百三十歐元。）
+
+50
+00:09:22,332 --> 00:09:27,964
+Lukas：Die Beitragssätze unterscheiden sich stark, sodass sich ein Wechsel zu einer günstigen Kasse lohnen kann. （（回顧）各家費率差距很大，因此換到比較划算的健保公司可能很值得。）
+
+51
+00:09:29,064 --> 00:09:35,506
+Lukas：Rund fünfundneunzig Prozent der medizinischen Leistungen sind nämlich gesetzlich festgelegt und überall gleich. （（回顧）因為大約百分之九十五的醫療給付內容都是法律規定好的，在哪一家都一樣。）
+
+52
+00:09:36,606 --> 00:09:42,822
+Lukas：Außerdem lohnt sich ein Blick auf Zusatzleistungen wie professionelle Zahnreinigungen oder Reiseimpfungen. （（回顧）此外也值得留意附加給付，例如專業洗牙或旅遊疫苗。）
+
+53
+00:09:43,922 --> 00:09:49,918
+Lukas：Falls deine Kasse eine Erhöhung beschließt, hast du ein besonderes Recht zur Kündigung bis Ende Januar. （（回顧）萬一你的健保公司決定調漲，你在明年一月底前享有特別解約權。）
+
+54
+00:09:51,018 --> 00:09:58,638
+Lukas：Viele Versicherte warten jedoch vergeblich auf einen Brief, weil die Informationspflicht erst kurz vor Weihnachten zurückkam. （（回顧）然而許多投保人可能會白等通知信，因為個別通知義務在聖誕節前不久才剛恢復。）
+
+55
+00:09:59,738 --> 00:10:05,561
+Lukas：Prüfe deshalb den neuen Beitragssatz selbst und nutze bei Bedarf dein Sonderkündigungsrecht rechtzeitig. （（回顧）因此請自行查詢新的保費費率，並視需要及早行使特別解約權。）
+
+56
+00:10:08,771 --> 00:10:16,325
+Lukas：Und wie wählst du deine Krankenkasse aus — schaust du vor allem auf den Beitrag oder auf Extras wie Zahnreinigungen? （那你平常怎麼挑選健保公司呢——你主要看保費價格，還是看洗牙這類額外福利？）
+
+57
+00:10:21,915 --> 00:10:27,981
+Lukas：Also ich vergleiche einmal im Jahr den Zusatzbeitrag und alle wichtigen Zusatzleistungen. （我的話，我每年會比較一次附加保費跟所有重要的附加給付。）
+
+58
+00:10:29,081 --> 00:10:36,379
+Lukas：Falls eine Kasse teurer wird, nutze ich sofort mein Sonderkündigungsrecht und wechsle zu einer günstigen Alternative. （萬一哪家健保公司變貴了，我就會立刻行使特別解約權，換到更划算的替代方案。）
+
+59
+00:10:37,629 --> 00:10:50,251
+小安：跨年前記得把健保跟各種合約都順手檢視一遍，省下來的錢剛好拿來買張車票去旅行！這就是今天的小安與 Lukas，我們下集見！
+
+60
+00:10:51,251 --> 00:10:56,263
+Lukas：Ich wünsche euch noch einen entspannten Sonntag und bis zum nächsten Mal! Tschüss! （祝大家有個放鬆的星期日，我們下次見！掰掰！）

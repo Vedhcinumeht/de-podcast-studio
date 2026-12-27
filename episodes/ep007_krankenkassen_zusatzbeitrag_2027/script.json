@@ -1,0 +1,883 @@
+{
+  "episode_id": "ep007_krankenkassen_zusatzbeitrag_2027",
+  "title": "EP07｜德國健保竟然能自己挑？2027 年 20 家調降、10 家調漲，特別解約權跟省錢單字一次學",
+  "subtitle": "Alltagsgespräch Deutschland 2026: Krankenkassen-Zusatzbeitrag 2027, Wechsel & Sonderkündigungsrecht",
+  "level": "A2 → B1 慢速逐句日常對話",
+  "date": "2026-12-27",
+  "source_urls": [
+    "https://www.faz.net/aktuell/finanzen/welche-krankenkassen-jetzt-guenstiger-werden-accg-201799841.html",
+    "https://www.verivox.de/krankenversicherung/nachrichten/sparpaket-zeigt-wirkung-20-krankenkassen-senken-2027-ihren-zusatzbeitrag-48-halten-ihn-stabil-1121753/",
+    "https://www.krankenkasseninfo.de/ratgeber/nachrichten/zusatzbeitrag-2027-steigt-doch-wo-bleiben-die-briefe-der-krankenkassen-62878.html",
+    "https://www.tk.de/presse/themen/gesundheitssystem/selbstverwaltung/zusatzbeitrag-2027-stabil-2231500",
+    "https://www.hkk.de/presse/pressemitteilungen/2026-11-23-zusatzbeitrag-2027",
+    "https://www.cash-online.de/a/krankenkassen-2027-20-senken-den-zusatzbeitrag-zehn-erhoehen-734246/"
+  ],
+  "section_titles": {
+    "intro": "1. 開場直擊德國健保大洗牌",
+    "story_slow": "2. 2027 健保附加保費實況（慢速逐句）",
+    "breakdown": "3. 台灣健保對比、B1 句型與單字拼讀",
+    "story_normal": "4. 完整回顧（自然清楚語速）",
+    "challenge": "5. 互動問答與道別"
+  },
+  "grammar_focus": {
+    "title": "日常聊天現學現賣的 B1 句型：während（相較於⋯⋯／而⋯⋯）＋ falls（如果／萬一⋯⋯就⋯⋯）",
+    "points": [
+      {
+        "pattern": "Während + 主詞 + ... + 動詞（句尾）, 動詞（V2）+ 主詞 + ...",
+        "explanation_tw": "用來對比兩種相反的情況（像「相較於 A 降價，B 卻漲價」）。während 子句動詞丟到句尾，後面主要子句的動詞緊接在逗號後面。",
+        "example_de": "Während zwanzig Kassen ihren Zusatzbeitrag senken, erhöhen zehn Anbieter ihre Preise.",
+        "example_tw": "相較於有二十家健保公司調降附加保費，有十家業者調漲了價格。"
+      },
+      {
+        "pattern": "Falls + 主詞 + ... + 動詞（句尾）, 動詞（V2）+ 主詞 + ...",
+        "explanation_tw": "比 wenn 更清楚表達「萬一／如果真的發生⋯⋯就⋯⋯」的條件句，合約與新聞通知超高頻！同樣是前句動詞放最後，後句逗號完馬上接動詞。",
+        "example_de": "Falls deine Kasse den Beitrag erhöht, hast du bis Ende Januar ein Sonderkündigungsrecht.",
+        "example_tw": "萬一你的健保公司調漲保費，直到一月底前你都享有特別解約權。"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "german": "die Krankenkasse, die Krankenkassen",
+      "gender": "die",
+      "ipa": "/ˈkʁaŋkn̩ˌkasə/",
+      "meaning_tw": "健保公司、法定醫療保險機構（德國生活必備詞）",
+      "example_de": "Ich bin bei einer großen Krankenkasse versichert.",
+      "example_tw": "我在一家大型健保公司投保。",
+      "anki_clip_name": "vocab_01_krankenkasse"
+    },
+    {
+      "german": "der Zusatzbeitrag, die Zusatzbeiträge",
+      "gender": "der",
+      "ipa": "/ˈtsuːzatsˌbaɪ̯tʁaːk/",
+      "meaning_tw": "附加保費（德國各家健保自行訂定、每年可能變動的費率）",
+      "example_de": "Der Zusatzbeitrag ändert sich oft zum Jahreswechsel.",
+      "example_tw": "附加保費常在跨年之際有所變動。",
+      "anki_clip_name": "vocab_02_zusatzbeitrag"
+    },
+    {
+      "german": "die Änderung, die Änderungen",
+      "gender": "die",
+      "ipa": "/ˈɛndəʁʊŋ/",
+      "meaning_tw": "變動、變更（新年新制高頻名詞，含 Ä A-Umlaut）",
+      "example_de": "Hast du schon von der neuen Änderung gehört?",
+      "example_tw": "你已經聽說這項新的變動了嗎？",
+      "anki_clip_name": "vocab_03_aenderung"
+    },
+    {
+      "german": "die Erhöhung, die Erhöhungen",
+      "gender": "die",
+      "ipa": "/ɛɐ̯ˈhøːʊŋ/",
+      "meaning_tw": "調漲、提高（帳單與新聞常用名詞，含 Ö O-Umlaut）",
+      "example_de": "Nach der Erhöhung vergleiche ich sofort die Preise.",
+      "example_tw": "調漲之後，我立刻比較了各家價格。",
+      "anki_clip_name": "vocab_04_erhoehung"
+    },
+    {
+      "german": "günstig",
+      "gender": "adj",
+      "ipa": "/ˈɡʏnstɪç/",
+      "meaning_tw": "划算的、實惠的（挑保險或買東西必備，含 Ü U-Umlaut）",
+      "example_de": "Eine günstige Kasse kann genauso gut sein.",
+      "example_tw": "一家划算的健保公司也可能同樣好用。",
+      "anki_clip_name": "vocab_05_guenstig"
+    },
+    {
+      "german": "die Leistung, die Leistungen",
+      "gender": "die",
+      "ipa": "/ˈlaɪ̯stʊŋ/",
+      "meaning_tw": "給付內容、保險保障、表現（職場與保險雙用高頻詞）",
+      "example_de": "Welche medizinische Leistung ist mir wirklich wichtig?",
+      "example_tw": "哪一項醫療給付對我來說真的重要？",
+      "anki_clip_name": "vocab_06_leistung"
+    },
+    {
+      "german": "außerdem",
+      "gender": "adv",
+      "ipa": "/ˈaʊ̯sɐˌdeːm/",
+      "meaning_tw": "此外、而且（B1 銜接句子萬用副詞，含 ß scharfes S）",
+      "example_de": "Außerdem bezahlt meine Kasse die Reiseimpfung.",
+      "example_tw": "此外，我的健保公司還會支付旅遊疫苗費用。",
+      "anki_clip_name": "vocab_07_ausserdem"
+    },
+    {
+      "german": "die Kündigung, die Kündigungen",
+      "gender": "die",
+      "ipa": "/ˈkʏndɪɡʊŋ/",
+      "meaning_tw": "解約、退保、終止合約（德國合約必考詞，含 Ü U-Umlaut）",
+      "example_de": "Bei einer Erhöhung ist eine schnelle Kündigung möglich.",
+      "example_tw": "遇到調漲時，可以快速辦理退保解約。",
+      "anki_clip_name": "vocab_08_kuendigung"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s01",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "excited",
+      "text": "哈囉大家好，我是小安！跨年前最後一個週末，你是不是也收到一堆明年帳單通知？今天要聊一件台灣人去德國常嚇一跳的健保大事！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認破音字「長/常/嚇/了」：「常嚇一跳」讀作 ㄔㄤˊ ㄒㄧㄚˋ ㄧˊ ㄊㄧㄠˋ；無三聲疊字異常"
+      }
+    },
+    {
+      "id": "s02",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Hallo zusammen! Ich bin Lukas.",
+      "translation_zh": "大家好！我是 Lukas。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s03",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "curious",
+      "rate": 0.78,
+      "text": "Wusstest du, dass man in Deutschland zwischen fast neunzig Krankenkassen wählen kann?",
+      "translation_zh": "你知道在德國可以從將近九十家健保公司當中自由挑選嗎？",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s04",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.78,
+      "text": "Ab Januar wird es bei zwanzig Kassen sogar günstiger, okay?",
+      "translation_zh": "從一月開始，有二十家健保公司甚至還會變便宜，懂嗎？",
+      "intonation": [
+        {
+          "match": "okay?",
+          "contour": "(0%,+0%) (50%,+10%) (100%,+28%)"
+        }
+      ],
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s05",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "shocked",
+      "text": "什麼！健保居然快九十家可以選，明年還有二十家要降價？這在台灣簡直不敢想像，快來聽發生什麼事！",
+      "pause_after_ms": 1050,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「還有」（hái yǒu）讀作 ㄏㄞˊ ㄧㄡˇ；「降價」讀作 ㄐㄧㄤˋ ㄐㄧㄚˋ"
+      }
+    },
+    {
+      "id": "s06",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Am ersten Januar zweitausendsiebenundzwanzig stehen bei vielen gesetzlichen Krankenkassen in Deutschland wichtige Änderungen an.",
+      "translation_zh": "在二零二七年一月一日，德國許多法定健保公司將迎來重要變動。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s07",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Eine aktuelle Auswertung des Vergleichsportals Verivox zeigt überraschende Zahlen für den Jahreswechsel.",
+      "translation_zh": "比較網站 Verivox 的最新統計，顯示了跨年之際令人驚訝的數字。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s08",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Während mindestens zwanzig Kassen ihren Zusatzbeitrag senken, erhöhen zehn Anbieter ihre Preise.",
+      "translation_zh": "相較於至少二十家健保公司調降附加保費，有十家業者調漲了價格。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s09",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Achtundvierzig weitere Kassen halten ihren Beitrag stabil, darunter auch die Techniker Krankenkasse.",
+      "translation_zh": "另外四十八家健保公司維持保費不變，其中包括規模最大的 Techniker Krankenkasse。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s10",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Durch eine Senkung sparen Durchschnittsverdiener bis zu zweihundertdreißig Euro pro Jahr.",
+      "translation_zh": "透過這波調降，一般收入者每年最高可省下兩百三十歐元。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s11",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Die Beitragssätze unterscheiden sich stark, sodass sich ein Wechsel zu einer günstigen Kasse lohnen kann.",
+      "translation_zh": "各家費率差距很大，因此換到比較划算的健保公司可能很值得。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s12",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Rund fünfundneunzig Prozent der medizinischen Leistungen sind nämlich gesetzlich festgelegt und überall gleich.",
+      "translation_zh": "因為大約百分之九十五的醫療給付內容都是法律規定好的，在哪一家都一樣。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s13",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Außerdem lohnt sich ein Blick auf Zusatzleistungen wie professionelle Zahnreinigungen oder Reiseimpfungen.",
+      "translation_zh": "此外也值得留意附加給付，例如專業洗牙或旅遊疫苗。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s14",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Falls deine Kasse eine Erhöhung beschließt, hast du ein besonderes Recht zur Kündigung bis Ende Januar.",
+      "translation_zh": "萬一你的健保公司決定調漲，你在明年一月底前享有特別解約權。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s15",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_ironic",
+      "rate": 0.74,
+      "text": "Viele Versicherte warten jedoch vergeblich auf einen Brief, weil die Informationspflicht erst kurz vor Weihnachten zurückkam.",
+      "translation_zh": "然而許多投保人可能會白等通知信，因為個別通知義務在聖誕節前不久才剛恢復。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s16",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Prüfe deshalb den neuen Beitragssatz selbst und nutze bei Bedarf dein Sonderkündigungsrecht rechtzeitig.",
+      "translation_zh": "因此請自行查詢新的保費費率，並視需要及早行使特別解約權。",
+      "pause_after_ms": 1350
+    },
+    {
+      "id": "s17",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "shocked",
+      "text": "在台灣只要拿一張全民健保卡就走遍全台，沒想到在德國居然有將近九十家法定健保可以自由挑選，明年還要大洗牌！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「還要」（hái yào）讀作 ㄏㄞˊ ㄧㄠˋ；「走遍」「洗牌」無三聲疊字異常"
+      }
+    },
+    {
+      "id": "s18a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Genau! In Deutschland gibt es sehr viele gesetzliche Kassen.",
+      "translation_zh": "沒錯！在德國有非常多法定健保公司。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s18b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.77,
+      "text": "Von achtundsiebzig geprüften Kassen senken zwanzig ihren Beitrag, achtundvierzig bleiben stabil und nur zehn erhöhen.",
+      "translation_zh": "在七十八家已公布的健保公司當中，有二十家調降、四十八家維持不變，只有十家調漲。",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s19",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "還有大約十家還沒公布新費率。今天第一個必收的核心名詞就是「健保公司」，注意它是陰性名詞，我們慢速拼一次：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「還有」（hái yǒu）與「還沒」（hái méi）皆為安全高頻搭配；「費率」讀作 ㄈㄟˋ ㄌㄩˋ"
+      }
+    },
+    {
+      "id": "s20",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Krankenkasse. Ich bin bei einer großen Krankenkasse versichert.",
+      "translation_zh": "健保公司。我在一家大型健保公司投保。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4200,
+      "anki_clip_name": "vocab_01_krankenkasse",
+      "vocab_drill": {
+        "phrase": "die Krankenkasse",
+        "spell": "Krankenkasse",
+        "letter_gap_ms": 350,
+        "example": "Ich bin bei einer großen Krankenkasse versichert."
+      }
+    },
+    {
+      "id": "s21",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "為什麼每家健保費會不一樣？其實德國統一的基本費率是百分之十四點六，跟台灣一樣由員工跟公司各付一半，差別就在各家自訂的「附加保費」：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「差別」讀作 ㄔㄚ ㄅㄧㄝˊ；「為什麼」讀作 ㄨㄟˋ ㄕㄣˊ ㄇㄜ˙；確認「各付一半」斷句自然"
+      }
+    },
+    {
+      "id": "s22",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "der Zusatzbeitrag. Der Zusatzbeitrag ändert sich oft zum Jahreswechsel.",
+      "translation_zh": "附加保費。附加保費常在跨年之際有所變動。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4400,
+      "anki_clip_name": "vocab_02_zusatzbeitrag",
+      "vocab_drill": {
+        "phrase": "der Zusatzbeitrag",
+        "spell": "Zusatzbeitrag",
+        "letter_gap_ms": 350,
+        "example": "Der Zusatzbeitrag ändert sich oft zum Jahreswechsel."
+      }
+    },
+    {
+      "id": "s23",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "順便收下今天第一個對比句型！想表達「相較於這群降價、另一群卻漲價」，用這個連接詞把動詞丟到句尾最道地：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「相較」讀作 ㄒㄧㄤ ㄐㄧㄠˋ；「道地」為台灣標準用語，無破音字異常"
+      }
+    },
+    {
+      "id": "s24",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Während zwanzig Kassen ihren Zusatzbeitrag senken, erhöhen zehn Anbieter ihre Preise.",
+      "translation_zh": "相較於有二十家健保公司調降附加保費，有十家業者調漲了價格。（重點句型：während 對比子句動詞放句尾！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s25",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "今年元旦有這麼多規則跟費率異動，一定要認識「變動、變更」這個超高頻名詞！它的字首有一個帶兩點的特殊母音，聽清楚怎麼拼：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「規則」「異動」「超高頻」「字首」讀音自然；無三聲疊字與破音字陷阱"
+      }
+    },
+    {
+      "id": "s26",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Änderung. Hast du schon von der neuen Änderung gehört?",
+      "translation_zh": "變動、變更。你已經聽說這項新的變動了嗎？",
+      "shadowing_hint": true,
+      "pause_after_ms": 4500,
+      "anki_clip_name": "vocab_03_aenderung",
+      "vocab_drill": {
+        "phrase": "die Änderung",
+        "spell": "Änderung",
+        "letter_gap_ms": 350,
+        "example": "Hast du schon von der neuen Änderung gehört?"
+      }
+    },
+    {
+      "id": "s27",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "說到明年費率，有十家健保公司宣布調漲，這個「調漲、提高」的名詞也超常用，裡面藏著另一個帶兩點的母音，我們一起拼拼看：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "調漲": "條漲"
+        },
+        "notes": "破音字「調漲」以全域規則「條漲」鎖定 ㄊㄧㄠˊ ㄓㄤˇ；「藏著」讀作 ㄘㄤˊ ㄓㄜ˙；「拼拼看」為一聲疊字無變調異常"
+      }
+    },
+    {
+      "id": "s28",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Erhöhung. Nach der Erhöhung vergleiche ich sofort die Preise.",
+      "translation_zh": "調漲、提高。調漲之後，我立刻比較了各家價格。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4200,
+      "anki_clip_name": "vocab_04_erhoehung",
+      "vocab_drill": {
+        "phrase": "die Erhöhung",
+        "spell": "Erhöhung",
+        "letter_gap_ms": 350,
+        "example": "Nach der Erhöhung vergleiche ich sofort die Preise."
+      }
+    },
+    {
+      "id": "s29",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "curious",
+      "text": "不過聽說就算明年降價或凍漲，對台灣人來講還是會擔心一件事：挑比較便宜的那一家，看病或住院會不會比較沒保障？",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「便宜」讀作 ㄆㄧㄢˊ ㄧˊ；「還是」（hái shì）與「會不會」（huì bú huì）讀音安全自然"
+      }
+    },
+    {
+      "id": "s30a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.77,
+      "text": "Das ist eine sehr gute Frage, aber keine Sorge!",
+      "translation_zh": "這是個非常好的問題，但完全不用擔心！",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s30b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.76,
+      "text": "Ungefähr fünfundneunzig Prozent aller Leistungen sind gesetzlich festgelegt und bei jeder Kasse genau gleich.",
+      "translation_zh": "大約百分之九十五的給付內容都由法律明定，在每一家健保公司都完全一樣。",
+      "pause_after_ms": 1150
+    },
+    {
+      "id": "s30c",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.76,
+      "text": "Nur bei Extras wie professioneller Zahnreinigung oder Reiseimpfungen gibt es kleine Unterschiede.",
+      "translation_zh": "只有在專業洗牙或旅遊疫苗這類額外福利上，才會有一些小差別。",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s31",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "原來基本保障高達九成五都一模一樣！那就立刻把「划算的、實惠的」這個形容詞記起來，裡面有第三種帶兩點的母音，慢慢拼：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「一模一樣」實聽讀音自然；「慢慢」為四聲疊字無三聲變調問題"
+      }
+    },
+    {
+      "id": "s32",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "günstig. Eine günstige Kasse kann genauso gut sein.",
+      "translation_zh": "划算的、實惠的。一家划算的健保公司也可能同樣好用。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4000,
+      "anki_clip_name": "vocab_05_guenstig",
+      "vocab_drill": {
+        "phrase": "günstig",
+        "spell": "günstig",
+        "letter_gap_ms": 350,
+        "example": "Eine günstige Kasse kann genauso gut sein."
+      }
+    },
+    {
+      "id": "s33",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "剛剛提到九成五都一樣的醫療「給付內容」，在工作跟合約裡也常指福利或表現，是很棒的進階名詞，聽一遍拼法：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "避免禁詞「項目」改用「給付內容」；實聽重點檢查「給付」讀音是否符合台灣習慣"
+      }
+    },
+    {
+      "id": "s34",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Leistung. Welche medizinische Leistung ist mir wirklich wichtig?",
+      "translation_zh": "給付內容、表現。哪一項醫療給付對我來說真的重要？",
+      "shadowing_hint": true,
+      "pause_after_ms": 4200,
+      "anki_clip_name": "vocab_06_leistung",
+      "vocab_drill": {
+        "phrase": "die Leistung",
+        "spell": "Leistung",
+        "letter_gap_ms": 350,
+        "example": "Welche medizinische Leistung ist mir wirklich wichtig?"
+      }
+    },
+    {
+      "id": "s35",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "另外也教大家一個寫作跟講新聞都超加分的連接副詞「此外、而且」，裡面出現了德文專屬的特殊字母，注意聽怎麼唸：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「連接副詞」「專屬」「特殊」讀音自然；無三聲疊字與破音字異常"
+      }
+    },
+    {
+      "id": "s36",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "außerdem. Außerdem bezahlt meine Kasse die Reiseimpfung.",
+      "translation_zh": "此外、而且。此外，我的健保公司還會支付旅遊疫苗費用。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4200,
+      "anki_clip_name": "vocab_07_ausserdem",
+      "vocab_drill": {
+        "phrase": "außerdem",
+        "spell": "außerdem",
+        "letter_gap_ms": 350,
+        "example": "Außerdem bezahlt meine Kasse die Reiseimpfung."
+      }
+    },
+    {
+      "id": "s37",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "更有趣的是德國這次的公文插曲：政府夏天原本取消寄信通知，十二月十八號又恢復規定，只剩兩週要寄給六百多萬人！好在我們有「解約」的權利：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「公文插曲」「恢復」「寄給」「解約」讀音自然；「十二月十八號」斷句清楚"
+      }
+    },
+    {
+      "id": "s38",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Kündigung. Bei einer Erhöhung ist eine schnelle Kündigung möglich.",
+      "translation_zh": "解約、退保。遇到調漲時，可以快速辦理退保解約。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4200,
+      "anki_clip_name": "vocab_08_kuendigung",
+      "vocab_drill": {
+        "phrase": "die Kündigung",
+        "spell": "Kündigung",
+        "letter_gap_ms": 350,
+        "example": "Bei einer Erhöhung ist eine schnelle Kündigung möglich."
+      }
+    },
+    {
+      "id": "s39",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "把今天第二個條件句型收好！想說「如果、萬一發生什麼事，就⋯⋯」，動詞一樣放在前半句最後，後面逗號立刻接動詞：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「條件句型」「逗號」「立刻」讀音自然；無破音字異常"
+      }
+    },
+    {
+      "id": "s40",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Falls deine Kasse den Beitrag erhöht, hast du bis Ende Januar ein Sonderkündigungsrecht.",
+      "translation_zh": "萬一你的健保公司調漲保費，直到一月底前你都享有特別解約權。（重點句型：falls 條件子句動詞放句尾！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s41",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "提醒一下高薪族，明年因為計算保費的薪資上限也提高到七萬六千五百歐元，還是有可能多繳一點。別光等信箱，現在就準備用自然語速再聽一次新聞吧！",
+      "pause_after_ms": 1050,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「還是」（hái shì）為安全搭配；「多繳一點」讀作 ㄉㄨㄛ ㄐㄧㄠˇ ㄧˋ ㄉㄧㄢˇ；實聽確認「自然語速」清楚"
+      }
+    },
+    {
+      "id": "s42",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Am ersten Januar zweitausendsiebenundzwanzig stehen bei vielen gesetzlichen Krankenkassen in Deutschland wichtige Änderungen an.",
+      "translation_zh": "（回顧）在二零二七年一月一日，德國許多法定健保公司將迎來重要變動。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s43",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Eine aktuelle Auswertung des Vergleichsportals Verivox zeigt überraschende Zahlen für den Jahreswechsel.",
+      "translation_zh": "（回顧）比較網站 Verivox 的最新統計，顯示了跨年之際令人驚訝的數字。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s44",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Während mindestens zwanzig Kassen ihren Zusatzbeitrag senken, erhöhen zehn Anbieter ihre Preise.",
+      "translation_zh": "（回顧）相較於至少二十家健保公司調降附加保費，有十家業者調漲了價格。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s45",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Achtundvierzig weitere Kassen halten ihren Beitrag stabil, darunter auch die Techniker Krankenkasse.",
+      "translation_zh": "（回顧）另外四十八家健保公司維持保費不變，其中包括規模最大的 Techniker Krankenkasse。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s46",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_amazed",
+      "rate": 0.84,
+      "text": "Durch eine Senkung sparen Durchschnittsverdiener bis zu zweihundertdreißig Euro pro Jahr.",
+      "translation_zh": "（回顧）透過這波調降，一般收入者每年最高可省下兩百三十歐元。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s47",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Die Beitragssätze unterscheiden sich stark, sodass sich ein Wechsel zu einer günstigen Kasse lohnen kann.",
+      "translation_zh": "（回顧）各家費率差距很大，因此換到比較划算的健保公司可能很值得。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s48",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Rund fünfundneunzig Prozent der medizinischen Leistungen sind nämlich gesetzlich festgelegt und überall gleich.",
+      "translation_zh": "（回顧）因為大約百分之九十五的醫療給付內容都是法律規定好的，在哪一家都一樣。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s49",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Außerdem lohnt sich ein Blick auf Zusatzleistungen wie professionelle Zahnreinigungen oder Reiseimpfungen.",
+      "translation_zh": "（回顧）此外也值得留意附加給付，例如專業洗牙或旅遊疫苗。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s50",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Falls deine Kasse eine Erhöhung beschließt, hast du ein besonderes Recht zur Kündigung bis Ende Januar.",
+      "translation_zh": "（回顧）萬一你的健保公司決定調漲，你在明年一月底前享有特別解約權。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s51",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.84,
+      "text": "Viele Versicherte warten jedoch vergeblich auf einen Brief, weil die Informationspflicht erst kurz vor Weihnachten zurückkam.",
+      "translation_zh": "（回顧）然而許多投保人可能會白等通知信，因為個別通知義務在聖誕節前不久才剛恢復。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s52",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Prüfe deshalb den neuen Beitragssatz selbst und nutze bei Bedarf dein Sonderkündigungsrecht rechtzeitig.",
+      "translation_zh": "（回顧）因此請自行查詢新的保費費率，並視需要及早行使特別解約權。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s53",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "curious",
+      "rate": 0.78,
+      "text": "Und wie wählst du deine Krankenkasse aus — schaust du vor allem auf den Beitrag oder auf Extras wie Zahnreinigungen?",
+      "translation_zh": "那你平常怎麼挑選健保公司呢——你主要看保費價格，還是看洗牙這類額外福利？",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s54a",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Also ich vergleiche einmal im Jahr den Zusatzbeitrag und alle wichtigen Zusatzleistungen.",
+      "translation_zh": "我的話，我每年會比較一次附加保費跟所有重要的附加給付。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s54b",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Falls eine Kasse teurer wird, nutze ich sofort mein Sonderkündigungsrecht und wechsle zu einer günstigen Alternative.",
+      "translation_zh": "萬一哪家健保公司變貴了，我就會立刻行使特別解約權，換到更划算的替代方案。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s55",
+      "section": "challenge",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "跨年前記得把健保跟各種合約都順手檢視一遍，省下來的錢剛好拿來買張車票去旅行！這就是今天的小安與 Lukas，我們下集見！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「省下來」「買張車票」「旅行」讀音自然；無破音字與三聲疊字異常"
+      }
+    },
+    {
+      "id": "s56",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.8,
+      "text": "Ich wünsche euch noch einen entspannten Sonntag und bis zum nächsten Mal! Tschüss!",
+      "translation_zh": "祝大家有個放鬆的星期日，我們下次見！掰掰！",
+      "pause_after_ms": 300
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "version": "1.0.0",
+  "segments": [
+    {
+      "speaker": "小安",
+      "startTime": 3.4,
+      "endTime": 15.948,
+      "body": "哈囉大家好，我是小安！跨年前最後一個週末，你是不是也收到一堆明年帳單通知？今天要聊一件台灣人去德國常嚇一跳的健保大事！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 16.948,
+      "endTime": 19.374,
+      "body": "Hallo zusammen! Ich bin Lukas. （大家好！我是 Lukas。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 20.474,
+      "endTime": 25.432,
+      "body": "Wusstest du, dass man in Deutschland zwischen fast neunzig Krankenkassen wählen kann? （你知道在德國可以從將近九十家健保公司當中自由挑選嗎？）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 26.532,
+      "endTime": 30.578,
+      "body": "Ab Januar wird es bei zwanzig Kassen sogar günstiger, okay? （從一月開始，有二十家健保公司甚至還會變便宜，懂嗎？）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 31.778,
+      "endTime": 41.566,
+      "body": "什麼！健保居然快九十家可以選，明年還有二十家要降價？這在台灣簡直不敢想像，快來聽發生什麼事！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 44.926,
+      "endTime": 53.172,
+      "body": "Am ersten Januar zweitausendsiebenundzwanzig stehen bei vielen gesetzlichen Krankenkassen in Deutschland wichtige Änderungen an. （在二零二七年一月一日，德國許多法定健保公司將迎來重要變動。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 54.422,
+      "endTime": 61.546,
+      "body": "Eine aktuelle Auswertung des Vergleichsportals Verivox zeigt überraschende Zahlen für den Jahreswechsel. （比較網站 Verivox 的最新統計，顯示了跨年之際令人驚訝的數字。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 62.796,
+      "endTime": 69.878,
+      "body": "Während mindestens zwanzig Kassen ihren Zusatzbeitrag senken, erhöhen zehn Anbieter ihre Preise. （相較於至少二十家健保公司調降附加保費，有十家業者調漲了價格。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 71.128,
+      "endTime": 77.978,
+      "body": "Achtundvierzig weitere Kassen halten ihren Beitrag stabil, darunter auch die Techniker Krankenkasse. （另外四十八家健保公司維持保費不變，其中包括規模最大的 Techniker Krankenkasse。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 79.228,
+      "endTime": 84.766,
+      "body": "Durch eine Senkung sparen Durchschnittsverdiener bis zu zweihundertdreißig Euro pro Jahr. （透過這波調降，一般收入者每年最高可省下兩百三十歐元。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 86.016,
+      "endTime": 92.426,
+      "body": "Die Beitragssätze unterscheiden sich stark, sodass sich ein Wechsel zu einer günstigen Kasse lohnen kann. （各家費率差距很大，因此換到比較划算的健保公司可能很值得。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 93.676,
+      "endTime": 101.036,
+      "body": "Rund fünfundneunzig Prozent der medizinischen Leistungen sind nämlich gesetzlich festgelegt und überall gleich. （因為大約百分之九十五的醫療給付內容都是法律規定好的，在哪一家都一樣。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 102.286,
+      "endTime": 109.374,
+      "body": "Außerdem lohnt sich ein Blick auf Zusatzleistungen wie professionelle Zahnreinigungen oder Reiseimpfungen. （此外也值得留意附加給付，例如專業洗牙或旅遊疫苗。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 110.624,
+      "endTime": 117.332,
+      "body": "Falls deine Kasse eine Erhöhung beschließt, hast du ein besonderes Recht zur Kündigung bis Ende Januar. （萬一你的健保公司決定調漲，你在明年一月底前享有特別解約權。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 118.582,
+      "endTime": 126.924,
+      "body": "Viele Versicherte warten jedoch vergeblich auf einen Brief, weil die Informationspflicht erst kurz vor Weihnachten zurückkam. （然而許多投保人可能會白等通知信，因為個別通知義務在聖誕節前不久才剛恢復。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 128.174,
+      "endTime": 134.708,
+      "body": "Prüfe deshalb den neuen Beitragssatz selbst und nutze bei Bedarf dein Sonderkündigungsrecht rechtzeitig. （因此請自行查詢新的保費費率，並視需要及早行使特別解約權。）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 138.068,
+      "endTime": 149.188,
+      "body": "在台灣只要拿一張全民健保卡就走遍全台，沒想到在德國居然有將近九十家法定健保可以自由挑選，明年還要大洗牌！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 150.188,
+      "endTime": 154.222,
+      "body": "Genau! In Deutschland gibt es sehr viele gesetzliche Kassen. （沒錯！在德國有非常多法定健保公司。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 155.322,
+      "endTime": 163.478,
+      "body": "Von achtundsiebzig geprüften Kassen senken zwanzig ihren Beitrag, achtundvierzig bleiben stabil und nur zehn erhöhen. （在七十八家已公布的健保公司當中，有二十家調降、四十八家維持不變，只有十家調漲。）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 164.678,
+      "endTime": 175.639,
+      "body": "還有大約十家還沒公布新費率。今天第一個必收的核心名詞就是「健保公司」，注意它是陰性名詞，我們慢速拼一次："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 176.639,
+      "endTime": 194.003,
+      "body": "die Krankenkasse. Ich bin bei einer großen Krankenkasse versichert. （健保公司。我在一家大型健保公司投保。） ［拼讀：K · R · A · N · K · E · N · K · A · S · S · E］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 198.793,
+      "endTime": 212.715,
+      "body": "為什麼每家健保費會不一樣？其實德國統一的基本費率是百分之十四點六，跟台灣一樣由員工跟公司各付一半，差別就在各家自訂的「附加保費」："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 213.715,
+      "endTime": 232.78,
+      "body": "der Zusatzbeitrag. Der Zusatzbeitrag ändert sich oft zum Jahreswechsel. （附加保費。附加保費常在跨年之際有所變動。） ［拼讀：Z · U · S · A · T · Z · B · E · I · T · R · A · G］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 237.77,
+      "endTime": 249.552,
+      "body": "順便收下今天第一個對比句型！想表達「相較於這群降價、另一群卻漲價」，用這個連接詞把動詞丟到句尾最道地："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 250.552,
+      "endTime": 256.684,
+      "body": "Während zwanzig Kassen ihren Zusatzbeitrag senken, erhöhen zehn Anbieter ihre Preise. （相較於有二十家健保公司調降附加保費，有十家業者調漲了價格。（重點句型：während 對比子句動詞放句尾！））"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 262.274,
+      "endTime": 274.55,
+      "body": "今年元旦有這麼多規則跟費率異動，一定要認識「變動、變更」這個超高頻名詞！它的字首有一個帶兩點的特殊母音，聽清楚怎麼拼："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 275.55,
+      "endTime": 288.744,
+      "body": "die Änderung. Hast du schon von der neuen Änderung gehört? （變動、變更。你已經聽說這項新的變動了嗎？） ［拼讀：Ä (A-Umlaut) · N · D · E · R · U · N · G］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 293.834,
+      "endTime": 305.798,
+      "body": "說到明年費率，有十家健保公司宣布調漲，這個「調漲、提高」的名詞也超常用，裡面藏著另一個帶兩點的母音，我們一起拼拼看："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 306.798,
+      "endTime": 320.924,
+      "body": "die Erhöhung. Nach der Erhöhung vergleiche ich sofort die Preise. （調漲、提高。調漲之後，我立刻比較了各家價格。） ［拼讀：E · R · H · Ö (O-Umlaut) · H · U · N · G］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 325.714,
+      "endTime": 337.678,
+      "body": "不過聽說就算明年降價或凍漲，對台灣人來講還是會擔心一件事：挑比較便宜的那一家，看病或住院會不會比較沒保障？"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 338.678,
+      "endTime": 341.936,
+      "body": "Das ist eine sehr gute Frage, aber keine Sorge! （這是個非常好的問題，但完全不用擔心！）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 343.036,
+      "endTime": 350.254,
+      "body": "Ungefähr fünfundneunzig Prozent aller Leistungen sind gesetzlich festgelegt und bei jeder Kasse genau gleich. （大約百分之九十五的給付內容都由法律明定，在每一家健保公司都完全一樣。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 351.404,
+      "endTime": 357.394,
+      "body": "Nur bei Extras wie professioneller Zahnreinigung oder Reiseimpfungen gibt es kleine Unterschiede. （只有在專業洗牙或旅遊疫苗這類額外福利上，才會有一些小差別。）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 358.594,
+      "endTime": 370.692,
+      "body": "原來基本保障高達九成五都一模一樣！那就立刻把「划算的、實惠的」這個形容詞記起來，裡面有第三種帶兩點的母音，慢慢拼："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 371.692,
+      "endTime": 383.479,
+      "body": "günstig. Eine günstige Kasse kann genauso gut sein. （划算的、實惠的。一家划算的健保公司也可能同樣好用。） ［拼讀：G · Ü (U-Umlaut) · N · S · T · I · G］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 388.069,
+      "endTime": 398.741,
+      "body": "剛剛提到九成五都一樣的醫療「給付內容」，在工作跟合約裡也常指福利或表現，是很棒的進階名詞，聽一遍拼法："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 399.741,
+      "endTime": 413.189,
+      "body": "die Leistung. Welche medizinische Leistung ist mir wirklich wichtig? （給付內容、表現。哪一項醫療給付對我來說真的重要？） ［拼讀：L · E · I · S · T · U · N · G］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 417.979,
+      "endTime": 429.627,
+      "body": "另外也教大家一個寫作跟講新聞都超加分的連接副詞「此外、而且」，裡面出現了德文專屬的特殊字母，注意聽怎麼唸："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 430.627,
+      "endTime": 443.603,
+      "body": "außerdem. Außerdem bezahlt meine Kasse die Reiseimpfung. （此外、而且。此外，我的健保公司還會支付旅遊疫苗費用。） ［拼讀：A · U · ß (scharfes S) · E · R · D · E · M］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 448.393,
+      "endTime": 462.733,
+      "body": "更有趣的是德國這次的公文插曲：政府夏天原本取消寄信通知，十二月十八號又恢復規定，只剩兩週要寄給六百多萬人！好在我們有「解約」的權利："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 463.733,
+      "endTime": 478.694,
+      "body": "die Kündigung. Bei einer Erhöhung ist eine schnelle Kündigung möglich. （解約、退保。遇到調漲時，可以快速辦理退保解約。） ［拼讀：K · Ü (U-Umlaut) · N · D · I · G · U · N · G］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 483.484,
+      "endTime": 495.184,
+      "body": "把今天第二個條件句型收好！想說「如果、萬一發生什麼事，就⋯⋯」，動詞一樣放在前半句最後，後面逗號立刻接動詞："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 496.184,
+      "endTime": 502.098,
+      "body": "Falls deine Kasse den Beitrag erhöht, hast du bis Ende Januar ein Sonderkündigungsrecht. （萬一你的健保公司調漲保費，直到一月底前你都享有特別解約權。（重點句型：falls 條件子句動詞放句尾！））"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 507.688,
+      "endTime": 522.36,
+      "body": "提醒一下高薪族，明年因為計算保費的薪資上限也提高到七萬六千五百歐元，還是有可能多繳一點。別光等信箱，現在就準備用自然語速再聽一次新聞吧！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 525.67,
+      "endTime": 533.202,
+      "body": "Am ersten Januar zweitausendsiebenundzwanzig stehen bei vielen gesetzlichen Krankenkassen in Deutschland wichtige Änderungen an. （（回顧）在二零二七年一月一日，德國許多法定健保公司將迎來重要變動。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 534.302,
+      "endTime": 540.516,
+      "body": "Eine aktuelle Auswertung des Vergleichsportals Verivox zeigt überraschende Zahlen für den Jahreswechsel. （（回顧）比較網站 Verivox 的最新統計，顯示了跨年之際令人驚訝的數字。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 541.616,
+      "endTime": 547.928,
+      "body": "Während mindestens zwanzig Kassen ihren Zusatzbeitrag senken, erhöhen zehn Anbieter ihre Preise. （（回顧）相較於至少二十家健保公司調降附加保費，有十家業者調漲了價格。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 549.028,
+      "endTime": 555.216,
+      "body": "Achtundvierzig weitere Kassen halten ihren Beitrag stabil, darunter auch die Techniker Krankenkasse. （（回顧）另外四十八家健保公司維持保費不變，其中包括規模最大的 Techniker Krankenkasse。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 556.316,
+      "endTime": 561.232,
+      "body": "Durch eine Senkung sparen Durchschnittsverdiener bis zu zweihundertdreißig Euro pro Jahr. （（回顧）透過這波調降，一般收入者每年最高可省下兩百三十歐元。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 562.332,
+      "endTime": 567.964,
+      "body": "Die Beitragssätze unterscheiden sich stark, sodass sich ein Wechsel zu einer günstigen Kasse lohnen kann. （（回顧）各家費率差距很大，因此換到比較划算的健保公司可能很值得。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 569.064,
+      "endTime": 575.506,
+      "body": "Rund fünfundneunzig Prozent der medizinischen Leistungen sind nämlich gesetzlich festgelegt und überall gleich. （（回顧）因為大約百分之九十五的醫療給付內容都是法律規定好的，在哪一家都一樣。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 576.606,
+      "endTime": 582.822,
+      "body": "Außerdem lohnt sich ein Blick auf Zusatzleistungen wie professionelle Zahnreinigungen oder Reiseimpfungen. （（回顧）此外也值得留意附加給付，例如專業洗牙或旅遊疫苗。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 583.922,
+      "endTime": 589.918,
+      "body": "Falls deine Kasse eine Erhöhung beschließt, hast du ein besonderes Recht zur Kündigung bis Ende Januar. （（回顧）萬一你的健保公司決定調漲，你在明年一月底前享有特別解約權。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 591.018,
+      "endTime": 598.638,
+      "body": "Viele Versicherte warten jedoch vergeblich auf einen Brief, weil die Informationspflicht erst kurz vor Weihnachten zurückkam. （（回顧）然而許多投保人可能會白等通知信，因為個別通知義務在聖誕節前不久才剛恢復。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 599.738,
+      "endTime": 605.561,
+      "body": "Prüfe deshalb den neuen Beitragssatz selbst und nutze bei Bedarf dein Sonderkündigungsrecht rechtzeitig. （（回顧）因此請自行查詢新的保費費率，並視需要及早行使特別解約權。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 608.771,
+      "endTime": 616.325,
+      "body": "Und wie wählst du deine Krankenkasse aus — schaust du vor allem auf den Beitrag oder auf Extras wie Zahnreinigungen? （那你平常怎麼挑選健保公司呢——你主要看保費價格，還是看洗牙這類額外福利？）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 621.915,
+      "endTime": 627.981,
+      "body": "Also ich vergleiche einmal im Jahr den Zusatzbeitrag und alle wichtigen Zusatzleistungen. （我的話，我每年會比較一次附加保費跟所有重要的附加給付。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 629.081,
+      "endTime": 636.379,
+      "body": "Falls eine Kasse teurer wird, nutze ich sofort mein Sonderkündigungsrecht und wechsle zu einer günstigen Alternative. （萬一哪家健保公司變貴了，我就會立刻行使特別解約權，換到更划算的替代方案。）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 637.629,
+      "endTime": 650.251,
+      "body": "跨年前記得把健保跟各種合約都順手檢視一遍，省下來的錢剛好拿來買張車票去旅行！這就是今天的小安與 Lukas，我們下集見！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 651.251,
+      "endTime": 656.263,
+      "body": "Ich wünsche euch noch einen entspannten Sonntag und bis zum nächsten Mal! Tschüss! （祝大家有個放鬆的星期日，我們下次見！掰掰！）"
+    }
+  ]
+}
