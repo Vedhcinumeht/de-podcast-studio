@@ -1,0 +1,877 @@
+{
+  "episode_id": "ep008_strom_gas_stromzaehler_2027",
+  "title": "EP08｜德國電費要降、瓦斯卻漲近 9%？跨年夜記得衝地下室拍電錶，省錢單字一次學",
+  "subtitle": "Alltagsgespräch Deutschland 2026: Stromsteuer sinkt, Gas wird teurer & Stromzähler an Silvester ablesen",
+  "level": "A2 → B1 慢速逐句日常對話",
+  "date": "2026-12-28",
+  "source_urls": [
+    "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/energiepreise-zum-jahreswechsel-strom-wird-guenstiger-gas-teurer-accg-201808780.html",
+    "https://www.t-online.de/finanzen/aktuelles/id_101594142/strom-wird-guenstiger-gas-teurer-das-steckt-dahinter.html",
+    "https://www.chip.de/news/geld-finanzen-recht/unbedingt-stromzaehler-ablesen-warum-es-ausgerechnet-an-silvester-wichtig-ist_76308afa-5cd8-43e4-8637-5ed43fc1e4ca.html",
+    "https://www.verbraucherzentrale.de/wissen/energie/preise-tarife-anbieterwechsel/stromsteuersenkung-wie-viel-sparen-haushalte-wirklich-127336",
+    "https://www.swm.de/unternehmen/presse/pressemitteilungen/2026/12-2026/swm-preise-2027",
+    "https://deutsche-energien-partner.de/stromsteuer-2027/"
+  ],
+  "section_titles": {
+    "intro": "1. 開場直擊跨年夜拍電錶任務",
+    "story_slow": "2. 2027 電費與瓦斯價格實況（慢速逐句）",
+    "breakdown": "3. 台灣抄錶文化對比、B1 句型與單字拼讀",
+    "story_normal": "4. 完整回顧（自然清楚語速）",
+    "challenge": "5. 互動問答與道別"
+  },
+  "grammar_focus": {
+    "title": "日常聊天現學現賣的 B1 句型：obwohl（雖然⋯⋯但是⋯⋯）＋ sonst（否則／不然⋯⋯）",
+    "points": [
+      {
+        "pattern": "Obwohl + 主詞 + ... + 動詞（句尾）, 動詞（V2）+ 主詞 + ...",
+        "explanation_tw": "用來表達「雖然前面這樣，但是後面卻反過來」的讓步轉折。obwohl 子句動詞要丟到句尾，後面主要子句的動詞緊接在逗號後面。",
+        "example_de": "Obwohl viele Grundversorger den Strompreis erhöhen, sinken die Stromkosten im Schnitt um knapp zwei Prozent.",
+        "example_tw": "雖然許多基本供應業者調漲電價，但電費平均反而下降近百分之二。"
+      },
+      {
+        "pattern": "Sonst + 動詞（V2）+ 主詞 + ...",
+        "explanation_tw": "超實用的生活提醒副詞「否則／不然⋯⋯」。sonst 佔住句首第一位，第二格馬上就要接變化過的動詞，主詞往後移到第三位！",
+        "example_de": "Sonst darf der Anbieter deinen Verbrauch einfach schätzen.",
+        "example_tw": "不然業者就可以直接估算你的用電量。"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "german": "der Stromzähler, die Stromzähler",
+      "gender": "der",
+      "ipa": "/ˈʃtʁoːmˌtsɛːlɐ/",
+      "meaning_tw": "電錶（租屋跨年必備名詞，含 Ä A-Umlaut）",
+      "example_de": "An Silvester lese ich meinen Stromzähler selbst ab.",
+      "example_tw": "跨年夜我自己去讀電錶數字。",
+      "anki_clip_name": "vocab_01_stromzaehler"
+    },
+    {
+      "german": "ablesen",
+      "gender": "verb",
+      "ipa": "/ˈapˌleːzn̩/",
+      "meaning_tw": "讀取、抄錶（可分動詞：ich lese ... ab）",
+      "example_de": "Bitte lies den Stand genau ab.",
+      "example_tw": "請準確讀出度數。",
+      "anki_clip_name": "vocab_02_ablesen"
+    },
+    {
+      "german": "die Stromsteuer, die Stromsteuern",
+      "gender": "die",
+      "ipa": "/ˈʃtʁoːmˌʃtɔɪ̯ɐ/",
+      "meaning_tw": "電力稅（2027 年調降至歐盟最低標準）",
+      "example_de": "Ab Januar sinkt die Stromsteuer für alle Haushalte.",
+      "example_tw": "從一月開始，所有家庭的電力稅都會調降。",
+      "anki_clip_name": "vocab_03_stromsteuer"
+    },
+    {
+      "german": "das Erdgas",
+      "gender": "das",
+      "ipa": "/ˈeːɐ̯tˌɡaːs/",
+      "meaning_tw": "天然氣、瓦斯（不可數名詞，冬天暖氣主來源）",
+      "example_de": "Viele Wohnungen heizen im Winter mit Erdgas.",
+      "example_tw": "許多公寓冬天是用天然氣開暖氣。",
+      "anki_clip_name": "vocab_04_erdgas"
+    },
+    {
+      "german": "schätzen",
+      "gender": "verb",
+      "ipa": "/ˈʃɛtsn̩/",
+      "meaning_tw": "估算、猜測（沒抄錶會被業者估價，含 Ä A-Umlaut）",
+      "example_de": "Sonst darf der Anbieter deinen Verbrauch einfach schätzen.",
+      "example_tw": "不然業者就可以直接估算你的用電量。",
+      "anki_clip_name": "vocab_05_schaetzen"
+    },
+    {
+      "german": "die Rückzahlung, die Rückzahlungen",
+      "gender": "die",
+      "ipa": "/ˈʁʏkˌtsaːlʊŋ/",
+      "meaning_tw": "退款、多繳退還（年度帳單好消息，含 Ü U-Umlaut）",
+      "example_de": "Ich hoffe im Sommer auf eine schöne Rückzahlung.",
+      "example_tw": "我希望夏天能收到一筆不錯的退款。",
+      "anki_clip_name": "vocab_06_rueckzahlung"
+    },
+    {
+      "german": "größer",
+      "gender": "adj",
+      "ipa": "/ˈɡʁøːsɐ/",
+      "meaning_tw": "更大的（含 Ö O-Umlaut 與 ß scharfes S 雙重拼讀）",
+      "example_de": "Die Unterschiede beim Gaspreis werden nächstes Jahr größer.",
+      "example_tw": "明年瓦斯價格的差距會變得更大。",
+      "anki_clip_name": "vocab_07_groesser"
+    },
+    {
+      "german": "die Nachzahlung, die Nachzahlungen",
+      "gender": "die",
+      "ipa": "/ˈnaːxˌtsaːlʊŋ/",
+      "meaning_tw": "補繳費用（德國租屋族最怕收到的年度帳單詞）",
+      "example_de": "Mit einem Foto vermeidest du eine hohe Nachzahlung.",
+      "example_tw": "拍一張照片，就能避免高額的補繳帳單。",
+      "anki_clip_name": "vocab_08_nachzahlung"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s01",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "excited",
+      "text": "哈囉大家好，我是小安！跨年夜除了倒數跟放煙火，今年德國人還多了件超現實的小任務，就是要衝去地下室拍電錶！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認破音字「倒數」（dào shǔ）與「還多」（hái duō）及「小任務」讀音自然；無三聲疊字異常"
+      }
+    },
+    {
+      "id": "s02",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Hallo zusammen! Ich bin Lukas.",
+      "translation_zh": "大家好！我是 Lukas。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s03",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "curious",
+      "rate": 0.78,
+      "text": "Hast du dir schon einen Termin für deinen Stromzähler an Silvester gemacht?",
+      "translation_zh": "你已經在行事曆排好跨年夜要去抄電錶的時間了嗎？",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s04",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.78,
+      "text": "Ab Januar wird Strom zwar günstiger, aber Gas leider deutlich teurer, okay?",
+      "translation_zh": "從一月開始電費雖然會變便宜，但瓦斯可惜會明顯變貴，懂嗎？",
+      "intonation": [
+        {
+          "match": "okay?",
+          "contour": "(0%,+0%) (50%,+10%) (100%,+28%)"
+        }
+      ],
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s05",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "shocked",
+      "text": "什麼！電費變便宜，結果瓦斯卻漲價，跨年夜還得自己拿手機去拍電錶？馬上來聽發生什麼大事！",
+      "pause_after_ms": 1050,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「還得」（hái děi）為安全高頻搭配；「拿手機」「拍電錶」無三聲疊字異常"
+      }
+    },
+    {
+      "id": "s06",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Zum Jahreswechsel zweitausendsiebenundzwanzig sinkt in Deutschland die Stromsteuer auf null Komma eins Cent pro Kilowattstunde.",
+      "translation_zh": "在二零二七年跨年之際，德國的電力稅將調降至每度電零點一歐分。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s07",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Eine neue Auswertung des Portals Verivox zeigt deshalb spannende Preisunterschiede zwischen Strom und Erdgas.",
+      "translation_zh": "比較網站 Verivox 的最新統計，因此顯示了電費與天然氣之間令人意外的價格差異。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s08",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Obwohl viele Grundversorger den Strompreis erhöhen, sinken die Stromkosten im Schnitt um knapp zwei Prozent.",
+      "translation_zh": "雖然許多基本供應業者調漲電價，但電費平均反而下降將近百分之二。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s09",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Ein Haushalt mit viertausend Kilowattstunden zahlt statt eintausendfünfhundertsiebenundneunzig nur noch eintausendfünfhundertdreiundsechzig Euro.",
+      "tts_text": "Ein Haushalt mit viertausend Kilowattstunden zahlt statt eintausend fünfhundert siebenundneunzig nur noch eintausend fünfhundert dreiundsechzig Euro.",
+      "translation_zh": "年用電四千度的家庭，年費將從一千五百九十七歐元降到一千五百六十三歐元。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s10",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Beim Erdgas sieht es dagegen ganz anders aus, denn fast zwei Drittel der Anbieter erhöhen ihre Preise.",
+      "translation_zh": "相比之下，天然氣的情況就完全不同，因為將近三分之二的業者都在調漲價格。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s11",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Im Bundesschnitt wird Gas um knapp neun Prozent teurer, was bei einem großen Haushalt zweihundertdreißig Euro mehr kostet.",
+      "translation_zh": "全國平均瓦斯價格調漲近百分之九，對用氣量大的家庭而言每年要多付兩百三十歐元。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s12",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Die Unterschiede bei den Energiekosten werden also deutlich größer, vor allem wegen höherer Beschaffungskosten und Netzgebühren.",
+      "translation_zh": "因此能源帳單的差距會變得明顯更大，主因是採購成本與電網輸送費用上升。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s13",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Eine gute Nachricht gibt es für München, weil die Stadtwerke München den Gaspreis vorerst stabil halten.",
+      "translation_zh": "不過對慕尼黑有個好消息，因為慕尼黑市政公用事業公司目前維持瓦斯價格不變。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s14",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Verbraucherschützer raten jetzt allen Haushalten, an Silvester den Stromzähler abzulesen und ein klares Foto zu machen.",
+      "translation_zh": "消保團體現在建議所有家庭，在跨年那天自行抄寫電錶並拍下清楚照片。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s15",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_ironic",
+      "rate": 0.74,
+      "text": "Sonst darf der Anbieter deinen Verbrauch einfach schätzen und teilt den Strom nur rechnerisch auf das Jahr auf.",
+      "translation_zh": "不然業者就可以直接估算你的用電量，只按比例去分配整年的電費。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s16",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "So vermeidest du eine böse Überraschung und sicherst dir bei der nächsten Abrechnung vielleicht eine Rückzahlung.",
+      "translation_zh": "這樣就能避免令人頭痛的意外，說不定下次年度結算時還能拿到一筆退款。",
+      "pause_after_ms": 1350
+    },
+    {
+      "id": "s17",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "shocked",
+      "text": "在台灣都是台電定期來幫我們抄電錶，電費單也兩個月來一張！沒想到在德國住戶跨年還要自己衝地下室拍電錶！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「還要」（hái yào）為安全搭配；確認「抄電錶」「兩個月」「衝地下室」讀音自然"
+      }
+    },
+    {
+      "id": "s18a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Stimmt! Viele Leute gehen am Silvesterabend wirklich noch kurz in den Keller.",
+      "translation_zh": "沒錯！很多人跨年晚上真的還會順手跑一趟地下室。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s18b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.77,
+      "text": "Ein Foto mit der Zählernummer dauert nur eine Minute und kann später viele Probleme sparen.",
+      "translation_zh": "拍一張含電錶編號的照片只要一分鐘，之後可以省下超多問題與麻煩。",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s19",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "今天第一個核心名詞就是「電錶」，它是陽性名詞，裡面藏著一個帶兩點的特殊母音，我們慢速拼一次：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「藏著」（cáng zhe）讀音自然；確認「陽性名詞」「電錶」「帶兩點」無異常"
+      }
+    },
+    {
+      "id": "s20",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "der Stromzähler. An Silvester lese ich meinen Stromzähler selbst ab.",
+      "translation_zh": "電錶。跨年夜我自己去讀電錶數字。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4200,
+      "anki_clip_name": "vocab_01_stromzaehler",
+      "vocab_drill": {
+        "phrase": "der Stromzähler",
+        "spell": "Stromzähler",
+        "letter_gap_ms": 350,
+        "example": "An Silvester lese ich meinen Stromzähler selbst ab."
+      }
+    },
+    {
+      "id": "s21",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "剛才例句裡出現了一個超實用的可分動詞「讀取、抄錶」，用的時候字首會被拆到句尾！一起拼看看：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「可分動詞」「讀取」「字首」「句尾」讀音自然；無破音字與三聲疊字異常"
+      }
+    },
+    {
+      "id": "s22",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "ablesen. Bitte lies den Stand genau ab.",
+      "translation_zh": "讀取、抄錶。請準確讀出度數。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4000,
+      "anki_clip_name": "vocab_02_ablesen",
+      "vocab_drill": {
+        "phrase": "ablesen",
+        "spell": "ablesen",
+        "letter_gap_ms": 350,
+        "example": "Bitte lies den Stand genau ab."
+      }
+    },
+    {
+      "id": "s23",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "順便收下今天第一個轉折句型！想表達「雖然⋯⋯但是⋯⋯」，前半句動詞丟到句尾，逗號後面立刻接動詞：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「轉折句型」「逗號」「立刻」讀音自然；無三聲疊字與破音字異常"
+      }
+    },
+    {
+      "id": "s24",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Obwohl viele Grundversorger den Strompreis erhöhen, sinken die Stromkosten im Schnitt um knapp zwei Prozent.",
+      "translation_zh": "雖然許多基本供應業者調漲電價，但電費平均反而下降近百分之二。（重點句型：obwohl 讓步子句動詞放句尾！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s25",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "為什麼這次很多業者漲價，平均電費卻降了？全靠政府從元旦起把「電力稅」大調降，從二點零五歐分砍到零點一歐分！聽怎麼拼：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "調降": "條降"
+        },
+        "notes": "破音字「調降」以全域規則「條降」鎖定 ㄊㄧㄠˊ ㄐㄧㄤˋ；「二點零五」與「砍到」讀音自然"
+      }
+    },
+    {
+      "id": "s26",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Stromsteuer. Ab Januar sinkt die Stromsteuer für alle Haushalte.",
+      "translation_zh": "電力稅。從一月開始，所有家庭的電力稅都會調降。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4200,
+      "anki_clip_name": "vocab_03_stromsteuer",
+      "vocab_drill": {
+        "phrase": "die Stromsteuer",
+        "spell": "Stromsteuer",
+        "letter_gap_ms": 350,
+        "example": "Ab Januar sinkt die Stromsteuer für alle Haushalte."
+      }
+    },
+    {
+      "id": "s27",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "電費靠減稅擋住了，但冬天開暖氣用的「天然氣、瓦斯」就沒這麼好運，全國近三分之二業者要調漲！記住它是中性名詞：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "調漲": "條漲"
+        },
+        "notes": "破音字「調漲」以全域規則「條漲」鎖定 ㄊㄧㄠˊ ㄓㄤˇ；「好運」與「中性名詞」讀音自然"
+      }
+    },
+    {
+      "id": "s28",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "das Erdgas. Viele Wohnungen heizen im Winter mit Erdgas.",
+      "translation_zh": "天然氣、瓦斯。許多公寓冬天是用天然氣開暖氣。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4200,
+      "anki_clip_name": "vocab_04_erdgas",
+      "vocab_drill": {
+        "phrase": "das Erdgas",
+        "spell": "Erdgas",
+        "letter_gap_ms": 350,
+        "example": "Viele Wohnungen heizen im Winter mit Erdgas."
+      }
+    },
+    {
+      "id": "s29",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "curious",
+      "text": "哇，瓦斯漲將近百分之九，用氣量大的家庭一年要多兩百三十歐元！那住在慕尼黑的朋友，今年冬天會不會也大失血？",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「將近」「會不會」「大失血」（dà shī xiě）讀音自然；無三聲疊字與破音字陷阱"
+      }
+    },
+    {
+      "id": "s30a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.77,
+      "text": "Für München gibt es zum Glück eine gute Nachricht!",
+      "translation_zh": "幸好對慕尼黑來說有個好消息！",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s30b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.76,
+      "text": "Die Stadtwerke München halten die Gaspreise über die Heizperiode stabil, und Strom wird im Januar sogar billiger.",
+      "translation_zh": "慕尼黑市政公用事業公司在整個供暖季都會維持瓦斯價格穩定，電費一月甚至還會更便宜。",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s31",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "太羨慕慕尼黑人了！不過不管是哪一家公司，跨年如果沒拍電錶，業者就有權直接用「估算」的方式。這個動詞裡有帶兩點的母音：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「羨慕」「估算」「有權」讀音自然；「哪一家」讀作 ㄋㄚˇ ㄧˋ ㄐㄧㄚ"
+      }
+    },
+    {
+      "id": "s32",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "schätzen. Sonst darf der Anbieter deinen Verbrauch einfach schätzen.",
+      "translation_zh": "估算、猜測。不然業者就可以直接估算你的用電量。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4200,
+      "anki_clip_name": "vocab_05_schaetzen",
+      "vocab_drill": {
+        "phrase": "schätzen",
+        "spell": "schätzen",
+        "letter_gap_ms": 350,
+        "example": "Sonst darf der Anbieter deinen Verbrauch einfach schätzen."
+      }
+    },
+    {
+      "id": "s33",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "在德國電費是每個月先預付固定金額，年底多退少補。大家都最期待收到的好消息就是「退款」，裡面有另一種帶兩點的母音：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「預付」「多退少補」「期待」「退款」讀音自然；無三聲疊字與破音字異常"
+      }
+    },
+    {
+      "id": "s34",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Rückzahlung. Ich hoffe im Sommer auf eine schöne Rückzahlung.",
+      "translation_zh": "退款、多繳退還。我希望夏天能收到一筆不錯的退款。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4200,
+      "anki_clip_name": "vocab_06_rueckzahlung",
+      "vocab_drill": {
+        "phrase": "die Rückzahlung",
+        "spell": "Rückzahlung",
+        "letter_gap_ms": 350,
+        "example": "Ich hoffe im Sommer auf eine schöne Rückzahlung."
+      }
+    },
+    {
+      "id": "s35",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "再來收一個超讚的比較級形容詞「更大的」！一次收集到第三種帶兩點的母音，加上德文專屬特殊字母，聽清楚怎麼拼：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「比較級」「收集」「專屬」「特殊」讀音自然；無破音字異常"
+      }
+    },
+    {
+      "id": "s36",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "größer. Die Unterschiede beim Gaspreis werden nächstes Jahr größer.",
+      "translation_zh": "更大的。明年瓦斯價格的差距會變得更大。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4200,
+      "anki_clip_name": "vocab_07_groesser",
+      "vocab_drill": {
+        "phrase": "größer",
+        "spell": "größer",
+        "letter_gap_ms": 350,
+        "example": "Die Unterschiede beim Gaspreis werden nächstes Jahr größer."
+      }
+    },
+    {
+      "id": "s37",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "有退款當然就有相反的詞！德國租屋族最怕信箱收到這張「補繳費用」帳單，記住跟剛才的退款只差在字首：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「補繳」（bǔ jiǎo）與「只差在」（zhǐ chā zài）讀音自然；無三聲疊字異常"
+      }
+    },
+    {
+      "id": "s38",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Nachzahlung. Mit einem Foto vermeidest du eine hohe Nachzahlung.",
+      "translation_zh": "補繳費用。拍一張照片，就能避免高額的補繳帳單。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4200,
+      "anki_clip_name": "vocab_08_nachzahlung",
+      "vocab_drill": {
+        "phrase": "die Nachzahlung",
+        "spell": "Nachzahlung",
+        "letter_gap_ms": 350,
+        "example": "Mit einem Foto vermeidest du eine hohe Nachzahlung."
+      }
+    },
+    {
+      "id": "s39",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "最後把今天第二個超萬用句型學起來！想提醒朋友「否則、不然就會⋯⋯」，這個副詞放句首，第二格立刻要放動詞：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「否則」「副詞」「句首」「立刻」讀音自然；無破音字與三聲疊字異常"
+      }
+    },
+    {
+      "id": "s40",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Sonst darf der Anbieter deinen Verbrauch einfach schätzen.",
+      "translation_zh": "不然業者就可以直接估算你的用電量。（重點句型：sonst 放句首，第二格立刻接動詞！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 4200
+    },
+    {
+      "id": "s41",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "拍完電錶記得連同電錶編號一起拍清楚，照片留到下次結算。現在就用自然語速再把整篇新聞聽一次，看看自己聽懂了幾成！",
+      "pause_after_ms": 1050,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「連同」「編號」「留到」「自然語速」讀音自然；無三聲疊字異常"
+      }
+    },
+    {
+      "id": "s42",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Zum Jahreswechsel zweitausendsiebenundzwanzig sinkt in Deutschland die Stromsteuer auf null Komma eins Cent pro Kilowattstunde.",
+      "translation_zh": "（回顧）在二零二七年跨年之際，德國的電力稅將調降至每度電零點一歐分。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s43",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Eine neue Auswertung des Portals Verivox zeigt deshalb spannende Preisunterschiede zwischen Strom und Erdgas.",
+      "translation_zh": "（回顧）比較網站 Verivox 的最新統計，因此顯示了電費與天然氣之間令人意外的價格差異。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s44",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Obwohl viele Grundversorger den Strompreis erhöhen, sinken die Stromkosten im Schnitt um knapp zwei Prozent.",
+      "translation_zh": "（回顧）雖然許多基本供應業者調漲電價，但電費平均反而下降將近百分之二。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s45",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Ein Haushalt mit viertausend Kilowattstunden zahlt statt eintausendfünfhundertsiebenundneunzig nur noch eintausendfünfhundertdreiundsechzig Euro.",
+      "tts_text": "Ein Haushalt mit viertausend Kilowattstunden zahlt statt eintausend fünfhundert siebenundneunzig nur noch eintausend fünfhundert dreiundsechzig Euro.",
+      "translation_zh": "（回顧）年用電四千度的家庭，年費將從一千五百九十七歐元降到一千五百六十三歐元。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s46",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_amazed",
+      "rate": 0.84,
+      "text": "Beim Erdgas sieht es dagegen ganz anders aus, denn fast zwei Drittel der Anbieter erhöhen ihre Preise.",
+      "translation_zh": "（回顧）相比之下，天然氣的情況就完全不同，因為將近三分之二的業者都在調漲價格。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s47",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Im Bundesschnitt wird Gas um knapp neun Prozent teurer, was bei einem großen Haushalt zweihundertdreißig Euro mehr kostet.",
+      "translation_zh": "（回顧）全國平均瓦斯價格調漲近百分之九，對用氣量大的家庭而言每年要多付兩百三十歐元。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s48",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Die Unterschiede bei den Energiekosten werden also deutlich größer, vor allem wegen höherer Beschaffungskosten und Netzgebühren.",
+      "translation_zh": "（回顧）因此能源帳單的差距會變得明顯更大，主因是採購成本與電網輸送費用上升。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s49",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Eine gute Nachricht gibt es für München, weil die Stadtwerke München den Gaspreis vorerst stabil halten.",
+      "translation_zh": "（回顧）不過對慕尼黑有個好消息，因為慕尼黑市政公用事業公司目前維持瓦斯價格不變。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s50",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Verbraucherschützer raten jetzt allen Haushalten, an Silvester den Stromzähler abzulesen und ein klares Foto zu machen.",
+      "translation_zh": "（回顧）消保團體現在建議所有家庭，在跨年那天自行抄寫電錶並拍下清楚照片。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s51",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.84,
+      "text": "Sonst darf der Anbieter deinen Verbrauch einfach schätzen und teilt den Strom nur rechnerisch auf das Jahr auf.",
+      "translation_zh": "（回顧）不然業者就可以直接估算你的用電量，只按比例去分配整年的電費。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s52",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "So vermeidest du eine böse Überraschung und sicherst dir bei der nächsten Abrechnung vielleicht eine Rückzahlung.",
+      "translation_zh": "（回顧）這樣就能避免令人頭痛的意外，說不定下次年度結算時還能拿到一筆退款。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s53",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "curious",
+      "rate": 0.78,
+      "text": "Und wie machst du das an Silvester — liest du deinen Stromzähler regelmäßig ab oder hoffst du einfach auf eine Rückzahlung?",
+      "translation_zh": "那你跨年夜怎麼做呢——你會定期去抄電錶，還是乾脆碰運氣希望收到退款？",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s54a",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Also ich mache am Silvesterabend immer schnell ein Foto vom Stromzähler und schicke es per App an meinen Anbieter.",
+      "translation_zh": "我的話，我跨年晚上一定會快手拍一張電錶照片，用應用程式傳給供應商。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s54b",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Obwohl es nur zwei Minuten dauert, vermeide ich so eine böse Nachzahlung, sonst wird der Verbrauch nur geschätzt.",
+      "translation_zh": "雖然只要兩分鐘，但我這樣就能避免可怕的補繳帳單，不然用電量只會用估算的。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s55",
+      "section": "challenge",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "跨年夜出門看煙火之前，順手去地下室拍張電錶照片，給明年的自己一份安心！這就是今天的小安與 Lukas，我們下集見！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「順手」「地下室」「拍張」「安心」讀音自然；無破音字與三聲疊字異常"
+      }
+    },
+    {
+      "id": "s56",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.8,
+      "text": "Ich wünsche euch noch einen schönen Montag und eine gute Woche! Bis zum nächsten Mal! Tschüss!",
+      "translation_zh": "祝大家有個愉快的星期一，這週一切順利！我們下次見！掰掰！",
+      "pause_after_ms": 300
+    }
+  ]
+}
