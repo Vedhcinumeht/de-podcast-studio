@@ -41,6 +41,8 @@ german_replacements:
   "Standln": "Standeln"
   "Standl": "Standel"
   "Kripperlmarkt": "Kripperl-Markt"
+  # Verbs that DragonHD may misread as English names when spoken in isolation
+  "ablesen": "ab-lesen"
 
 # 2. German IPA Phoneme Overrides (used when Azure Speech / Google Neural2 SSML is enabled)
 german_ipa:

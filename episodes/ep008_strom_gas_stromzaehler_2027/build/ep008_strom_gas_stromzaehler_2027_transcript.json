@@ -1,0 +1,359 @@
+{
+  "version": "1.0.0",
+  "segments": [
+    {
+      "speaker": "小安",
+      "startTime": 3.4,
+      "endTime": 14.74,
+      "body": "哈囉大家好，我是小安！跨年夜除了倒數跟放煙火，今年德國人還多了件超現實的小任務，就是要衝去地下室拍電錶！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 15.74,
+      "endTime": 18.242,
+      "body": "Hallo zusammen! Ich bin Lukas. （大家好！我是 Lukas。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 19.342,
+      "endTime": 23.292,
+      "body": "Hast du dir schon einen Termin für deinen Stromzähler an Silvester gemacht? （你已經在行事曆排好跨年夜要去抄電錶的時間了嗎？）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 24.392,
+      "endTime": 29.964,
+      "body": "Ab Januar wird Strom zwar günstiger, aber Gas leider deutlich teurer, okay? （從一月開始電費雖然會變便宜，但瓦斯可惜會明顯變貴，懂嗎？）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 31.164,
+      "endTime": 41.068,
+      "body": "什麼！電費變便宜，結果瓦斯卻漲價，跨年夜還得自己拿手機去拍電錶？馬上來聽發生什麼大事！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 44.428,
+      "endTime": 52.74,
+      "body": "Zum Jahreswechsel zweitausendsiebenundzwanzig sinkt in Deutschland die Stromsteuer auf null Komma eins Cent pro Kilowattstunde. （在二零二七年跨年之際，德國的電力稅將調降至每度電零點一歐分。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 53.99,
+      "endTime": 61.806,
+      "body": "Eine neue Auswertung des Portals Verivox zeigt deshalb spannende Preisunterschiede zwischen Strom und Erdgas. （比較網站 Verivox 的最新統計，因此顯示了電費與天然氣之間令人意外的價格差異。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 63.056,
+      "endTime": 70.654,
+      "body": "Obwohl viele Grundversorger den Strompreis erhöhen, sinken die Stromkosten im Schnitt um knapp zwei Prozent. （雖然許多基本供應業者調漲電價，但電費平均反而下降將近百分之二。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 71.904,
+      "endTime": 80.986,
+      "body": "Ein Haushalt mit viertausend Kilowattstunden zahlt statt eintausendfünfhundertsiebenundneunzig nur noch eintausendfünfhundertdreiundsechzig Euro. （年用電四千度的家庭，年費將從一千五百九十七歐元降到一千五百六十三歐元。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 82.236,
+      "endTime": 88.936,
+      "body": "Beim Erdgas sieht es dagegen ganz anders aus, denn fast zwei Drittel der Anbieter erhöhen ihre Preise. （相比之下，天然氣的情況就完全不同，因為將近三分之二的業者都在調漲價格。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 90.186,
+      "endTime": 98.494,
+      "body": "Im Bundesschnitt wird Gas um knapp neun Prozent teurer, was bei einem großen Haushalt zweihundertdreißig Euro mehr kostet. （全國平均瓦斯價格調漲近百分之九，對用氣量大的家庭而言每年要多付兩百三十歐元。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 99.744,
+      "endTime": 107.876,
+      "body": "Die Unterschiede bei den Energiekosten werden also deutlich größer, vor allem wegen höherer Beschaffungskosten und Netzgebühren. （因此能源帳單的差距會變得明顯更大，主因是採購成本與電網輸送費用上升。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 109.126,
+      "endTime": 116.028,
+      "body": "Eine gute Nachricht gibt es für München, weil die Stadtwerke München den Gaspreis vorerst stabil halten. （不過對慕尼黑有個好消息，因為慕尼黑市政公用事業公司目前維持瓦斯價格不變。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 117.278,
+      "endTime": 124.958,
+      "body": "Verbraucherschützer raten jetzt allen Haushalten, an Silvester den Stromzähler abzulesen und ein klares Foto zu machen. （消保團體現在建議所有家庭，在跨年那天自行抄寫電錶並拍下清楚照片。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 126.208,
+      "endTime": 133.606,
+      "body": "Sonst darf der Anbieter deinen Verbrauch einfach schätzen und teilt den Strom nur rechnerisch auf das Jahr auf. （不然業者就可以直接估算你的用電量，只按比例去分配整年的電費。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 134.856,
+      "endTime": 141.466,
+      "body": "So vermeidest du eine böse Überraschung und sicherst dir bei der nächsten Abrechnung vielleicht eine Rückzahlung. （這樣就能避免令人頭痛的意外，說不定下次年度結算時還能拿到一筆退款。）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 144.826,
+      "endTime": 155.374,
+      "body": "在台灣都是台電定期來幫我們抄電錶，電費單也兩個月來一張！沒想到在德國住戶跨年還要自己衝地下室拍電錶！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 156.374,
+      "endTime": 161.68,
+      "body": "Stimmt! Viele Leute gehen am Silvesterabend wirklich noch kurz in den Keller. （沒錯！很多人跨年晚上真的還會順手跑一趟地下室。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 162.78,
+      "endTime": 168.292,
+      "body": "Ein Foto mit der Zählernummer dauert nur eine Minute und kann später viele Probleme sparen. （拍一張含電錶編號的照片只要一分鐘，之後可以省下超多問題與麻煩。）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 169.492,
+      "endTime": 179.093,
+      "body": "今天第一個核心名詞就是「電錶」，它是陽性名詞，裡面藏著一個帶兩點的特殊母音，我們慢速拼一次："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 180.093,
+      "endTime": 196.798,
+      "body": "der Stromzähler. An Silvester lese ich meinen Stromzähler selbst ab. （電錶。跨年夜我自己去讀電錶數字。） ［拼讀：S · T · R · O · M · Z · Ä (A-Umlaut) · H · L · E · R］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 201.588,
+      "endTime": 211.608,
+      "body": "剛才例句裡出現了一個超實用的可分動詞「讀取、抄錶」，用的時候字首會被拆到句尾！一起拼看看："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 212.608,
+      "endTime": 223.451,
+      "body": "ablesen. Bitte lies den Stand genau ab. （讀取、抄錶。請準確讀出度數。） ［拼讀：A · B · L · E · S · E · N］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 228.041,
+      "endTime": 237.995,
+      "body": "順便收下今天第一個轉折句型！想表達「雖然⋯⋯但是⋯⋯」，前半句動詞丟到句尾，逗號後面立刻接動詞："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 238.995,
+      "endTime": 246.271,
+      "body": "Obwohl viele Grundversorger den Strompreis erhöhen, sinken die Stromkosten im Schnitt um knapp zwei Prozent. （雖然許多基本供應業者調漲電價，但電費平均反而下降近百分之二。（重點句型：obwohl 讓步子句動詞放句尾！））"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 251.861,
+      "endTime": 264.679,
+      "body": "為什麼這次很多業者漲價，平均電費卻降了？全靠政府從元旦起把「電力稅」大調降，從二點零五歐分砍到零點一歐分！聽怎麼拼："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 265.679,
+      "endTime": 282.059,
+      "body": "die Stromsteuer. Ab Januar sinkt die Stromsteuer für alle Haushalte. （電力稅。從一月開始，所有家庭的電力稅都會調降。） ［拼讀：S · T · R · O · M · S · T · E · U · E · R］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 286.849,
+      "endTime": 298.889,
+      "body": "電費靠減稅擋住了，但冬天開暖氣用的「天然氣、瓦斯」就沒這麼好運，全國近三分之二業者要調漲！記住它是中性名詞："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 299.889,
+      "endTime": 312.456,
+      "body": "das Erdgas. Viele Wohnungen heizen im Winter mit Erdgas. （天然氣、瓦斯。許多公寓冬天是用天然氣開暖氣。） ［拼讀：E · R · D · G · A · S］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 317.246,
+      "endTime": 328.72,
+      "body": "哇，瓦斯漲將近百分之九，用氣量大的家庭一年要多兩百三十歐元！那住在慕尼黑的朋友，今年冬天會不會也大失血？"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 329.72,
+      "endTime": 332.62,
+      "body": "Für München gibt es zum Glück eine gute Nachricht! （幸好對慕尼黑來說有個好消息！）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 333.72,
+      "endTime": 341.516,
+      "body": "Die Stadtwerke München halten die Gaspreise über die Heizperiode stabil, und Strom wird im Januar sogar billiger. （慕尼黑市政公用事業公司在整個供暖季都會維持瓦斯價格穩定，電費一月甚至還會更便宜。）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 342.716,
+      "endTime": 354.272,
+      "body": "太羨慕慕尼黑人了！不過不管是哪一家公司，跨年如果沒拍電錶，業者就有權直接用「估算」的方式。這個動詞裡有帶兩點的母音："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 355.272,
+      "endTime": 369.037,
+      "body": "schätzen. Sonst darf der Anbieter deinen Verbrauch einfach schätzen. （估算、猜測。不然業者就可以直接估算你的用電量。） ［拼讀：S · C · H · Ä (A-Umlaut) · T · Z · E · N］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 373.827,
+      "endTime": 385.565,
+      "body": "在德國電費是每個月先預付固定金額，年底多退少補。大家都最期待收到的好消息就是「退款」，裡面有另一種帶兩點的母音："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 386.565,
+      "endTime": 402.927,
+      "body": "die Rückzahlung. Ich hoffe im Sommer auf eine schöne Rückzahlung. （退款、多繳退還。我希望夏天能收到一筆不錯的退款。） ［拼讀：R · Ü (U-Umlaut) · C · K · Z · A · H · L · U · N · G］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 407.717,
+      "endTime": 418.937,
+      "body": "再來收一個超讚的比較級形容詞「更大的」！一次收集到第三種帶兩點的母音，加上德文專屬特殊字母，聽清楚怎麼拼："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 419.937,
+      "endTime": 432.708,
+      "body": "größer. Die Unterschiede beim Gaspreis werden nächstes Jahr größer. （更大的。明年瓦斯價格的差距會變得更大。） ［拼讀：G · R · Ö (O-Umlaut) · ß (scharfes S) · E · R］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 437.498,
+      "endTime": 447.68,
+      "body": "有退款當然就有相反的詞！德國租屋族最怕信箱收到這張「補繳費用」帳單，記住跟剛才的退款只差在字首："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 448.68,
+      "endTime": 464.602,
+      "body": "die Nachzahlung. Mit einem Foto vermeidest du eine hohe Nachzahlung. （補繳費用。拍一張照片，就能避免高額的補繳帳單。） ［拼讀：N · A · C · H · Z · A · H · L · U · N · G］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 469.392,
+      "endTime": 480.486,
+      "body": "最後把今天第二個超萬用句型學起來！想提醒朋友「否則、不然就會⋯⋯」，這個副詞放句首，第二格立刻要放動詞："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 481.486,
+      "endTime": 485.148,
+      "body": "Sonst darf der Anbieter deinen Verbrauch einfach schätzen. （不然業者就可以直接估算你的用電量。（重點句型：sonst 放句首，第二格立刻接動詞！））"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 489.938,
+      "endTime": 502.08,
+      "body": "拍完電錶記得連同電錶編號一起拍清楚，照片留到下次結算。現在就用自然語速再把整篇新聞聽一次，看看自己聽懂了幾成！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 505.39,
+      "endTime": 512.624,
+      "body": "Zum Jahreswechsel zweitausendsiebenundzwanzig sinkt in Deutschland die Stromsteuer auf null Komma eins Cent pro Kilowattstunde. （（回顧）在二零二七年跨年之際，德國的電力稅將調降至每度電零點一歐分。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 513.724,
+      "endTime": 520.498,
+      "body": "Eine neue Auswertung des Portals Verivox zeigt deshalb spannende Preisunterschiede zwischen Strom und Erdgas. （（回顧）比較網站 Verivox 的最新統計，因此顯示了電費與天然氣之間令人意外的價格差異。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 521.598,
+      "endTime": 528.194,
+      "body": "Obwohl viele Grundversorger den Strompreis erhöhen, sinken die Stromkosten im Schnitt um knapp zwei Prozent. （（回顧）雖然許多基本供應業者調漲電價，但電費平均反而下降將近百分之二。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 529.294,
+      "endTime": 537.326,
+      "body": "Ein Haushalt mit viertausend Kilowattstunden zahlt statt eintausendfünfhundertsiebenundneunzig nur noch eintausendfünfhundertdreiundsechzig Euro. （（回顧）年用電四千度的家庭，年費將從一千五百九十七歐元降到一千五百六十三歐元。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 538.426,
+      "endTime": 544.518,
+      "body": "Beim Erdgas sieht es dagegen ganz anders aus, denn fast zwei Drittel der Anbieter erhöhen ihre Preise. （（回顧）相比之下，天然氣的情況就完全不同，因為將近三分之二的業者都在調漲價格。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 545.618,
+      "endTime": 553.06,
+      "body": "Im Bundesschnitt wird Gas um knapp neun Prozent teurer, was bei einem großen Haushalt zweihundertdreißig Euro mehr kostet. （（回顧）全國平均瓦斯價格調漲近百分之九，對用氣量大的家庭而言每年要多付兩百三十歐元。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 554.16,
+      "endTime": 561.334,
+      "body": "Die Unterschiede bei den Energiekosten werden also deutlich größer, vor allem wegen höherer Beschaffungskosten und Netzgebühren. （（回顧）因此能源帳單的差距會變得明顯更大，主因是採購成本與電網輸送費用上升。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 562.434,
+      "endTime": 568.258,
+      "body": "Eine gute Nachricht gibt es für München, weil die Stadtwerke München den Gaspreis vorerst stabil halten. （（回顧）不過對慕尼黑有個好消息，因為慕尼黑市政公用事業公司目前維持瓦斯價格不變。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 569.358,
+      "endTime": 576.46,
+      "body": "Verbraucherschützer raten jetzt allen Haushalten, an Silvester den Stromzähler abzulesen und ein klares Foto zu machen. （（回顧）消保團體現在建議所有家庭，在跨年那天自行抄寫電錶並拍下清楚照片。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 577.56,
+      "endTime": 583.86,
+      "body": "Sonst darf der Anbieter deinen Verbrauch einfach schätzen und teilt den Strom nur rechnerisch auf das Jahr auf. （（回顧）不然業者就可以直接估算你的用電量，只按比例去分配整年的電費。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 584.96,
+      "endTime": 590.576,
+      "body": "So vermeidest du eine böse Überraschung und sicherst dir bei der nächsten Abrechnung vielleicht eine Rückzahlung. （（回顧）這樣就能避免令人頭痛的意外，說不定下次年度結算時還能拿到一筆退款。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 593.786,
+      "endTime": 600.925,
+      "body": "Und wie machst du das an Silvester — liest du deinen Stromzähler regelmäßig ab oder hoffst du einfach auf eine Rückzahlung? （那你跨年夜怎麼做呢——你會定期去抄電錶，還是乾脆碰運氣希望收到退款？）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 606.515,
+      "endTime": 613.221,
+      "body": "Also ich mache am Silvesterabend immer schnell ein Foto vom Stromzähler und schicke es per App an meinen Anbieter. （我的話，我跨年晚上一定會快手拍一張電錶照片，用應用程式傳給供應商。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 614.321,
+      "endTime": 620.941,
+      "body": "Obwohl es nur zwei Minuten dauert, vermeide ich so eine böse Nachzahlung, sonst wird der Verbrauch nur geschätzt. （雖然只要兩分鐘，但我這樣就能避免可怕的補繳帳單，不然用電量只會用估算的。）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 622.191,
+      "endTime": 633.627,
+      "body": "跨年夜出門看煙火之前，順手去地下室拍張電錶照片，給明年的自己一份安心！這就是今天的小安與 Lukas，我們下集見！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 634.627,
+      "endTime": 641.061,
+      "body": "Ich wünsche euch noch einen schönen Montag und eine gute Woche! Bis zum nächsten Mal! Tschüss! （祝大家有個愉快的星期一，這週一切順利！我們下次見！掰掰！）"
+    }
+  ]
+}
