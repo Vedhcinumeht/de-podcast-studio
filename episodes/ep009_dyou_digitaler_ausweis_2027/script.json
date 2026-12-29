@@ -1,0 +1,869 @@
+{
+  "episode_id": "ep009_dyou_digitaler_ausweis_2027",
+  "title": "EP09｜德國身分證終於能存手機？元旦後數位皮夾上路，卻沒大頭照、臨檢還是得帶實體卡！",
+  "subtitle": "Alltagsgespräch Deutschland 2027: Die digitale Brieftasche „d-you“ startet am 2. Januar – aber ohne Lichtbild",
+  "level": "A2 → B1 慢速逐句日常對話",
+  "date": "2026-12-29",
+  "source_urls": [
+    "https://bmds.bund.de/themen/digitaler-staat/digitale-identitaeten/eudi-wallet",
+    "https://www.bundesregierung.de/breg-de/aktuelles/digitale-brieftasche-2431500",
+    "https://www.verbraucherzentrale.de/wissen/digitale-welt/datenschutz/dyouwallet-was-sie-zur-digitalen-brieftasche-wissen-muessen-95821",
+    "https://www.smartzone.de/personalausweis-d-you-wallet/",
+    "https://www.chip.de/news/geld-finanzen-recht/neue-ausweis-app-ab-2-januar-warum-sie-ihren-perso-trotzdem-einstecken-sollten_a5c86d33-7573-4fed-8420-ff0196a55067.html",
+    "https://www.zeit.de/gesellschaft/2026-12/digitale-brieftasche-eudi-wallet-d-you-verena-bentele-barrierefreiheit-gxe"
+  ],
+  "section_titles": {
+    "intro": "1. 開場直擊德國手機身分證",
+    "story_slow": "2. 數位皮夾上路實況（慢速逐句）",
+    "breakdown": "3. 台德數位生活對比、B1 句型與單字拼讀",
+    "story_normal": "4. 完整回顧（自然清楚語速）",
+    "challenge": "5. 互動問答與道別"
+  },
+  "grammar_focus": {
+    "title": "日常聊天現學現賣的 B1 句型：zwar ..., aber ...（雖然⋯⋯但⋯⋯）＋ ohne ... zu + Infinitiv（不必⋯⋯就能⋯⋯）",
+    "points": [
+      {
+        "pattern": "Zwar + 動詞（V2）+ 主詞 + ..., aber + 主詞 + 動詞（V2）+ ...",
+        "explanation_tw": "聊優缺點超好用的「雖然⋯⋯，但是⋯⋯」對比句型！zwar 可以放在句首或動詞後面，aber 接在逗號後面帶出轉折限制。",
+        "example_de": "Zwar lassen sich auch elektronische Aufenthaltstitel speichern, aber zum Start fehlt ausgerechnet das digitale Lichtbild.",
+        "example_tw": "雖然也能存入電子居留證，但剛上路卻偏偏少了數位大頭照。"
+      },
+      {
+        "pattern": "..., ohne + ... + zu + 動詞原形（Infinitiv）",
+        "explanation_tw": "表達「不必做某件事，就能⋯⋯」或「沒有⋯⋯就⋯⋯」。只要前後主詞是同一個人，就可以用 ohne ... zu 把句子接得超俐落！",
+        "example_de": "Du kannst also dein Alter zeigen, ohne deine Wohnadresse oder deinen vollen Namen zu verraten.",
+        "example_tw": "所以你可以證明自己的年齡，而不用洩露住家地址或全名。"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "german": "die Brieftasche, die Brieftaschen",
+      "gender": "die",
+      "ipa": "/ˈbʁiːfˌtaʃə/",
+      "meaning_tw": "皮夾、錢包（digitale Brieftasche 就是數位皮夾）",
+      "example_de": "Ab Januar kommt die digitale Brieftasche auf das Smartphone.",
+      "example_tw": "從一月開始，數位皮夾就會上線手機了。",
+      "anki_clip_name": "vocab_01_brieftasche"
+    },
+    {
+      "german": "der Ausweis, die Ausweise",
+      "gender": "der",
+      "ipa": "/ˈaʊ̯sˌvaɪ̯s/",
+      "meaning_tw": "證件、身分證（口語常簡稱 Perso）",
+      "example_de": "Bei einer Kontrolle brauchst du noch deinen echten Ausweis.",
+      "example_tw": "遇到臨檢時，你還是需要帶真正的實體身分證。",
+      "anki_clip_name": "vocab_02_ausweis"
+    },
+    {
+      "german": "freiwillig",
+      "gender": "adj",
+      "ipa": "/ˈfʁaɪ̯ˌvɪlɪç/",
+      "meaning_tw": "自願的、非強制的（反義詞：verpflichtend 強制的）",
+      "example_de": "Die neue App ist kostenlos und komplett freiwillig.",
+      "example_tw": "這款新應用程式免費，而且完全自願使用。",
+      "anki_clip_name": "vocab_03_freiwillig"
+    },
+    {
+      "german": "bestätigen",
+      "gender": "verb",
+      "ipa": "/bəˈʃtɛːtɪɡn̩/",
+      "meaning_tw": "確認、證實（含 Ä A-Umlaut）",
+      "example_de": "An der Kasse kannst du schnell dein Alter bestätigen.",
+      "example_tw": "在結帳櫃檯你可以快速確認自己的年齡。",
+      "anki_clip_name": "vocab_04_bestaetigen"
+    },
+    {
+      "german": "das Lichtbild, die Lichtbilder",
+      "gender": "das",
+      "ipa": "/ˈlɪçtˌbɪlt/",
+      "meaning_tw": "證件照、大頭照（官方文件常見用詞）",
+      "example_de": "Dem digitalen Ausweis fehlt zum Start noch das Lichtbild.",
+      "example_tw": "數位身分證剛上路時還缺少大頭照。",
+      "anki_clip_name": "vocab_05_lichtbild"
+    },
+    {
+      "german": "das Bürgeramt, die Bürgerämter",
+      "gender": "das",
+      "ipa": "/ˈbʏʁɡɐˌʔamt/",
+      "meaning_tw": "市民服務處、區公所（含 Ü U-Umlaut）",
+      "example_de": "Für den Termin im Bürgeramt nehme ich die Karte mit.",
+      "example_tw": "去市民服務處辦事，我會帶實體卡片。",
+      "anki_clip_name": "vocab_06_buergeramt"
+    },
+    {
+      "german": "der Führerschein, die Führerscheine",
+      "gender": "der",
+      "ipa": "/ˈfyːʁɐˌʃaɪ̯n/",
+      "meaning_tw": "駕照（含 Ü U-Umlaut）",
+      "example_de": "Später soll auch der Führerschein in der App liegen.",
+      "example_tw": "之後駕照預計也會放進這款應用程式裡。",
+      "anki_clip_name": "vocab_07_fuehrerschein"
+    },
+    {
+      "german": "löschen",
+      "gender": "verb",
+      "ipa": "/ˈlœʃn̩/",
+      "meaning_tw": "刪除、清除（含 Ö O-Umlaut）",
+      "example_de": "Bei Verlust kannst du deine Daten aus der Ferne löschen.",
+      "example_tw": "手機遺失時，你可以從遠端刪除你的資料。",
+      "anki_clip_name": "vocab_08_loeschen"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s01",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "excited",
+      "text": "哈囉大家好，我是小安！號稱紙本王國的德國，元旦過後竟然要推出手機版數位身分證了！以後真的可以不帶錢包出門嗎？",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「號稱」「紙本王國」「身分證」「真的」讀音自然；無破音字與三聲疊字異常"
+      }
+    },
+    {
+      "id": "s02",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Hallo zusammen! Ich bin Lukas.",
+      "translation_zh": "大家好！我是 Lukas。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s03",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "curious",
+      "rate": 0.78,
+      "text": "Hast du schon von unserer neuen digitalen Brieftasche gehört?",
+      "translation_zh": "你已經聽說我們新的數位皮夾了嗎？",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s04",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.78,
+      "text": "Die App startet bald, aber leider noch ohne Passfoto, okay?",
+      "translation_zh": "這款應用程式很快就要上線了，但可惜一開始還沒有大頭照，懂嗎？",
+      "intonation": [
+        {
+          "match": "okay?",
+          "contour": "(0%,+0%) (50%,+10%) (100%,+28%)"
+        }
+      ],
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s05",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "shocked",
+      "text": "等等，數位身分證沒有大頭照？這也太有德國風格了吧！馬上來聽這則最新消息！",
+      "pause_after_ms": 1050,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "「等等」在安全三聲疊字清單中，讀音自然；確認「風格」「最新消息」無破音字異常"
+      }
+    },
+    {
+      "id": "s06",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Ab dem zweiten Januar zweitausendsiebenundzwanzig startet in Deutschland eine neue staatliche App namens d-you.",
+      "translation_zh": "從二零二七年一月二日起，德國將推出一款名為 d-you 的全新官方應用程式。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s07",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Diese digitale Brieftasche bringt den Personalausweis und später auch den Führerschein direkt auf das Smartphone.",
+      "translation_zh": "這個數位皮夾會把身分證，以及之後的駕照，直接帶到智慧型手機上。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s08",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Die Nutzung ist komplett kostenlos und freiwillig, sodass niemand auf die klassische Plastikkarte verzichten muss.",
+      "translation_zh": "使用完全免費且自願，因此沒有人必須放棄傳統的塑膠實體卡。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s09",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Im Laufe des Jahres machen über fünfzig Partner mit, darunter die Deutsche Post, Krankenkassen und die Technische Universität München.",
+      "translation_zh": "今年之內將有超過五十家合作夥伴加入，包括德國郵政、健保公司以及慕尼黑工業大學。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s10",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Mit der App kannst du bald schnell dein Alter bestätigen oder Pakete und Briefe abholen.",
+      "translation_zh": "透過這款應用程式，你很快就能快速確認年齡，或是領取包裹與信件。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s11",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Ein großer Vorteil ist der Datenschutz, denn du teilst nur die Daten, die wirklich nötig sind.",
+      "translation_zh": "一大優點是資料保護，因為你只分享真正必要的資訊。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s12",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Du kannst also dein Alter zeigen, ohne deine Wohnadresse oder deinen vollen Namen zu verraten.",
+      "translation_zh": "所以你可以證明自己的年齡，而不用洩露住家地址或全名。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s13",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_ironic",
+      "rate": 0.74,
+      "text": "Zwar lassen sich auch elektronische Aufenthaltstitel speichern, aber zum Start fehlt ausgerechnet das digitale Lichtbild.",
+      "translation_zh": "雖然電子居留證也能存進去，但剛上路卻偏偏少了數位大頭照。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s14",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Ohne dieses Foto reicht der Ausweis auf dem Handy bei einer Polizeikontrolle leider noch nicht aus.",
+      "translation_zh": "少了這張照片，遇到警察臨檢時，手機上的身分證可惜還不足以通行。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s15",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Auch für einen persönlichen Termin im Bürgeramt musst du deshalb weiterhin deinen echten Ausweis mitbringen.",
+      "translation_zh": "因此就算親自預約去市民服務處辦事，你還是必須把真正的實體身分證帶去。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s16",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Wenn das Handy verloren geht, kannst du alle gespeicherten Daten aus der Ferne sicher löschen.",
+      "translation_zh": "如果手機弄丟了，你可以從遠端安全地刪除所有儲存的資料。",
+      "pause_after_ms": 1350
+    },
+    {
+      "id": "s17",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "台灣人早就習慣出門帶手機就夠了，看病有虛擬健保卡，領包裹報末三碼。在德國竟然連去公家機關都還要帶卡片！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「還要」（hái yào）為安全搭配；確認「虛擬健保卡」「末三碼」「公家機關」讀音自然"
+      }
+    },
+    {
+      "id": "s18a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Genau, für Deutschland ist das aber trotzdem ein riesiger Schritt.",
+      "translation_zh": "沒錯，但對德國來說這依然是一大步。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s18b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.77,
+      "text": "Und für Menschen aus Taiwan ist super praktisch, dass auch der elektronische Aufenthaltstitel funktioniert.",
+      "translation_zh": "而且對台灣人來說超實用的是，電子居留證也同樣支援。",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s19",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "真的！德國電子居留證也能存進去！我們先收第一個關鍵名詞「皮夾、錢包」，在新聞裡指數位皮夾，聽怎麼拼：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「電子居留證」「新聞裡」「指數位皮夾」讀音自然；無三聲疊字與破音字陷阱"
+      }
+    },
+    {
+      "id": "s20",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Brieftasche. Ab Januar kommt die digitale Brieftasche auf das Smartphone.",
+      "translation_zh": "皮夾、錢包。從一月開始，數位皮夾就會上線手機了。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4700,
+      "anki_clip_name": "vocab_01_brieftasche",
+      "vocab_drill": {
+        "phrase": "die Brieftasche",
+        "spell": "Brieftasche",
+        "letter_gap_ms": 350,
+        "example": "Ab Januar kommt die digitale Brieftasche auf das Smartphone."
+      }
+    },
+    {
+      "id": "s21",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "接著是最重要的「身分證、證件」，它是陽性名詞，德文口語很喜歡簡稱它。一起慢速拼一次：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「重要」（zhòng yào）、「身分證」、「陽性名詞」、「簡稱」讀音自然"
+      }
+    },
+    {
+      "id": "s22",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "der Ausweis. Bei einer Kontrolle brauchst du noch deinen echten Ausweis.",
+      "translation_zh": "證件、身分證。遇到臨檢時，你還是需要帶真正的實體身分證。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4700,
+      "anki_clip_name": "vocab_02_ausweis",
+      "vocab_drill": {
+        "phrase": "der Ausweis",
+        "spell": "Ausweis",
+        "letter_gap_ms": 350,
+        "example": "Bei einer Kontrolle brauchst du noch deinen echten Ausweis."
+      }
+    },
+    {
+      "id": "s23",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "很多聽眾會擔心是不是強制下載？官方強調完全免費而且「自願」。學這個實用形容詞，不用怕被強迫：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「強制」「強調」「自願」「強迫」讀音自然；無三聲疊字異常"
+      }
+    },
+    {
+      "id": "s24",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "freiwillig. Die neue App ist kostenlos und komplett freiwillig.",
+      "translation_zh": "自願的、非強制的。這款新應用程式免費，而且完全自願使用。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4200,
+      "anki_clip_name": "vocab_03_freiwillig",
+      "vocab_drill": {
+        "phrase": "freiwillig",
+        "spell": "freiwillig",
+        "letter_gap_ms": 350,
+        "example": "Die neue App ist kostenlos und komplett freiwillig."
+      }
+    },
+    {
+      "id": "s25",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "另外德國這次超重視隱私權，買酒只給店家看你滿十八歲，不會連地址都洩露！順便學這個超好用的句型「不必⋯⋯就能⋯⋯」：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「重視」「隱私權」「只給」（zhǐ gěi）、「洩露」讀音自然；無三聲疊字異常"
+      }
+    },
+    {
+      "id": "s26",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Du kannst also dein Alter zeigen, ohne deine Wohnadresse oder deinen vollen Namen zu verraten.",
+      "translation_zh": "所以你可以證明自己的年齡，而不用洩露住家地址或全名。（重點句型：ohne ... zu + 動詞原形！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s27",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "剛才提到的「確認、證實」也是日常超高頻動詞，裡面藏著帶兩點的特殊母音，一起聽清楚怎麼拼：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認破音字「藏著」（cáng zhe）與「高頻動詞」「帶兩點」讀音自然"
+      }
+    },
+    {
+      "id": "s28",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "bestätigen. An der Kasse kannst du schnell dein Alter bestätigen.",
+      "translation_zh": "確認、證實。在結帳櫃檯你可以快速確認自己的年齡。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4200,
+      "anki_clip_name": "vocab_04_bestaetigen",
+      "vocab_drill": {
+        "phrase": "bestätigen",
+        "spell": "bestätigen",
+        "letter_gap_ms": 350,
+        "example": "An der Kasse kannst du schnell dein Alter bestätigen."
+      }
+    },
+    {
+      "id": "s29",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "curious",
+      "text": "不過這次新聞最大的笑點，就是剛上路偏偏缺了「證件大頭照」！但德國人為什麼那麼在意這個呢？",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「笑點」「偏偏」「在意」讀音自然；無破音字與三聲疊字異常"
+      }
+    },
+    {
+      "id": "s30a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.77,
+      "text": "Ohne Lichtbild kann ein Polizist vor Ort nicht sofort erkennen, ob das Handy wirklich dir gehört.",
+      "translation_zh": "沒有大頭照，警察當場沒辦法立刻認出這支手機是不是真的屬於你。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s30b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.76,
+      "text": "Für die digitale Identität im Internet reicht die App aber schon jetzt.",
+      "translation_zh": "但用來在網路上進行數位身分驗證，這款應用程式現在就夠用了。",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s31",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "懂了！在官方文件裡，「大頭照、證件照」常寫成這個中性複合詞，來記起來：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「文件裡」「大頭照」「中性複合詞」讀音自然；無三聲疊字異常"
+      }
+    },
+    {
+      "id": "s32",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "das Lichtbild. Dem digitalen Ausweis fehlt zum Start noch das Lichtbild.",
+      "translation_zh": "證件照、大頭照。數位身分證剛上路時還缺少大頭照。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4700,
+      "anki_clip_name": "vocab_05_lichtbild",
+      "vocab_drill": {
+        "phrase": "das Lichtbild",
+        "spell": "Lichtbild",
+        "letter_gap_ms": 350,
+        "example": "Dem digitalen Ausweis fehlt zum Start noch das Lichtbild."
+      }
+    },
+    {
+      "id": "s33",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "這裡也藏著第二個超實用的轉折句型「雖然⋯⋯，但是⋯⋯」，特別適合分析一件事情的優缺點！聽一次：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認破音字「藏著」（cáng zhe）與「轉折句型」「優缺點」讀音自然"
+      }
+    },
+    {
+      "id": "s34",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Zwar lassen sich auch elektronische Aufenthaltstitel speichern, aber zum Start fehlt ausgerechnet das digitale Lichtbild.",
+      "translation_zh": "雖然電子居留證也能存進去，但剛上路卻偏偏少了數位大頭照。（重點句型：zwar ..., aber ... 對比轉折！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s35",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "在德國生活最常去的地方就是「市民服務處、區公所」，也是中性名詞，裡面有帶兩點的母音。一起拼一次：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「市民服務處」「區公所」「中性名詞」讀音自然；無破音字異常"
+      }
+    },
+    {
+      "id": "s36",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "das Bürgeramt. Für den Termin im Bürgeramt nehme ich die Karte mit.",
+      "translation_zh": "市民服務處、區公所。去市民服務處辦事，我會帶實體卡片。",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000,
+      "anki_clip_name": "vocab_06_buergeramt",
+      "vocab_drill": {
+        "phrase": "das Bürgeramt",
+        "spell": "Bürgeramt",
+        "letter_gap_ms": 350,
+        "example": "Für den Termin im Bürgeramt nehme ich die Karte mit."
+      }
+    },
+    {
+      "id": "s37",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "好消息是未來「駕照」也能一起塞進這個數位皮夾裡！它也是陽性名詞，裡面同樣有帶兩點的母音：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「塞進」（sāi jìn）、「皮夾裡」、「陽性名詞」讀音自然"
+      }
+    },
+    {
+      "id": "s38",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "der Führerschein. Später soll auch der Führerschein in der App liegen.",
+      "translation_zh": "駕照。之後駕照預計也會放進這款應用程式裡。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4700,
+      "anki_clip_name": "vocab_07_fuehrerschein",
+      "vocab_drill": {
+        "phrase": "der Führerschein",
+        "spell": "Führerschein",
+        "letter_gap_ms": 350,
+        "example": "Später soll auch der Führerschein in der App liegen."
+      }
+    },
+    {
+      "id": "s39",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "最後一個單字是手機時代必備動詞「刪除」，裡面藏著第三種帶兩點的母音！聽清楚怎麼唸：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認破音字「藏著」（cáng zhe）與「必備動詞」「刪除」讀音自然"
+      }
+    },
+    {
+      "id": "s40",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "löschen. Bei Verlust kannst du deine Daten aus der Ferne löschen.",
+      "translation_zh": "刪除、清除。手機遺失時，你可以從遠端刪除你的資料。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4700,
+      "anki_clip_name": "vocab_08_loeschen",
+      "vocab_drill": {
+        "phrase": "löschen",
+        "spell": "löschen",
+        "letter_gap_ms": 350,
+        "example": "Bei Verlust kannst du deine Daten aus der Ferne löschen."
+      }
+    },
+    {
+      "id": "s41",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "順帶提醒一下，想啟用這個數位皮夾，手機必須支援感應功能，而且系統不能太舊啊。現在用自然語速再把整篇聽一次！",
+      "pause_after_ms": 1050,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "使用自然語氣詞「啊」避免 TTS 生硬；確認「啟用」「感應功能」「太舊」讀音自然"
+      }
+    },
+    {
+      "id": "s42",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Ab dem zweiten Januar zweitausendsiebenundzwanzig startet in Deutschland eine neue staatliche App namens d-you.",
+      "translation_zh": "（回顧）從二零二七年一月二日起，德國將推出一款名為 d-you 的全新官方應用程式。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s43",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Diese digitale Brieftasche bringt den Personalausweis und später auch den Führerschein direkt auf das Smartphone.",
+      "translation_zh": "（回顧）這個數位皮夾會把身分證，以及之後的駕照，直接帶到智慧型手機上。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s44",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Die Nutzung ist komplett kostenlos und freiwillig, sodass niemand auf die klassische Plastikkarte verzichten muss.",
+      "translation_zh": "（回顧）使用完全免費且自願，因此沒有人必須放棄傳統的塑膠實體卡。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s45",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Im Laufe des Jahres machen über fünfzig Partner mit, darunter die Deutsche Post, Krankenkassen und die Technische Universität München.",
+      "translation_zh": "（回顧）今年之內將有超過五十家合作夥伴加入，包括德國郵政、健保公司以及慕尼黑工業大學。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s46",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Mit der App kannst du bald schnell dein Alter bestätigen oder Pakete und Briefe abholen.",
+      "translation_zh": "（回顧）透過這款應用程式，你很快就能快速確認年齡，或是領取包裹與信件。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s47",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Ein großer Vorteil ist der Datenschutz, denn du teilst nur die Daten, die wirklich nötig sind.",
+      "translation_zh": "（回顧）一大優點是資料保護，因為你只分享真正必要的資訊。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s48",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Du kannst also dein Alter zeigen, ohne deine Wohnadresse oder deinen vollen Namen zu verraten.",
+      "translation_zh": "（回顧）所以你可以證明自己的年齡，而不用洩露住家地址或全名。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s49",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.84,
+      "text": "Zwar lassen sich auch elektronische Aufenthaltstitel speichern, aber zum Start fehlt ausgerechnet das digitale Lichtbild.",
+      "translation_zh": "（回顧）雖然電子居留證也能存進去，但剛上路卻偏偏少了數位大頭照。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s50",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Ohne dieses Foto reicht der Ausweis auf dem Handy bei einer Polizeikontrolle leider noch nicht aus.",
+      "translation_zh": "（回顧）少了這張照片，遇到警察臨檢時，手機上的身分證可惜還不足以通行。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s51",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Auch für einen persönlichen Termin im Bürgeramt musst du deshalb weiterhin deinen echten Ausweis mitbringen.",
+      "translation_zh": "（回顧）因此就算親自預約去市民服務處辦事，你還是必須把真正的實體身分證帶去。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s52",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Wenn das Handy verloren geht, kannst du alle gespeicherten Daten aus der Ferne sicher löschen.",
+      "translation_zh": "（回顧）如果手機弄丟了，你可以從遠端安全地刪除所有儲存的資料。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s53",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "curious",
+      "rate": 0.78,
+      "text": "Und wie findest du die Idee — würdest du deinen Ausweis sofort auf dem Handy speichern oder wartest du lieber noch?",
+      "translation_zh": "那你覺得這個點子怎麼樣——你會立刻把身分證存到手機裡，還是寧願先觀望一下？",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s54a",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Also ich teste die digitale Brieftasche auf jeden Fall freiwillig für Pakete und Online-Dienste.",
+      "translation_zh": "我的話，我一定會自願試試這個數位皮夾，拿來領包裹或用網路服務。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s54b",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Zwar nehme ich meinen Ausweis ohne Lichtbild noch mit, aber ich freue mich, bald ohne Karte aus dem Haus zu gehen.",
+      "translation_zh": "雖然在沒有大頭照前我還是會帶著實體身分證，但我很期待未來不用帶卡片就能出門。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s55",
+      "section": "challenge",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "跨年完就能來體驗德國邁向數位化的新一步啦，但出門還是記得先塞好實體證件！這就是今天的小安與 Lukas，我們下集見！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「還是」（hái shì）為安全搭配；確認「邁向」「數位化」「塞好」（sāi hǎo）讀音自然"
+      }
+    },
+    {
+      "id": "s56",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.8,
+      "text": "Ich wünsche euch noch einen schönen Dienstag und einen tollen Start ins neue Jahr! Bis zum nächsten Mal! Tschüss!",
+      "translation_zh": "祝大家有個愉快的星期二，還有個超棒的新年開始！我們下次見！掰掰！",
+      "pause_after_ms": 300
+    }
+  ]
+}

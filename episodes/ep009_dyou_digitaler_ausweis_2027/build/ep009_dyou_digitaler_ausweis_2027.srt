@@ -1,0 +1,235 @@
+1
+00:00:03,400 --> 00:00:15,042
+小安：哈囉大家好，我是小安！號稱紙本王國的德國，元旦過後竟然要推出手機版數位身分證了！以後真的可以不帶錢包出門嗎？
+
+2
+00:00:16,042 --> 00:00:18,318
+Lukas：Hallo zusammen! Ich bin Lukas. （大家好！我是 Lukas。）
+
+3
+00:00:19,418 --> 00:00:23,142
+Lukas：Hast du schon von unserer neuen digitalen Brieftasche gehört? （你已經聽說我們新的數位皮夾了嗎？）
+
+4
+00:00:24,242 --> 00:00:28,164
+Lukas：Die App startet bald, aber leider noch ohne Passfoto, okay? （這款應用程式很快就要上線了，但可惜一開始還沒有大頭照，懂嗎？）
+
+5
+00:00:29,364 --> 00:00:37,302
+小安：等等，數位身分證沒有大頭照？這也太有德國風格了吧！馬上來聽這則最新消息！
+
+6
+00:00:40,662 --> 00:00:48,382
+Lukas：Ab dem zweiten Januar zweitausendsiebenundzwanzig startet in Deutschland eine neue staatliche App namens d-you. （從二零二七年一月二日起，德國將推出一款名為 d-you 的全新官方應用程式。）
+
+7
+00:00:49,632 --> 00:00:57,428
+Lukas：Diese digitale Brieftasche bringt den Personalausweis und später auch den Führerschein direkt auf das Smartphone. （這個數位皮夾會把身分證，以及之後的駕照，直接帶到智慧型手機上。）
+
+8
+00:00:58,678 --> 00:01:05,828
+Lukas：Die Nutzung ist komplett kostenlos und freiwillig, sodass niemand auf die klassische Plastikkarte verzichten muss. （使用完全免費且自願，因此沒有人必須放棄傳統的塑膠實體卡。）
+
+9
+00:01:07,078 --> 00:01:16,434
+Lukas：Im Laufe des Jahres machen über fünfzig Partner mit, darunter die Deutsche Post, Krankenkassen und die Technische Universität München. （今年之內將有超過五十家合作夥伴加入，包括德國郵政、健保公司以及慕尼黑工業大學。）
+
+10
+00:01:17,684 --> 00:01:23,624
+Lukas：Mit der App kannst du bald schnell dein Alter bestätigen oder Pakete und Briefe abholen. （透過這款應用程式，你很快就能快速確認年齡，或是領取包裹與信件。）
+
+11
+00:01:24,874 --> 00:01:30,768
+Lukas：Ein großer Vorteil ist der Datenschutz, denn du teilst nur die Daten, die wirklich nötig sind. （一大優點是資料保護，因為你只分享真正必要的資訊。）
+
+12
+00:01:32,018 --> 00:01:38,878
+Lukas：Du kannst also dein Alter zeigen, ohne deine Wohnadresse oder deinen vollen Namen zu verraten. （所以你可以證明自己的年齡，而不用洩露住家地址或全名。）
+
+13
+00:01:40,128 --> 00:01:48,642
+Lukas：Zwar lassen sich auch elektronische Aufenthaltstitel speichern, aber zum Start fehlt ausgerechnet das digitale Lichtbild. （雖然電子居留證也能存進去，但剛上路卻偏偏少了數位大頭照。）
+
+14
+00:01:49,892 --> 00:01:56,272
+Lukas：Ohne dieses Foto reicht der Ausweis auf dem Handy bei einer Polizeikontrolle leider noch nicht aus. （少了這張照片，遇到警察臨檢時，手機上的身分證可惜還不足以通行。）
+
+15
+00:01:57,522 --> 00:02:04,026
+Lukas：Auch für einen persönlichen Termin im Bürgeramt musst du deshalb weiterhin deinen echten Ausweis mitbringen. （因此就算親自預約去市民服務處辦事，你還是必須把真正的實體身分證帶去。）
+
+16
+00:02:05,276 --> 00:02:11,014
+Lukas：Wenn das Handy verloren geht, kannst du alle gespeicherten Daten aus der Ferne sicher löschen. （如果手機弄丟了，你可以從遠端安全地刪除所有儲存的資料。）
+
+17
+00:02:14,374 --> 00:02:25,594
+小安：台灣人早就習慣出門帶手機就夠了，看病有虛擬健保卡，領包裹報末三碼。在德國竟然連去公家機關都還要帶卡片！
+
+18
+00:02:26,594 --> 00:02:30,266
+Lukas：Genau, für Deutschland ist das aber trotzdem ein riesiger Schritt. （沒錯，但對德國來說這依然是一大步。）
+
+19
+00:02:31,366 --> 00:02:37,961
+Lukas：Und für Menschen aus Taiwan ist super praktisch, dass auch der elektronische Aufenthaltstitel funktioniert. （而且對台灣人來說超實用的是，電子居留證也同樣支援。）
+
+20
+00:02:39,161 --> 00:02:50,477
+小安：真的！德國電子居留證也能存進去！我們先收第一個關鍵名詞「皮夾、錢包」，在新聞裡指數位皮夾，聽怎麼拼：
+
+21
+00:02:51,477 --> 00:03:08,336
+Lukas：die Brieftasche. Ab Januar kommt die digitale Brieftasche auf das Smartphone. （皮夾、錢包。從一月開始，數位皮夾就會上線手機了。） ［拼讀：B · R · I · E · F · T · A · S · C · H · E］
+
+22
+00:03:13,626 --> 00:03:22,790
+小安：接著是最重要的「身分證、證件」，它是陽性名詞，德文口語很喜歡簡稱它。一起慢速拼一次：
+
+23
+00:03:23,790 --> 00:03:37,192
+Lukas：der Ausweis. Bei einer Kontrolle brauchst du noch deinen echten Ausweis. （證件、身分證。遇到臨檢時，你還是需要帶真正的實體身分證。） ［拼讀：A · U · S · W · E · I · S］
+
+24
+00:03:42,482 --> 00:03:52,968
+小安：很多聽眾會擔心是不是強制下載？官方強調完全免費而且「自願」。學這個實用形容詞，不用怕被強迫：
+
+25
+00:03:53,968 --> 00:04:08,824
+Lukas：freiwillig. Die neue App ist kostenlos und komplett freiwillig. （自願的、非強制的。這款新應用程式免費，而且完全自願使用。） ［拼讀：F · R · E · I · W · I · L · L · I · G］
+
+26
+00:04:13,614 --> 00:04:24,896
+小安：另外德國這次超重視隱私權，買酒只給店家看你滿十八歲，不會連地址都洩露！順便學這個超好用的句型「不必⋯⋯就能⋯⋯」：
+
+27
+00:04:25,896 --> 00:04:32,438
+Lukas：Du kannst also dein Alter zeigen, ohne deine Wohnadresse oder deinen vollen Namen zu verraten. （所以你可以證明自己的年齡，而不用洩露住家地址或全名。（重點句型：ohne ... zu + 動詞原形！））
+
+28
+00:04:38,028 --> 00:04:47,448
+小安：剛才提到的「確認、證實」也是日常超高頻動詞，裡面藏著帶兩點的特殊母音，一起聽清楚怎麼拼：
+
+29
+00:04:48,448 --> 00:05:03,190
+Lukas：bestätigen. An der Kasse kannst du schnell dein Alter bestätigen. （確認、證實。在結帳櫃檯你可以快速確認自己的年齡。） ［拼讀：B · E · S · T · Ä (A-Umlaut) · T · I · G · E · N］
+
+30
+00:05:07,980 --> 00:05:16,420
+小安：不過這次新聞最大的笑點，就是剛上路偏偏缺了「證件大頭照」！但德國人為什麼那麼在意這個呢？
+
+31
+00:05:17,420 --> 00:05:23,468
+Lukas：Ohne Lichtbild kann ein Polizist vor Ort nicht sofort erkennen, ob das Handy wirklich dir gehört. （沒有大頭照，警察當場沒辦法立刻認出這支手機是不是真的屬於你。）
+
+32
+00:05:24,568 --> 00:05:29,320
+Lukas：Für die digitale Identität im Internet reicht die App aber schon jetzt. （但用來在網路上進行數位身分驗證，這款應用程式現在就夠用了。）
+
+33
+00:05:30,520 --> 00:05:38,480
+小安：懂了！在官方文件裡，「大頭照、證件照」常寫成這個中性複合詞，來記起來：
+
+34
+00:05:39,480 --> 00:05:54,756
+Lukas：das Lichtbild. Dem digitalen Ausweis fehlt zum Start noch das Lichtbild. （證件照、大頭照。數位身分證剛上路時還缺少大頭照。） ［拼讀：L · I · C · H · T · B · I · L · D］
+
+35
+00:06:00,046 --> 00:06:09,658
+小安：這裡也藏著第二個超實用的轉折句型「雖然⋯⋯，但是⋯⋯」，特別適合分析一件事情的優缺點！聽一次：
+
+36
+00:06:10,658 --> 00:06:18,984
+Lukas：Zwar lassen sich auch elektronische Aufenthaltstitel speichern, aber zum Start fehlt ausgerechnet das digitale Lichtbild. （雖然電子居留證也能存進去，但剛上路卻偏偏少了數位大頭照。（重點句型：zwar ..., aber ... 對比轉折！））
+
+37
+00:06:24,574 --> 00:06:34,430
+小安：在德國生活最常去的地方就是「市民服務處、區公所」，也是中性名詞，裡面有帶兩點的母音。一起拼一次：
+
+38
+00:06:35,430 --> 00:06:50,386
+Lukas：das Bürgeramt. Für den Termin im Bürgeramt nehme ich die Karte mit. （市民服務處、區公所。去市民服務處辦事，我會帶實體卡片。） ［拼讀：B · Ü (U-Umlaut) · R · G · E · R · A · M · T］
+
+39
+00:06:55,976 --> 00:07:04,804
+小安：好消息是未來「駕照」也能一起塞進這個數位皮夾裡！它也是陽性名詞，裡面同樣有帶兩點的母音：
+
+40
+00:07:05,804 --> 00:07:22,358
+Lukas：der Führerschein. Später soll auch der Führerschein in der App liegen. （駕照。之後駕照預計也會放進這款應用程式裡。） ［拼讀：F · Ü (U-Umlaut) · H · R · E · R · S · C · H · E · I · N］
+
+41
+00:07:27,648 --> 00:07:36,054
+小安：最後一個單字是手機時代必備動詞「刪除」，裡面藏著第三種帶兩點的母音！聽清楚怎麼唸：
+
+42
+00:07:37,054 --> 00:07:50,356
+Lukas：löschen. Bei Verlust kannst du deine Daten aus der Ferne löschen. （刪除、清除。手機遺失時，你可以從遠端刪除你的資料。） ［拼讀：L · Ö (O-Umlaut) · S · C · H · E · N］
+
+43
+00:07:55,646 --> 00:08:07,164
+小安：順帶提醒一下，想啟用這個數位皮夾，手機必須支援感應功能，而且系統不能太舊啊。現在用自然語速再把整篇聽一次！
+
+44
+00:08:10,474 --> 00:08:17,446
+Lukas：Ab dem zweiten Januar zweitausendsiebenundzwanzig startet in Deutschland eine neue staatliche App namens d-you. （（回顧）從二零二七年一月二日起，德國將推出一款名為 d-you 的全新官方應用程式。）
+
+45
+00:08:18,546 --> 00:08:25,288
+Lukas：Diese digitale Brieftasche bringt den Personalausweis und später auch den Führerschein direkt auf das Smartphone. （（回顧）這個數位皮夾會把身分證，以及之後的駕照，直接帶到智慧型手機上。）
+
+46
+00:08:26,388 --> 00:08:32,720
+Lukas：Die Nutzung ist komplett kostenlos und freiwillig, sodass niemand auf die klassische Plastikkarte verzichten muss. （（回顧）使用完全免費且自願，因此沒有人必須放棄傳統的塑膠實體卡。）
+
+47
+00:08:33,820 --> 00:08:42,254
+Lukas：Im Laufe des Jahres machen über fünfzig Partner mit, darunter die Deutsche Post, Krankenkassen und die Technische Universität München. （（回顧）今年之內將有超過五十家合作夥伴加入，包括德國郵政、健保公司以及慕尼黑工業大學。）
+
+48
+00:08:43,354 --> 00:08:48,400
+Lukas：Mit der App kannst du bald schnell dein Alter bestätigen oder Pakete und Briefe abholen. （（回顧）透過這款應用程式，你很快就能快速確認年齡，或是領取包裹與信件。）
+
+49
+00:08:49,500 --> 00:08:54,640
+Lukas：Ein großer Vorteil ist der Datenschutz, denn du teilst nur die Daten, die wirklich nötig sind. （（回顧）一大優點是資料保護，因為你只分享真正必要的資訊。）
+
+50
+00:08:55,740 --> 00:09:01,492
+Lukas：Du kannst also dein Alter zeigen, ohne deine Wohnadresse oder deinen vollen Namen zu verraten. （（回顧）所以你可以證明自己的年齡，而不用洩露住家地址或全名。）
+
+51
+00:09:02,592 --> 00:09:10,028
+Lukas：Zwar lassen sich auch elektronische Aufenthaltstitel speichern, aber zum Start fehlt ausgerechnet das digitale Lichtbild. （（回顧）雖然電子居留證也能存進去，但剛上路卻偏偏少了數位大頭照。）
+
+52
+00:09:11,128 --> 00:09:16,326
+Lukas：Ohne dieses Foto reicht der Ausweis auf dem Handy bei einer Polizeikontrolle leider noch nicht aus. （（回顧）少了這張照片，遇到警察臨檢時，手機上的身分證可惜還不足以通行。）
+
+53
+00:09:17,426 --> 00:09:23,211
+Lukas：Auch für einen persönlichen Termin im Bürgeramt musst du deshalb weiterhin deinen echten Ausweis mitbringen. （（回顧）因此就算親自預約去市民服務處辦事，你還是必須把真正的實體身分證帶去。）
+
+54
+00:09:24,311 --> 00:09:29,353
+Lukas：Wenn das Handy verloren geht, kannst du alle gespeicherten Daten aus der Ferne sicher löschen. （（回顧）如果手機弄丟了，你可以從遠端安全地刪除所有儲存的資料。）
+
+55
+00:09:32,563 --> 00:09:39,435
+Lukas：Und wie findest du die Idee — würdest du deinen Ausweis sofort auf dem Handy speichern oder wartest du lieber noch? （那你覺得這個點子怎麼樣——你會立刻把身分證存到手機裡，還是寧願先觀望一下？）
+
+56
+00:09:45,025 --> 00:09:50,919
+Lukas：Also ich teste die digitale Brieftasche auf jeden Fall freiwillig für Pakete und Online-Dienste. （我的話，我一定會自願試試這個數位皮夾，拿來領包裹或用網路服務。）
+
+57
+00:09:52,019 --> 00:09:59,005
+Lukas：Zwar nehme ich meinen Ausweis ohne Lichtbild noch mit, aber ich freue mich, bald ohne Karte aus dem Haus zu gehen. （雖然在沒有大頭照前我還是會帶著實體身分證，但我很期待未來不用帶卡片就能出門。）
+
+58
+00:10:00,255 --> 00:10:12,113
+小安：跨年完就能來體驗德國邁向數位化的新一步啦，但出門還是記得先塞好實體證件！這就是今天的小安與 Lukas，我們下集見！
+
+59
+00:10:13,113 --> 00:10:19,949
+Lukas：Ich wünsche euch noch einen schönen Dienstag und einen tollen Start ins neue Jahr! Bis zum nächsten Mal! Tschüss! （祝大家有個愉快的星期二，還有個超棒的新年開始！我們下次見！掰掰！）
