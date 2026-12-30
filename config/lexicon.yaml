@@ -35,6 +35,7 @@ german_replacements:
   "S-Bahn": "S-Bahn"
   "U-Bahn": "U-Bahn"
   "ICE": "I-Ce-E"
+  "DHL": "De-Ha-El"
   "HBO Max": "Ha-Be-Oh Max"
   # Bavarian / Munich specific terms that standard German TTS may stumble on
   "Weinstubn": "Weinstuben"
@@ -51,6 +52,7 @@ german_ipa:
   "KI": "kaːˈʔiː"
   "MVG": "ɛmfaʊ̯ˈɡeː"
   "ICE": "iːtseːˈeː"
+  "DHL": "deːhaːˈʔɛl"
   "WLAN": "ˈveːlaːn"
   "Chef": "ʃɛf"
   "Chance": "ˈʃɑ̃ːsə"

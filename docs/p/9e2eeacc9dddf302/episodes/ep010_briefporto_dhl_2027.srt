@@ -1,0 +1,223 @@
+1
+00:00:03,400 --> 00:00:13,698
+小安：哈囉大家好，我是小安！在台灣寄一封平信只要八塊錢，但在德國寄信，元旦起一張郵票竟然要破一歐元了！
+
+2
+00:00:14,698 --> 00:00:17,150
+Lukas：Hallo zusammen! Ich bin Lukas. （大家好！我是 Lukas。）
+
+3
+00:00:18,250 --> 00:00:22,388
+Lukas：Schreibst du manchmal noch echte Briefe oder Postkarten aus Deutschland? （你現在有時候還會在德國寫真正的紙本信或明信片嗎？）
+
+4
+00:00:23,488 --> 00:00:28,172
+Lukas：Ab übermorgen wird das Porto richtig teuer, sogar beim kleinen Brief, okay? （從後天開始郵資就要變超貴了，連小信封也不例外，懂嗎？）
+
+5
+00:00:29,372 --> 00:00:38,844
+小安：連最普通的平信都要漲破一歐，最大的信封還直接飆到五歐！我們馬上來聽這則跟生活超貼近的新聞！
+
+6
+00:00:42,204 --> 00:00:50,144
+Lukas：Ab dem ersten Januar zweitausendsiebenundzwanzig erhöht die Deutsche Post das Porto für fast alle Briefe deutlich. （從二零二七年一月一日起，德國郵政將大幅調漲幾乎所有信件的郵資。）
+
+7
+00:00:51,394 --> 00:00:58,182
+Lukas：Ein normaler Standardbrief und eine Postkarte kosten dann ein Euro fünfzehn statt fünfundneunzig Cent. （一封標準平信跟一張明信片，屆時會要價一歐元十五分，而不是原本的九十五分。）
+
+8
+00:00:59,432 --> 00:01:06,060
+Lukas：Zum ersten Mal liegt der Preis für eine einfache Briefmarke in Deutschland damit über einem Euro. （這是德國一張基本郵票的價格，史上第一次超過一歐元。）
+
+9
+00:01:07,310 --> 00:01:14,242
+Lukas：Der Großbrief steigt auf zwei Euro fünfunddreißig, aber er darf jetzt bis zu einem Kilogramm schwer sein. （大型平信漲到兩歐元三十五分，不過現在最多可以重達一公斤。）
+
+10
+00:01:15,492 --> 00:01:23,196
+Lukas：Der Maxibrief springt sogar von zwei Euro neunzig auf fünf Euro, und das Gewicht bleibt bei zwei Kilogramm. （特大型信封甚至從兩歐元九十分跳漲到五歐元，重量則維持在最多兩公斤。）
+
+11
+00:01:24,446 --> 00:01:30,696
+Lukas：Alle Briefe dürfen höchstens drei Zentimeter Höhe haben, sonst können sie zurückgeschickt werden. （所有信件的厚度最多只能三公分，否則可能會被退回。）
+
+12
+00:01:31,946 --> 00:01:37,696
+Lukas：Wer noch alte Marken für fünfundneunzig Cent hat, klebt einfach zwanzig Cent dazu. （如果家裡還有九十五分的舊郵票，只要再多貼二十分上去就能繼續用。）
+
+13
+00:01:38,946 --> 00:01:44,070
+Lukas：Auch für Postkarten ins Ausland steigt der Preis auf ein Euro fünfundvierzig. （寄往國外的明信片價格，也同步漲到一歐元四十五分。）
+
+14
+00:01:45,320 --> 00:01:53,494
+Lukas：Beim DHL Päckchen sinkt das maximale Gewicht auf ein Kilogramm, aber eine Sendungsverfolgung ist jetzt automatisch dabei. （德國郵政小包裹的上限重量降到一公斤，但現在會自動內建追蹤功能。）
+
+15
+00:01:54,744 --> 00:02:00,706
+Lukas：Außerdem enthält jedes Päckchen innerhalb Deutschlands nun eine Haftung bis zwanzig Euro. （除此之外，每個德國境內的小包裹現在都包含最高二十歐元的賠償保障。）
+
+16
+00:02:01,956 --> 00:02:09,864
+Lukas：Die Deutsche Post begründet die neuen Preise damit, dass die Menschen immer weniger Briefe verschicken und die Kosten steigen. （德國郵政解釋這次調漲的原因是，大家寄信越來越少，而且整體成本不斷上升。）
+
+17
+00:02:13,224 --> 00:02:26,862
+小安：台灣人寄平信只要八塊錢，明信片更只要五塊，寄東西還有超商店到店超方便。但在德國，連退租、解約跟公文幾乎都還要寄紙本信啊！
+
+18
+00:02:27,862 --> 00:02:32,332
+Lukas：Stimmt, bei uns in Deutschland landet fast alles Wichtige noch im Briefkasten. （沒錯，在我們德國，幾乎所有重要的事情都還是會寄進實體信箱。）
+
+19
+00:02:33,432 --> 00:02:41,460
+Lukas：Ein kleiner Lichtblick: Ein achthundert Gramm schwerer Brief wird sogar billiger, weil er jetzt als Großbrief zählt. （不過有個小亮點：一封八百公克重的信件甚至變便宜了，因為它現在算大型平信。）
+
+20
+00:02:42,660 --> 00:02:53,088
+小安：哇，八百公克的厚資料反而變便宜了，算是一點小安慰！我們先學第一個生活必備單字「郵票」，來聽慢速拼讀：
+
+21
+00:02:54,088 --> 00:03:09,228
+Lukas：die Briefmarke. Ich kaufe eine Briefmarke für den Standardbrief. （郵票。我買一張標準平信的郵票。） ［拼讀：B · R · I · E · F · M · A · R · K · E］
+
+22
+00:03:14,518 --> 00:03:24,737
+小安：第二個單字就是新聞一直提到的「郵資、郵費」，它是中性名詞，去郵局寄東西一定會用到！一起拼一次：
+
+23
+00:03:25,737 --> 00:03:37,918
+Lukas：das Porto. Das Porto für eine Postkarte steigt auf ein Euro fünfzehn. （郵資、郵費。一張明信片的郵資漲到一歐元十五分。） ［拼讀：P · O · R · T · O］
+
+24
+00:03:43,508 --> 00:03:53,432
+小安：順便收第一個超實用的比較句型「不是⋯⋯，而是⋯⋯」，聊價格變化或比價超好用！聽聽這個俐落的例句：
+
+25
+00:03:54,432 --> 00:04:01,186
+Lukas：Ab dem ersten Januar kostet ein Standardbrief ein Euro fünfzehn statt fünfundneunzig Cent. （從一月一日起，一封標準平信要價一歐元十五分，而不是原本的九十五分。（重點句型：statt + 名詞／金額！））
+
+26
+00:04:06,776 --> 00:04:16,710
+小安：接下來這個「大型平信」超實用，最高可以寄到一公斤！而且拼字裡藏著德文獨有的特殊字母，聽清楚怎麼唸：
+
+27
+00:04:17,710 --> 00:04:33,894
+Lukas：der Großbrief. Schwere Dokumente schicke ich am besten als Großbrief. （大型平信。比較重的文件我最好用大型平信寄出。） ［拼讀：G · R · O · ß (scharfes S) · B · R · I · E · F］
+
+28
+00:04:39,184 --> 00:04:48,618
+小安：明年開始信封厚度卡超緊，最多三公分！來記「高度、厚度」這個陰性名詞，裡面有帶兩點的母音：
+
+29
+00:04:49,618 --> 00:05:00,764
+Lukas：die Höhe. Die maximale Höhe für einen Brief beträgt drei Zentimeter. （高度、厚度。信件的最大厚度是三公分。） ［拼讀：H · Ö (O-Umlaut) · H · E］
+
+30
+00:05:06,054 --> 00:05:16,908
+小安：這裡也藏著第二個必學句型「最多⋯⋯，否則⋯⋯」。注意德文「否則」放句首時，後面要立刻接動詞啊！來跟讀：
+
+31
+00:05:17,908 --> 00:05:23,994
+Lukas：Alle Briefe dürfen höchstens drei Zentimeter Höhe haben, sonst können sie zurückgeschickt werden. （所有信件的厚度最多只能三公分，否則可能會被退回。（重點句型：höchstens ..., sonst + 動詞！））
+
+32
+00:05:29,584 --> 00:05:38,688
+小安：說到寄信不能只看厚度，還要秤「重量」！它是中性名詞，寄國際信封或包裹前都很常聽到：
+
+33
+00:05:39,688 --> 00:05:52,419
+Lukas：das Gewicht. Vor dem Versand prüfe ich kurz das Gewicht. （重量。寄出前我會先簡單確認一下重量。） ［拼讀：G · E · W · I · C · H · T］
+
+34
+00:05:57,709 --> 00:06:07,873
+小安：接著來學德國的「小包裹」，雖然明年限重縮到一公斤，但終於內建追蹤功能了！裡面有帶兩點的母音，一起拼：
+
+35
+00:06:08,873 --> 00:06:22,858
+Lukas：das Päckchen. Mein kleines Päckchen darf nur noch ein Kilogramm wiegen. （小包裹。我的小包裹現在最多只能重一公斤。） ［拼讀：P · Ä (A-Umlaut) · C · K · C · H · E · N］
+
+36
+00:06:28,148 --> 00:06:37,158
+小安：而且明年小包裹還多了最多二十歐元的「賠償責任、保險保障」，也是陰性名詞。一起聽怎麼拼：
+
+37
+00:06:38,158 --> 00:06:51,658
+Lukas：die Haftung. Das Päckchen enthält jetzt eine Haftung bis zwanzig Euro. （賠償責任、保險保障。小包裹現在包含最高二十歐元的賠償保障。） ［拼讀：H · A · F · T · U · N · G］
+
+38
+00:06:56,948 --> 00:07:06,378
+小安：最後一個是超實用的分離動詞「退回、寄回」，前綴有帶兩點的母音，萬一貼錯郵票就可能會遇到它：
+
+39
+00:07:07,378 --> 00:07:26,475
+Lukas：zurückschicken. Ohne genug Briefmarken kann die Post den Brief zurückschicken. （退回、寄回。沒有貼夠郵票的話，郵局可能會把信退回來。） ［拼讀：Z · U · R · Ü (U-Umlaut) · C · K · S · C · H · I · C · K · E · N］
+
+40
+00:07:31,765 --> 00:07:48,765
+小安：順帶提醒一下，這是聯邦網路局暫時核准的新價格，明年春天還會正式拍板。小包裹上官網買比臨櫃省七十分，寄到包裹站還能再省二十分啊！現在用自然語速再完整聽一次！
+
+41
+00:07:52,075 --> 00:07:59,039
+Lukas：Ab dem ersten Januar zweitausendsiebenundzwanzig erhöht die Deutsche Post das Porto für fast alle Briefe deutlich. （（回顧）從二零二七年一月一日起，德國郵政將大幅調漲幾乎所有信件的郵資。）
+
+42
+00:08:00,139 --> 00:08:06,253
+Lukas：Ein normaler Standardbrief und eine Postkarte kosten dann ein Euro fünfzehn statt fünfundneunzig Cent. （（回顧）一封標準平信跟一張明信片，屆時會要價一歐元十五分，而不是原本的九十五分。）
+
+43
+00:08:07,353 --> 00:08:12,947
+Lukas：Zum ersten Mal liegt der Preis für eine einfache Briefmarke in Deutschland damit über einem Euro. （（回顧）這是德國一張基本郵票的價格，史上第一次超過一歐元。）
+
+44
+00:08:14,047 --> 00:08:20,141
+Lukas：Der Großbrief steigt auf zwei Euro fünfunddreißig, aber er darf jetzt bis zu einem Kilogramm schwer sein. （（回顧）大型平信漲到兩歐元三十五分，不過現在最多可以重達一公斤。）
+
+45
+00:08:21,241 --> 00:08:28,187
+Lukas：Der Maxibrief springt sogar von zwei Euro neunzig auf fünf Euro, und das Gewicht bleibt bei zwei Kilogramm. （（回顧）特大型信封甚至從兩歐元九十分跳漲到五歐元，重量則維持在最多兩公斤。）
+
+46
+00:08:29,287 --> 00:08:34,745
+Lukas：Alle Briefe dürfen höchstens drei Zentimeter Höhe haben, sonst können sie zurückgeschickt werden. （（回顧）所有信件的厚度最多只能三公分，否則可能會被退回。）
+
+47
+00:08:35,845 --> 00:08:40,765
+Lukas：Wer noch alte Marken für fünfundneunzig Cent hat, klebt einfach zwanzig Cent dazu. （（回顧）如果家裡還有九十五分的舊郵票，只要再多貼二十分上去就能繼續用。）
+
+48
+00:08:41,865 --> 00:08:46,489
+Lukas：Auch für Postkarten ins Ausland steigt der Preis auf ein Euro fünfundvierzig. （（回顧）寄往國外的明信片價格，也同步漲到一歐元四十五分。）
+
+49
+00:08:47,589 --> 00:08:54,953
+Lukas：Beim DHL Päckchen sinkt das maximale Gewicht auf ein Kilogramm, aber eine Sendungsverfolgung ist jetzt automatisch dabei. （（回顧）德國郵政小包裹的上限重量降到一公斤，但現在會自動內建追蹤功能。）
+
+50
+00:08:56,053 --> 00:09:01,079
+Lukas：Außerdem enthält jedes Päckchen innerhalb Deutschlands nun eine Haftung bis zwanzig Euro. （（回顧）除此之外，每個德國境內的小包裹現在都包含最高二十歐元的賠償保障。）
+
+51
+00:09:02,179 --> 00:09:09,083
+Lukas：Die Deutsche Post begründet die neuen Preise damit, dass die Menschen immer weniger Briefe verschicken und die Kosten steigen. （（回顧）德國郵政解釋這次調漲的原因是，大家寄信越來越少，而且整體成本不斷上升。）
+
+52
+00:09:12,293 --> 00:09:20,285
+Lukas：Und wann hast du zuletzt einen echten Brief oder eine Postkarte verschickt — schreibst du lieber Nachrichten oder noch auf Papier? （那你最後一次寄真正的紙本信或明信片是什麼時候呢——你比較喜歡傳訊息，還是寫在紙上？）
+
+53
+00:09:25,875 --> 00:09:32,215
+Lukas：Also für Freunde und Familie verschicke ich im Urlaub tatsächlich noch Postkarten, obwohl das Porto steigt. （我的話，旅遊時我真的還是會寄明信片給朋友跟家人，雖然郵資一直漲。）
+
+54
+00:09:33,315 --> 00:09:39,283
+Lukas：Bei Paketen kaufe ich die Marke ab sofort lieber online, sonst zahle ich in der Filiale zu viel. （至於包裹，我從現在起會改在網路上買標籤，不然在門市買太貴了。）
+
+55
+00:09:40,533 --> 00:09:54,109
+小安：跨年前把舊郵票翻出來看一看，記得寄信前先確認重量跟厚度，別把紙本郵票和線上條碼混著貼啊！這就是今天的小安與 Lukas，我們下集見！
+
+56
+00:09:55,109 --> 00:10:02,176
+Lukas：Ich wünsche euch einen schönen Mittwoch und morgen einen guten Rutsch ins neue Jahr! Bis zum nächsten Mal! Tschüss! （祝大家有個愉快的星期三，明天跨年順利迎接新年！我們下次見！掰掰！）
