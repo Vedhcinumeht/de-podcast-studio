@@ -1,0 +1,834 @@
+{
+  "episode_id": "ep010_briefporto_dhl_2027",
+  "title": "EP10｜德國寄平信破 1 歐元！2027 郵資大漲價、大信封飆到 5 歐，舊郵票怎麼貼一次學",
+  "subtitle": "Alltagsgespräch Deutschland 2027: Neues Briefporto ab 1. Januar – Standardbrief kostet 1,15 Euro, Päckchen mit Tracking",
+  "level": "A2 → B1 慢速逐句日常對話",
+  "date": "2026-12-30",
+  "source_urls": [
+    "https://group.dhl.com/de/presse/pressemitteilungen/2026/deutsche-post-ag-passt-briefporto-und-produkte-zum-ersten-januar-2027-an.html",
+    "https://www.deutschepost.de/de/a/aenderungen2027.html",
+    "https://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_Porto.html",
+    "https://www.smarthome-kompass.de/ratgeber/porto-2027-brief-paket-preise-neue-masse-alte-briefmarken",
+    "https://gruenderfreunde.de/porto-2027/",
+    "https://blog.d-velop.de/prozesse-gestalten/portoerhoehung/"
+  ],
+  "section_titles": {
+    "intro": "1. 開場直擊德國郵資破一歐元",
+    "story_slow": "2. 2027 郵資新制實況（慢速逐句）",
+    "breakdown": "3. 台德寄信對比、B1 句型與單字拼讀",
+    "story_normal": "4. 完整回顧（自然清楚語速）",
+    "challenge": "5. 互動問答與道別"
+  },
+  "grammar_focus": {
+    "title": "日常聊天現學現賣的 B1 句型：statt + 名詞／金額（而不是⋯⋯）＋ höchstens ..., sonst + 動詞 (V2)（最多⋯⋯，否則⋯⋯）",
+    "points": [
+      {
+        "pattern": "主詞 + 動詞 + 新內容 + statt + 舊內容（名詞／金額）",
+        "explanation_tw": "談漲價、換方案或日常比較超好用！「A 而不是 B／取代原本的 B」，口語裡 statt 後面常直接接名詞或金額，簡潔又有畫面。",
+        "example_de": "Ab dem ersten Januar kostet ein Standardbrief ein Euro fünfzehn statt fünfundneunzig Cent.",
+        "example_tw": "從一月一日起，一封標準平信要價一歐元十五分，而不是原本的九十五分。"
+      },
+      {
+        "pattern": "höchstens + 數量／限制, sonst + 動詞（V2）+ 主詞 + ...",
+        "explanation_tw": "表達規定上限與違反後果的萬用句型！höchstens 是「最多、至多」（反義詞 mindestens 至少），逗號後 sonst 佔第一位，動詞立刻放第二位。",
+        "example_de": "Alle Briefe dürfen höchstens drei Zentimeter Höhe haben, sonst können sie zurückgeschickt werden.",
+        "example_tw": "所有信件的厚度最多只能三公分，否則可能會被退回。"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "german": "die Briefmarke, die Briefmarken",
+      "gender": "die",
+      "ipa": "/ˈbʁiːfˌmaʁkə/",
+      "meaning_tw": "郵票（Brief 信件 + Marke 標籤／票券）",
+      "example_de": "Ich kaufe eine Briefmarke für den Standardbrief.",
+      "example_tw": "我買一張標準平信的郵票。",
+      "anki_clip_name": "vocab_01_briefmarke"
+    },
+    {
+      "german": "das Porto, die Porti",
+      "gender": "das",
+      "ipa": "/ˈpɔʁto/",
+      "meaning_tw": "郵資、郵費（寄信或包裹的運費）",
+      "example_de": "Das Porto für eine Postkarte steigt auf ein Euro fünfzehn.",
+      "example_tw": "一張明信片的郵資漲到一歐元十五分。",
+      "anki_clip_name": "vocab_02_porto"
+    },
+    {
+      "german": "der Großbrief, die Großbriefe",
+      "gender": "der",
+      "ipa": "/ˈɡʁoːsˌbʁiːf/",
+      "meaning_tw": "大型平信（含 ß scharfes S，2027 起最高可寄 1 公斤）",
+      "example_de": "Schwere Dokumente schicke ich am besten als Großbrief.",
+      "example_tw": "比較重的文件我最好用大型平信寄出。",
+      "anki_clip_name": "vocab_03_grossbrief"
+    },
+    {
+      "german": "die Höhe, die Höhen",
+      "gender": "die",
+      "ipa": "/ˈhøːə/",
+      "meaning_tw": "高度、厚度（含 Ö O-Umlaut）",
+      "example_de": "Die maximale Höhe für einen Brief beträgt drei Zentimeter.",
+      "example_tw": "信件的最大厚度是三公分。",
+      "anki_clip_name": "vocab_04_hoehe"
+    },
+    {
+      "german": "das Gewicht, die Gewichte",
+      "gender": "das",
+      "ipa": "/ɡəˈvɪçt/",
+      "meaning_tw": "重量（形容詞：wichtig 重要的，別混淆喔）",
+      "example_de": "Vor dem Versand prüfe ich kurz das Gewicht.",
+      "example_tw": "寄出前我會先簡單確認一下重量。",
+      "anki_clip_name": "vocab_05_gewicht"
+    },
+    {
+      "german": "das Päckchen, die Päckchen",
+      "gender": "das",
+      "ipa": "/ˈpɛkçən/",
+      "meaning_tw": "小包裹（含 Ä A-Umlaut，比 das Paket 小）",
+      "example_de": "Mein kleines Päckchen darf nur noch ein Kilogramm wiegen.",
+      "example_tw": "我的小包裹現在最多只能重一公斤。",
+      "anki_clip_name": "vocab_06_paeckchen"
+    },
+    {
+      "german": "die Haftung, die Haftungen",
+      "gender": "die",
+      "ipa": "/ˈhaftʊŋ/",
+      "meaning_tw": "賠償責任、保險保障（2027 起小包裹內含 20 歐保障）",
+      "example_de": "Das Päckchen enthält jetzt eine Haftung bis zwanzig Euro.",
+      "example_tw": "小包裹現在包含最高二十歐元的賠償保障。",
+      "anki_clip_name": "vocab_07_haftung"
+    },
+    {
+      "german": "zurückschicken",
+      "gender": "verb",
+      "ipa": "/tsuˈʁʏkˌʃɪkn̩/",
+      "meaning_tw": "退回、寄回（分離動詞，含 Ü U-Umlaut）",
+      "example_de": "Ohne genug Briefmarken kann die Post den Brief zurückschicken.",
+      "example_tw": "沒有貼夠郵票的話，郵局可能會把信退回來。",
+      "anki_clip_name": "vocab_08_zurueckschicken"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s01",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "excited",
+      "text": "哈囉大家好，我是小安！在台灣寄一封平信只要八塊錢，但在德國寄信，元旦起一張郵票竟然要破一歐元了！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「哈囉」「一封平信」「八塊錢」「元旦起」「破一歐元」讀音自然；無破音字與三聲疊字異常"
+      }
+    },
+    {
+      "id": "s02",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Hallo zusammen! Ich bin Lukas.",
+      "translation_zh": "大家好！我是 Lukas。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s03",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "curious",
+      "rate": 0.78,
+      "text": "Schreibst du manchmal noch echte Briefe oder Postkarten aus Deutschland?",
+      "translation_zh": "你現在有時候還會在德國寫真正的紙本信或明信片嗎？",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s04",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.78,
+      "text": "Ab übermorgen wird das Porto richtig teuer, sogar beim kleinen Brief, okay?",
+      "translation_zh": "從後天開始郵資就要變超貴了，連小信封也不例外，懂嗎？",
+      "intonation": [
+        {
+          "match": "okay?",
+          "contour": "(0%,+0%) (50%,+10%) (100%,+28%)"
+        }
+      ],
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s05",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "shocked",
+      "text": "連最普通的平信都要漲破一歐，最大的信封還直接飆到五歐！我們馬上來聽這則跟生活超貼近的新聞！",
+      "pause_after_ms": 1050,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認破音字「還直接」（hái zhí jiē）語境讀音為 hái；「漲破」（zhǎng pò）與「貼近」讀音自然"
+      }
+    },
+    {
+      "id": "s06",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Ab dem ersten Januar zweitausendsiebenundzwanzig erhöht die Deutsche Post das Porto für fast alle Briefe deutlich.",
+      "translation_zh": "從二零二七年一月一日起，德國郵政將大幅調漲幾乎所有信件的郵資。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s07",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Ein normaler Standardbrief und eine Postkarte kosten dann ein Euro fünfzehn statt fünfundneunzig Cent.",
+      "translation_zh": "一封標準平信跟一張明信片，屆時會要價一歐元十五分，而不是原本的九十五分。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s08",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Zum ersten Mal liegt der Preis für eine einfache Briefmarke in Deutschland damit über einem Euro.",
+      "translation_zh": "這是德國一張基本郵票的價格，史上第一次超過一歐元。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s09",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Der Großbrief steigt auf zwei Euro fünfunddreißig, aber er darf jetzt bis zu einem Kilogramm schwer sein.",
+      "translation_zh": "大型平信漲到兩歐元三十五分，不過現在最多可以重達一公斤。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s10",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_ironic",
+      "rate": 0.74,
+      "text": "Der Maxibrief springt sogar von zwei Euro neunzig auf fünf Euro, und das Gewicht bleibt bei zwei Kilogramm.",
+      "translation_zh": "特大型信封甚至從兩歐元九十分跳漲到五歐元，重量則維持在最多兩公斤。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s11",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Alle Briefe dürfen höchstens drei Zentimeter Höhe haben, sonst können sie zurückgeschickt werden.",
+      "translation_zh": "所有信件的厚度最多只能三公分，否則可能會被退回。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s12",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Wer noch alte Marken für fünfundneunzig Cent hat, klebt einfach zwanzig Cent dazu.",
+      "translation_zh": "如果家裡還有九十五分的舊郵票，只要再多貼二十分上去就能繼續用。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s13",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Auch für Postkarten ins Ausland steigt der Preis auf ein Euro fünfundvierzig.",
+      "translation_zh": "寄往國外的明信片價格，也同步漲到一歐元四十五分。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s14",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Beim DHL Päckchen sinkt das maximale Gewicht auf ein Kilogramm, aber eine Sendungsverfolgung ist jetzt automatisch dabei.",
+      "translation_zh": "德國郵政小包裹的上限重量降到一公斤，但現在會自動內建追蹤功能。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s15",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Außerdem enthält jedes Päckchen innerhalb Deutschlands nun eine Haftung bis zwanzig Euro.",
+      "translation_zh": "除此之外，每個德國境內的小包裹現在都包含最高二十歐元的賠償保障。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s16",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Die Deutsche Post begründet die neuen Preise damit, dass die Menschen immer weniger Briefe verschicken und die Kosten steigen.",
+      "translation_zh": "德國郵政解釋這次調漲的原因是，大家寄信越來越少，而且整體成本不斷上升。",
+      "pause_after_ms": 1350
+    },
+    {
+      "id": "s17",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "台灣人寄平信只要八塊錢，明信片更只要五塊，寄東西還有超商店到店超方便。但在德國，連退租、解約跟公文幾乎都還要寄紙本信啊！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "「還有」「還要」皆在安全搭配清單中；確認「超商店到店」「退租」「解約」「幾乎」讀音自然"
+      }
+    },
+    {
+      "id": "s18a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Stimmt, bei uns in Deutschland landet fast alles Wichtige noch im Briefkasten.",
+      "translation_zh": "沒錯，在我們德國，幾乎所有重要的事情都還是會寄進實體信箱。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s18b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.77,
+      "text": "Ein kleiner Lichtblick: Ein achthundert Gramm schwerer Brief wird sogar billiger, weil er jetzt als Großbrief zählt.",
+      "translation_zh": "不過有個小亮點：一封八百公克重的信件甚至變便宜了，因為它現在算大型平信。",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s19",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "哇，八百公克的厚資料反而變便宜了，算是一點小安慰！我們先學第一個生活必備單字「郵票」，來聽慢速拼讀：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「八百公克」「反而」「小安慰」「生活必備單字」「拼讀」無破音字與三聲疊字異常"
+      }
+    },
+    {
+      "id": "s20",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Briefmarke. Ich kaufe eine Briefmarke für den Standardbrief.",
+      "translation_zh": "郵票。我買一張標準平信的郵票。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4700,
+      "anki_clip_name": "vocab_01_briefmarke",
+      "vocab_drill": {
+        "phrase": "die Briefmarke",
+        "spell": "Briefmarke",
+        "letter_gap_ms": 350,
+        "example": "Ich kaufe eine Briefmarke für den Standardbrief."
+      }
+    },
+    {
+      "id": "s21",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "第二個單字就是新聞一直提到的「郵資、郵費」，它是中性名詞，去郵局寄東西一定會用到！一起拼一次：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「提到」「郵資」「中性名詞」「郵局」讀音自然；無三聲疊字異常"
+      }
+    },
+    {
+      "id": "s22",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "das Porto. Das Porto für eine Postkarte steigt auf ein Euro fünfzehn.",
+      "translation_zh": "郵資、郵費。一張明信片的郵資漲到一歐元十五分。",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000,
+      "anki_clip_name": "vocab_02_porto",
+      "vocab_drill": {
+        "phrase": "das Porto",
+        "spell": "Porto",
+        "letter_gap_ms": 350,
+        "example": "Das Porto für eine Postkarte steigt auf ein Euro fünfzehn."
+      }
+    },
+    {
+      "id": "s23",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "順便收第一個超實用的比較句型「不是⋯⋯，而是⋯⋯」，聊價格變化或比價超好用！聽聽這個俐落的例句：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「比較句型」（bǐ jiào）、「價格變化」、「俐落」讀音自然；無破音字異常"
+      }
+    },
+    {
+      "id": "s24",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Ab dem ersten Januar kostet ein Standardbrief ein Euro fünfzehn statt fünfundneunzig Cent.",
+      "translation_zh": "從一月一日起，一封標準平信要價一歐元十五分，而不是原本的九十五分。（重點句型：statt + 名詞／金額！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s25",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "接下來這個「大型平信」超實用，最高可以寄到一公斤！而且拼字裡藏著德文獨有的特殊字母，聽清楚怎麼唸：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認破音字「藏著」（cáng zhe）與「拼字裡」「獨有」「特殊字母」讀音自然"
+      }
+    },
+    {
+      "id": "s26",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "der Großbrief. Schwere Dokumente schicke ich am besten als Großbrief.",
+      "translation_zh": "大型平信。比較重的文件我最好用大型平信寄出。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4700,
+      "anki_clip_name": "vocab_03_grossbrief",
+      "vocab_drill": {
+        "phrase": "der Großbrief",
+        "spell": "Großbrief",
+        "letter_gap_ms": 350,
+        "example": "Schwere Dokumente schicke ich am besten als Großbrief."
+      }
+    },
+    {
+      "id": "s27",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "明年開始信封厚度卡超緊，最多三公分！來記「高度、厚度」這個陰性名詞，裡面有帶兩點的母音：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「厚度」「卡超緊」「陰性名詞」「帶兩點」讀音自然；無破音字異常"
+      }
+    },
+    {
+      "id": "s28",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Höhe. Die maximale Höhe für einen Brief beträgt drei Zentimeter.",
+      "translation_zh": "高度、厚度。信件的最大厚度是三公分。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4700,
+      "anki_clip_name": "vocab_04_hoehe",
+      "vocab_drill": {
+        "phrase": "die Höhe",
+        "spell": "Höhe",
+        "letter_gap_ms": 350,
+        "example": "Die maximale Höhe für einen Brief beträgt drei Zentimeter."
+      }
+    },
+    {
+      "id": "s29",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "這裡也藏著第二個必學句型「最多⋯⋯，否則⋯⋯」。注意德文「否則」放句首時，後面要立刻接動詞啊！來跟讀：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認破音字「藏著」（cáng zhe）與「必學句型」「否則」「動詞」讀音自然"
+      }
+    },
+    {
+      "id": "s30",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Alle Briefe dürfen höchstens drei Zentimeter Höhe haben, sonst können sie zurückgeschickt werden.",
+      "translation_zh": "所有信件的厚度最多只能三公分，否則可能會被退回。（重點句型：höchstens ..., sonst + 動詞！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s31",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "說到寄信不能只看厚度，還要秤「重量」！它是中性名詞，寄國際信封或包裹前都很常聽到：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "「還要」在安全搭配清單中；確認「秤」（chèng）與「重量」（zhòng liàng）語境讀音自然"
+      }
+    },
+    {
+      "id": "s32",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "das Gewicht. Vor dem Versand prüfe ich kurz das Gewicht.",
+      "translation_zh": "重量。寄出前我會先簡單確認一下重量。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4700,
+      "anki_clip_name": "vocab_05_gewicht",
+      "vocab_drill": {
+        "phrase": "das Gewicht",
+        "spell": "Gewicht",
+        "letter_gap_ms": 350,
+        "example": "Vor dem Versand prüfe ich kurz das Gewicht."
+      }
+    },
+    {
+      "id": "s33",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "接著來學德國的「小包裹」，雖然明年限重縮到一公斤，但終於內建追蹤功能了！裡面有帶兩點的母音，一起拼：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「限重」（xiàn zhòng）、「內建追蹤功能」、「帶兩點」讀音自然"
+      }
+    },
+    {
+      "id": "s34",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "das Päckchen. Mein kleines Päckchen darf nur noch ein Kilogramm wiegen.",
+      "translation_zh": "小包裹。我的小包裹現在最多只能重一公斤。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4700,
+      "anki_clip_name": "vocab_06_paeckchen",
+      "vocab_drill": {
+        "phrase": "das Päckchen",
+        "spell": "Päckchen",
+        "letter_gap_ms": 350,
+        "example": "Mein kleines Päckchen darf nur noch ein Kilogramm wiegen."
+      }
+    },
+    {
+      "id": "s35",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "而且明年小包裹還多了最多二十歐元的「賠償責任、保險保障」，也是陰性名詞。一起聽怎麼拼：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "破音字「還多了」（hái duō le）語境為 hái；確認「賠償責任」「保險保障」「陰性名詞」讀音自然"
+      }
+    },
+    {
+      "id": "s36",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Haftung. Das Päckchen enthält jetzt eine Haftung bis zwanzig Euro.",
+      "translation_zh": "賠償責任、保險保障。小包裹現在包含最高二十歐元的賠償保障。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4700,
+      "anki_clip_name": "vocab_07_haftung",
+      "vocab_drill": {
+        "phrase": "die Haftung",
+        "spell": "Haftung",
+        "letter_gap_ms": 350,
+        "example": "Das Päckchen enthält jetzt eine Haftung bis zwanzig Euro."
+      }
+    },
+    {
+      "id": "s37",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "最後一個是超實用的分離動詞「退回、寄回」，前綴有帶兩點的母音，萬一貼錯郵票就可能會遇到它：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「分離動詞」「前綴」（qián zhuì）、「貼錯郵票」讀音自然"
+      }
+    },
+    {
+      "id": "s38",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "zurückschicken. Ohne genug Briefmarken kann die Post den Brief zurückschicken.",
+      "translation_zh": "退回、寄回。沒有貼夠郵票的話，郵局可能會把信退回來。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4700,
+      "anki_clip_name": "vocab_08_zurueckschicken",
+      "vocab_drill": {
+        "phrase": "zurückschicken",
+        "spell": "zurückschicken",
+        "letter_gap_ms": 350,
+        "example": "Ohne genug Briefmarken kann die Post den Brief zurückschicken."
+      }
+    },
+    {
+      "id": "s39",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "順帶提醒一下，這是聯邦網路局暫時核准的新價格，明年春天還會正式拍板。小包裹上官網買比臨櫃省七十分，寄到包裹站還能再省二十分啊！現在用自然語速再完整聽一次！",
+      "pause_after_ms": 1050,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "「還會」「還能」在安全搭配清單中；確認「聯邦網路局」「暫時核准」「臨櫃」讀音自然；使用「省二十分」與「再完整聽一次」避免破音字歧義"
+      }
+    },
+    {
+      "id": "s40",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Ab dem ersten Januar zweitausendsiebenundzwanzig erhöht die Deutsche Post das Porto für fast alle Briefe deutlich.",
+      "translation_zh": "（回顧）從二零二七年一月一日起，德國郵政將大幅調漲幾乎所有信件的郵資。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s41",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Ein normaler Standardbrief und eine Postkarte kosten dann ein Euro fünfzehn statt fünfundneunzig Cent.",
+      "translation_zh": "（回顧）一封標準平信跟一張明信片，屆時會要價一歐元十五分，而不是原本的九十五分。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s42",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Zum ersten Mal liegt der Preis für eine einfache Briefmarke in Deutschland damit über einem Euro.",
+      "translation_zh": "（回顧）這是德國一張基本郵票的價格，史上第一次超過一歐元。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s43",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Der Großbrief steigt auf zwei Euro fünfunddreißig, aber er darf jetzt bis zu einem Kilogramm schwer sein.",
+      "translation_zh": "（回顧）大型平信漲到兩歐元三十五分，不過現在最多可以重達一公斤。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s44",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.84,
+      "text": "Der Maxibrief springt sogar von zwei Euro neunzig auf fünf Euro, und das Gewicht bleibt bei zwei Kilogramm.",
+      "translation_zh": "（回顧）特大型信封甚至從兩歐元九十分跳漲到五歐元，重量則維持在最多兩公斤。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s45",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Alle Briefe dürfen höchstens drei Zentimeter Höhe haben, sonst können sie zurückgeschickt werden.",
+      "translation_zh": "（回顧）所有信件的厚度最多只能三公分，否則可能會被退回。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s46",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Wer noch alte Marken für fünfundneunzig Cent hat, klebt einfach zwanzig Cent dazu.",
+      "translation_zh": "（回顧）如果家裡還有九十五分的舊郵票，只要再多貼二十分上去就能繼續用。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s47",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Auch für Postkarten ins Ausland steigt der Preis auf ein Euro fünfundvierzig.",
+      "translation_zh": "（回顧）寄往國外的明信片價格，也同步漲到一歐元四十五分。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s48",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Beim DHL Päckchen sinkt das maximale Gewicht auf ein Kilogramm, aber eine Sendungsverfolgung ist jetzt automatisch dabei.",
+      "translation_zh": "（回顧）德國郵政小包裹的上限重量降到一公斤，但現在會自動內建追蹤功能。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s49",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Außerdem enthält jedes Päckchen innerhalb Deutschlands nun eine Haftung bis zwanzig Euro.",
+      "translation_zh": "（回顧）除此之外，每個德國境內的小包裹現在都包含最高二十歐元的賠償保障。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s50",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Die Deutsche Post begründet die neuen Preise damit, dass die Menschen immer weniger Briefe verschicken und die Kosten steigen.",
+      "translation_zh": "（回顧）德國郵政解釋這次調漲的原因是，大家寄信越來越少，而且整體成本不斷上升。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s51",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "curious",
+      "rate": 0.78,
+      "text": "Und wann hast du zuletzt einen echten Brief oder eine Postkarte verschickt — schreibst du lieber Nachrichten oder noch auf Papier?",
+      "translation_zh": "那你最後一次寄真正的紙本信或明信片是什麼時候呢——你比較喜歡傳訊息，還是寫在紙上？",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s52a",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Also für Freunde und Familie verschicke ich im Urlaub tatsächlich noch Postkarten, obwohl das Porto steigt.",
+      "translation_zh": "我的話，旅遊時我真的還是會寄明信片給朋友跟家人，雖然郵資一直漲。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s52b",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Bei Paketen kaufe ich die Marke ab sofort lieber online, sonst zahle ich in der Filiale zu viel.",
+      "translation_zh": "至於包裹，我從現在起會改在網路上買標籤，不然在門市買太貴了。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s53",
+      "section": "challenge",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "跨年前把舊郵票翻出來看一看，記得寄信前先確認重量跟厚度，別把紙本郵票和線上條碼混著貼啊！這就是今天的小安與 Lukas，我們下集見！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認破音字「混著貼」（hùn zhe tiē）與「重量」（zhòng liàng）讀音自然；使用自然語氣詞「啊」"
+      }
+    },
+    {
+      "id": "s54",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.8,
+      "text": "Ich wünsche euch einen schönen Mittwoch und morgen einen guten Rutsch ins neue Jahr! Bis zum nächsten Mal! Tschüss!",
+      "translation_zh": "祝大家有個愉快的星期三，明天跨年順利迎接新年！我們下次見！掰掰！",
+      "pause_after_ms": 300
+    }
+  ]
+}
