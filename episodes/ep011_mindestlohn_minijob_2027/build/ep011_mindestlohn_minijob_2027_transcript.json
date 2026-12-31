@@ -1,0 +1,341 @@
+{
+  "version": "1.0.0",
+  "segments": [
+    {
+      "speaker": "小安",
+      "startTime": 3.4,
+      "endTime": 13.036,
+      "body": "哈囉大家好，我是小安！今天是跨年夜，台灣跟德國明天居然要在同一天調高最低時薪了，超級巧吧！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 14.036,
+      "endTime": 16.464,
+      "body": "Hallo zusammen! Ich bin Lukas. （大家好！我是 Lukas。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 17.564,
+      "endTime": 21.48,
+      "body": "Arbeitest du nebenbei oder machst du einen Minijob in Deutschland? （你平常在德國有兼職或做小額打工嗎？）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 22.58,
+      "endTime": 26.08,
+      "body": "Ab morgen gibt es endlich mehr Lohn pro Stunde, okay? （從明天開始每小時終於要加薪囉，懂嗎？）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 27.28,
+      "endTime": 36.624,
+      "body": "德國明天起時薪漲到十四點六歐元，連打工上限也跟著拉高！快來聽這則跟荷包超有關的新聞！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 39.984,
+      "endTime": 51.112,
+      "body": "Ab dem ersten Januar zweitausendsiebenundzwanzig steigt der gesetzliche Mindestlohn von dreizehn Euro neunzig auf vierzehn Euro sechzig brutto pro Stunde. （從二零二七年一月一日起，法定最低時薪將從稅前每小時十三歐元九十分調漲到十四歐元六十分。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 52.362,
+      "endTime": 57.47,
+      "body": "Das sind siebzig Cent mehr als bisher, also ein Plus von gut fünf Prozent. （這比原本多出七十分，也就是大約百分之五的漲幅。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 58.72,
+      "endTime": 66.21,
+      "body": "Bei einer Vierzig-Stunden-Woche bekommen Beschäftigte damit brutto rund hunderteinundzwanzig Euro mehr im Monat. （如果是每週工時四十小時的全職者，一個月稅前大約會多出一百二十一歐元。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 67.46,
+      "endTime": 75.466,
+      "body": "Die Erhöhung geht auf einen Beschluss der Mindestlohnkommission zurück und gilt grundsätzlich für alle erwachsenen Arbeitnehmer. （這波調漲是依據最低工資委員會的決議，原則上適用於所有成年員工。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 76.716,
+      "endTime": 84.616,
+      "body": "Egal ob in Vollzeit, in Teilzeit oder im Minijob: Jede geleistete Stunde muss mindestens so bezahlt werden. （無論是全職、兼職還是小額打工，每一個實際工作的小時都至少要給這個金額。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 85.866,
+      "endTime": 93.402,
+      "body": "Auch alle Überstunden zählen dazu, nur für Minderjährige ohne abgeschlossene Berufsausbildung gibt es Ausnahmen. （就連所有加班時間也算在內，只有還沒完成職業訓練的未成年人有例外。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 94.652,
+      "endTime": 103.186,
+      "body": "Mit dem Mindestlohn steigt auch die monatliche Verdienstgrenze für Minijobs von sechshundertdrei auf sechshundertdreiunddreißig Euro. （隨著最低工資提高，小額打工的每月收入上限也從六百零三歐元漲到六百三十三歐元。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 104.436,
+      "endTime": 112.138,
+      "body": "So können Minijobber weiterhin rund dreiundvierzig Stunden im Monat arbeiten, ohne die neue Grenze zu überschreiten. （如此一來，小額打工族每個月還是可以工作約四十三小時，而不會超過新的上限。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 113.388,
+      "endTime": 123.022,
+      "body": "Die Gewerkschaften raten allen Beschäftigten, ihre Arbeitszeiten regelmäßig aufzuschreiben und die nächste Lohnabrechnung genau zu prüfen. （工會建議所有受僱者定期記下自己的工時，並且仔細檢查下一張薪資單。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 124.272,
+      "endTime": 133.808,
+      "body": "Der Handelsverband kritisiert die Erhöhung jedoch und warnt, dass die Kosten seit zweitausendfünfzehn schon um zweiundsiebzig Prozent gestiegen sind. （然而零售業協會批評這次調漲，並警告說從二零一五年以來，成本已經漲了百分之七十二。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 135.058,
+      "endTime": 141.79,
+      "body": "Deshalb bleibt die Diskussion spannend, ob die neuen vierzehn Euro sechzig wirklich für ein gutes Leben reichen. （因此這個討論依然很精彩：新的十四歐元六十分到底夠不夠好好生活？）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 145.15,
+      "endTime": 162.922,
+      "body": "超有意思吧！台灣明天起最低工資也是連續第十一年調漲，月薪變三萬九百塊，時薪漲到兩百零五元。不過德國十四點六歐是稅前價，還得扣稅跟社會保險，不能只乘匯率直接比啦！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 163.922,
+      "endTime": 168.41,
+      "body": "Genau, brutto ist leider nicht das Geld, das am Ende auf dem Konto landet. （沒錯，稅前金額可惜並不是最後真正進到銀行帳戶的錢。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 169.51,
+      "endTime": 177.085,
+      "body": "Für Studierende ist aber die neue Minijob-Grenze von sechshundertdreiunddreißig Euro im Monat super praktisch. （不過對學生來說，小額打工每月六百三十三歐元的新上限真的很實用。）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 178.285,
+      "endTime": 191.569,
+      "body": "而且一年算下來最高可以賺七千五百九十六歐元！我們先學今天第一個核心單字「最低工資、最低時薪」，它是陽性名詞，一起聽慢速拼讀："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 192.569,
+      "endTime": 210.163,
+      "body": "der Mindestlohn. Ab Januar liegt der gesetzliche Mindestlohn bei vierzehn Euro sechzig. （最低工資、最低時薪。從一月起，法定最低時薪是十四歐元六十分。） ［拼讀：M · I · N · D · E · S · T · L · O · H · N］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 215.753,
+      "endTime": 227.573,
+      "body": "第二個單字是「調漲、提高」，不只是薪水，房租或車票漲價也都用得到！裡面藏著一個帶兩點的母音，聽清楚怎麼拼："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 228.573,
+      "endTime": 243.281,
+      "body": "die Erhöhung. Viele Beschäftigte freuen sich über die Erhöhung zum neuen Jahr. （調漲、提高。很多上班族都很高興新年迎來這波調漲。） ［拼讀：E · R · H · Ö (O-Umlaut) · H · U · N · G］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 248.871,
+      "endTime": 262.689,
+      "body": "第三個單字在職場超常出現，叫做「雇主、老闆」。記法超簡單：把工作「給」你的人就是老闆，受薪的員工則是把這個「給」字換成「拿」！一起聽："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 263.689,
+      "endTime": 281.237,
+      "body": "der Arbeitgeber. Der Arbeitgeber muss jede Arbeitsstunde fair und pünktlich bezahlen. （雇主、老闆。雇主必須公平且準時支付每一個工作小時的薪水。） ［拼讀：A · R · B · E · I · T · G · E · B · E · R］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 286.627,
+      "endTime": 296.825,
+      "body": "第四個單字也很關鍵，就是「加班時間」！字首一樣有帶兩點的母音，而且通常會用複數形來講，快跟著拼一次："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 297.825,
+      "endTime": 314.708,
+      "body": "die Überstunde. Auch meine Überstunden müssen mindestens mit vierzehn Euro sechzig bezahlt werden. （加班時間。就連我的加班時間，也必須至少用十四歐元六十分來計算。） ［拼讀：Ü (U-Umlaut) · B · E · R · S · T · U · N · D · E］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 320.298,
+      "endTime": 332.92,
+      "body": "工會也特別提醒大家，月底發薪水一定要檢查「薪資單」！這個字雖然看起來有點長，但其實就是「工資」加「結算帳單」，拆開就超好背："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 333.92,
+      "endTime": 353.292,
+      "body": "die Lohnabrechnung. Am Monatsende prüfe ich immer sofort meine Lohnabrechnung. （薪資單、薪資明細。月底我都會立刻檢查自己的薪資單。） ［拼讀：L · O · H · N · A · B · R · E · C · H · N · U · N · G］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 358.682,
+      "endTime": 371.754,
+      "body": "順帶收下今天第一個超實用的句型：「因此⋯⋯」！在德文裡只要把「因此」放在句子開頭，後面的動詞就一定要立刻緊跟在第二位。來跟讀這句："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 372.754,
+      "endTime": 379.298,
+      "body": "Der Lohn steigt zum ersten Januar, deshalb prüfe ich meine nächste Lohnabrechnung ganz genau. （一月一日工資要調漲，因此我會非常仔細檢查下一張薪資單。（重點句型：deshalb + 動詞！））"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 384.888,
+      "endTime": 395.91,
+      "body": "第六個單字是「上限、門檻、界線」，短又好記，拿來講打工收入上限或是國界都能用！來聽慢速拼讀："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 396.91,
+      "endTime": 411.463,
+      "body": "die Grenze. Die monatliche Grenze für Minijobs steigt auf sechshundertdreiunddreißig Euro. （上限、門檻、界線。小額打工的每月收入上限漲到六百三十三歐元。） ［拼讀：G · R · E · N · Z · E］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 416.853,
+      "endTime": 431.283,
+      "body": "這邊立刻接上第二個經典句型：「而不會⋯⋯、在沒有⋯⋯的情況下」！注意逗號後面要先接上受詞，最後把小介詞和動詞原形一起放在句尾啊！聽聽這個例句："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 432.283,
+      "endTime": 438.913,
+      "body": "So können Minijobber rund dreiundvierzig Stunden im Monat arbeiten, ohne die Grenze zu überschreiten. （這樣一來，小額打工族每個月還是可以工作大約四十三小時，而不會超過上限。（重點句型：ohne ... zu + 原形動詞！））"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 444.503,
+      "endTime": 453.855,
+      "body": "第七個是超萬用的分離動詞「寫下來、記錄」，下班記工時、或是開會抄重點都靠它！一起聽："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 454.855,
+      "endTime": 470.883,
+      "body": "aufschreiben. Nach jeder Schicht schreibe ich meine Arbeitszeit kurz auf. （寫下來、記錄。每次下班後，我都會簡單記下自己的工時。） ［拼讀：A · U · F · S · C · H · R · E · I · B · E · N］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 476.273,
+      "endTime": 488.927,
+      "body": "最後一個單字超級精彩，叫做「定期地、規律地」！它同時藏著帶兩點的母音，跟德文獨有的那個特殊雙寫字母，雙重挑戰來聽清楚："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 489.927,
+      "endTime": 506.947,
+      "body": "regelmäßig. Wir kontrollieren unsere Stunden regelmäßig in einem kleinen Heft. （定期地、規律地。我們會定期在一本小本子裡核對自己的工時。） ［拼讀：R · E · G · E · L · M · Ä (A-Umlaut) · ß (scharfes S) · I · G］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 512.337,
+      "endTime": 530.103,
+      "body": "而且這套計算公式很透明，打工族一樣維持每週大約十小時的空間；萬一是偶爾臨時多代班，只要整年不超過七千五百九十六歐元，通常都還算在額度內！現在用自然語速再完整聽一次："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 533.413,
+      "endTime": 542.803,
+      "body": "Ab dem ersten Januar zweitausendsiebenundzwanzig steigt der gesetzliche Mindestlohn von dreizehn Euro neunzig auf vierzehn Euro sechzig brutto pro Stunde. （（回顧）從二零二七年一月一日起，法定最低時薪將從稅前每小時十三歐元九十分調漲到十四歐元六十分。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 543.903,
+      "endTime": 548.261,
+      "body": "Das sind siebzig Cent mehr als bisher, also ein Plus von gut fünf Prozent. （（回顧）這比原本多出七十分，也就是大約百分之五的漲幅。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 549.361,
+      "endTime": 556.047,
+      "body": "Bei einer Vierzig-Stunden-Woche bekommen Beschäftigte damit brutto rund hunderteinundzwanzig Euro mehr im Monat. （（回顧）如果是每週工時四十小時的全職者，一個月稅前大約會多出一百二十一歐元。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 557.147,
+      "endTime": 564.131,
+      "body": "Die Erhöhung geht auf einen Beschluss der Mindestlohnkommission zurück und gilt grundsätzlich für alle erwachsenen Arbeitnehmer. （（回顧）這波調漲是依據最低工資委員會的決議，原則上適用於所有成年員工。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 565.231,
+      "endTime": 572.323,
+      "body": "Egal ob in Vollzeit, in Teilzeit oder im Minijob: Jede geleistete Stunde muss mindestens so bezahlt werden. （（回顧）無論是全職、兼職還是小額打工，每一個實際工作的小時都至少要給這個金額。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 573.423,
+      "endTime": 580.447,
+      "body": "Auch alle Überstunden zählen dazu, nur für Minderjährige ohne abgeschlossene Berufsausbildung gibt es Ausnahmen. （（回顧）就連所有加班時間也算在內，只有還沒完成職業訓練的未成年人有例外。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 581.547,
+      "endTime": 589.189,
+      "body": "Mit dem Mindestlohn steigt auch die monatliche Verdienstgrenze für Minijobs von sechshundertdrei auf sechshundertdreiunddreißig Euro. （（回顧）隨著最低工資提高，小額打工的每月收入上限也從六百零三歐元漲到六百三十三歐元。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 590.289,
+      "endTime": 597.111,
+      "body": "So können Minijobber weiterhin rund dreiundvierzig Stunden im Monat arbeiten, ohne die neue Grenze zu überschreiten. （（回顧）如此一來，小額打工族每個月還是可以工作約四十三小時，而不會超過新的上限。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 598.211,
+      "endTime": 606.401,
+      "body": "Die Gewerkschaften raten allen Beschäftigten, ihre Arbeitszeiten regelmäßig aufzuschreiben und die nächste Lohnabrechnung genau zu prüfen. （（回顧）工會建議所有受僱者定期記下自己的工時，並且仔細檢查下一張薪資單。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 607.501,
+      "endTime": 615.683,
+      "body": "Der Handelsverband kritisiert die Erhöhung jedoch und warnt, dass die Kosten seit zweitausendfünfzehn schon um zweiundsiebzig Prozent gestiegen sind. （（回顧）然而零售業協會批評這次調漲，並警告說從二零一五年以來，成本已經漲了百分之七十二。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 616.783,
+      "endTime": 622.759,
+      "body": "Deshalb bleibt die Diskussion spannend, ob die neuen vierzehn Euro sechzig wirklich für ein gutes Leben reichen. （（回顧）因此這個討論依然很精彩：新的十四歐元六十分到底夠不夠好好生活？）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 625.969,
+      "endTime": 634.241,
+      "body": "Was denkst du: Reichen vierzehn Euro sechzig pro Stunde in einer großen Stadt, und prüfst du deine Lohnabrechnung regelmäßig? （你怎麼看呢？在大城市裡每小時十四歐元六十分夠用嗎？而且你會定期檢查自己的薪資單嗎？）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 639.831,
+      "endTime": 645.821,
+      "body": "In einer teuren Stadt wie München ist die Erhöhung hilfreich, aber die Miete bleibt trotzdem sehr hoch. （在慕尼黑這樣物價高的城市，這波調漲確實有幫助，但房租還是非常貴。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 646.921,
+      "endTime": 652.667,
+      "body": "Deshalb schreibe ich meine Überstunden immer sofort auf, ohne erst bis zum Monatsende zu warten. （所以我總是立刻記下自己的加班時間，不會等到月底才補記。）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 653.917,
+      "endTime": 668.012,
+      "body": "不管你是正在德國打工的留學生，還是在台灣打拚的朋友，新年別忘了好好對照自己的薪資單！祝大家跨年快樂，這就是今天的小安與 Lukas，我們明年見！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 669.012,
+      "endTime": 677.662,
+      "body": "Ich wünsche euch einen schönen Donnerstag und einen guten Rutsch ins neue Jahr zweitausendsiebenundzwanzig! Bis zum nächsten Mal! Tschüss! （祝大家有個愉快的星期四，跨年順利迎接二零二七年！我們下次見！掰掰！）"
+    }
+  ]
+}

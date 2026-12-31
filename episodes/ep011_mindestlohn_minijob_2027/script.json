@@ -1,0 +1,846 @@
+{
+  "episode_id": "ep011_mindestlohn_minijob_2027",
+  "title": "EP11｜德國元旦起最低時薪漲到 14.6 歐！打工免稅上限升到 633 歐，台德同天調薪一次學",
+  "subtitle": "Alltagsgespräch Deutschland 2027: Mindestlohn steigt auf 14,60 Euro – Minijob-Grenze bei 633 Euro, Lohnabrechnung prüfen",
+  "level": "A2 → B1 慢速逐句日常對話",
+  "date": "2026-12-31",
+  "source_urls": [
+    "https://www.bundesregierung.de/breg-de/aktuelles/mindestlohn-steigt-2391010",
+    "https://www.ngg.net/presse/pressemitteilungen/mehr-geld-zum-jahreswechsel-mindestlohn-steigt-auf-1460-euro",
+    "https://www.spiegel.de/wirtschaft/arbeitsmarkt-was-sich-2027-fuer-minijobber-aendert-a-58e0d27d-c6e6-43c5-9fe6-258b03c4dac7",
+    "https://www.t-online.de/finanzen/ratgeber/beruf-karriere/gehalt/id_101542068/minijob-aenderungen-2027-das-aendert-sich-fuer-millionen-arbeitnehmer.html",
+    "https://www.t-online.de/finanzen/ratgeber/beruf-karriere/gehalt/id_101596176/minijob-2027-verdienstgrenze-steigt-auf-633-euro-lohnzettel-pruefen.html",
+    "https://www.schufa.de/newsroom/gesellschaft/aendert-2027-verbraucher/",
+    "https://www.mol.gov.tw/1607/1632/1633/102791/post"
+  ],
+  "section_titles": {
+    "intro": "1. 開場直擊德國元旦起調高最低時薪",
+    "story_slow": "2. 2027 最低工資與打工新制（慢速逐句）",
+    "breakdown": "3. 台德同天調薪對比、B1 句型與單字拼讀",
+    "story_normal": "4. 完整回顧（自然清楚語速）",
+    "challenge": "5. 互動問答與跨年道別"
+  },
+  "grammar_focus": {
+    "title": "日常聊天與職場超實用的 B1 句型：ohne ... zu + Infinitiv（而不會⋯⋯）＋ deshalb + 動詞 (V2)（因此⋯⋯）",
+    "points": [
+      {
+        "pattern": "主句, ohne + 受詞／受詞片語 + zu + 原形動詞",
+        "explanation_tw": "表達「在沒有⋯⋯的情況下／而不會⋯⋯」的超經典 B1 句型！逗號後面放 ohne，動作放句尾並加上 zu 與動詞原形，如果是分離動詞（如 überschreiten 不可分離則放前面），位置超規律。",
+        "example_de": "So können Minijobber rund dreiundvierzig Stunden im Monat arbeiten, ohne die Grenze zu überschreiten.",
+        "example_tw": "這樣一來，小額打工族每個月還是可以工作大約四十三小時，而不會超過上限。"
+      },
+      {
+        "pattern": "原因句子. Deshalb + 動詞 (V2) + 主詞 + ...",
+        "explanation_tw": "講因果關係最清楚的 B1 連接副詞！deshalb（因此、所以）一旦放句首佔第一位，德文動詞必須立刻緊跟在第二位（倒裝），主詞退到第三位。",
+        "example_de": "Der Lohn steigt zum ersten Januar, deshalb prüfe ich meine nächste Lohnabrechnung ganz genau.",
+        "example_tw": "一月一日工資要調漲，因此我會非常仔細檢查下一張薪資單。"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "german": "der Mindestlohn, die Mindestlöhne",
+      "gender": "der",
+      "ipa": "/ˈmɪndəstˌloːn/",
+      "meaning_tw": "最低工資、最低時薪（mindest 最低 + der Lohn 工資）",
+      "example_de": "Ab Januar liegt der gesetzliche Mindestlohn bei vierzehn Euro sechzig.",
+      "example_tw": "從一月起，法定最低時薪是十四歐元六十分。",
+      "anki_clip_name": "vocab_01_mindestlohn"
+    },
+    {
+      "german": "die Erhöhung, die Erhöhungen",
+      "gender": "die",
+      "ipa": "/ɛɐ̯ˈhøːʊŋ/",
+      "meaning_tw": "調漲、提高（含 Ö O-Umlaut，動詞：erhöhen）",
+      "example_de": "Viele Beschäftigte freuen sich über die Erhöhung zum neuen Jahr.",
+      "example_tw": "很多上班族都很高興新年迎來這波調漲。",
+      "anki_clip_name": "vocab_02_erhoehung"
+    },
+    {
+      "german": "der Arbeitgeber, die Arbeitgeber",
+      "gender": "der",
+      "ipa": "/ˈaʁbaɪ̯tˌɡeːbɐ/",
+      "meaning_tw": "雇主、老闆（對應：der Arbeitnehmer 員工、受僱者）",
+      "example_de": "Der Arbeitgeber muss jede Arbeitsstunde fair und pünktlich bezahlen.",
+      "example_tw": "雇主必須公平且準時支付每一個工作小時的薪水。",
+      "anki_clip_name": "vocab_03_arbeitgeber"
+    },
+    {
+      "german": "die Überstunde, die Überstunden",
+      "gender": "die",
+      "ipa": "/ˈyːbɐˌʃtʊndə/",
+      "meaning_tw": "加班時間（含 Ü U-Umlaut，常以複數 Überstunden 使用）",
+      "example_de": "Auch meine Überstunden müssen mindestens mit vierzehn Euro sechzig bezahlt werden.",
+      "example_tw": "就連我的加班時間，也必須至少用十四歐元六十分來計算。",
+      "anki_clip_name": "vocab_04_ueberstunde"
+    },
+    {
+      "german": "die Lohnabrechnung, die Lohnabrechnungen",
+      "gender": "die",
+      "ipa": "/ˈloːnʔapˌʁɛçnʊŋ/",
+      "meaning_tw": "薪資單、薪資明細（口語也常說 der Lohnzettel）",
+      "example_de": "Am Monatsende prüfe ich immer sofort meine Lohnabrechnung.",
+      "example_tw": "月底我都會立刻檢查自己的薪資單。",
+      "anki_clip_name": "vocab_05_lohnabrechnung"
+    },
+    {
+      "german": "die Grenze, die Grenzen",
+      "gender": "die",
+      "ipa": "/ˈɡʁɛntsə/",
+      "meaning_tw": "上限、門檻、界線（新聞中：die Verdienstgrenze 收入上限）",
+      "example_de": "Die monatliche Grenze für Minijobs steigt auf sechshundertdreiunddreißig Euro.",
+      "example_tw": "小額打工的每月收入上限漲到六百三十三歐元。",
+      "anki_clip_name": "vocab_06_grenze"
+    },
+    {
+      "german": "aufschreiben",
+      "gender": "verb",
+      "ipa": "/ˈaʊ̯fˌʃʁaɪ̯bn̩/",
+      "meaning_tw": "寫下來、記錄（分離動詞：schreibt ... auf）",
+      "example_de": "Nach jeder Schicht schreibe ich meine Arbeitszeit kurz auf.",
+      "example_tw": "每次下班後，我都會簡單記下自己的工時。",
+      "anki_clip_name": "vocab_07_aufschreiben"
+    },
+    {
+      "german": "regelmäßig",
+      "gender": "adj/adv",
+      "ipa": "/ˈʁeːɡl̩ˌmɛːsɪç/",
+      "meaning_tw": "定期地、規律地（含 Ä A-Umlaut 與 ß scharfes S！）",
+      "example_de": "Wir kontrollieren unsere Stunden regelmäßig in einem kleinen Heft.",
+      "example_tw": "我們會定期在一本小本子裡核對自己的工時。",
+      "anki_clip_name": "vocab_08_regelmaessig"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s01",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "excited",
+      "text": "哈囉大家好，我是小安！今天是跨年夜，台灣跟德國明天居然要在同一天調高最低時薪了，超級巧吧！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "調高": "條高"
+        },
+        "notes": "確認「調高」（tiáo gāo）校正為「條高」（lexicon 亦有全域規則）；「跨年夜」「最低時薪」「超級巧」讀音自然"
+      }
+    },
+    {
+      "id": "s02",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Hallo zusammen! Ich bin Lukas.",
+      "translation_zh": "大家好！我是 Lukas。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s03",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "curious",
+      "rate": 0.78,
+      "text": "Arbeitest du nebenbei oder machst du einen Minijob in Deutschland?",
+      "translation_zh": "你平常在德國有兼職或做小額打工嗎？",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s04",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.78,
+      "text": "Ab morgen gibt es endlich mehr Lohn pro Stunde, okay?",
+      "translation_zh": "從明天開始每小時終於要加薪囉，懂嗎？",
+      "intonation": [
+        {
+          "match": "okay?",
+          "contour": "(0%,+0%) (50%,+10%) (100%,+28%)"
+        }
+      ],
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s05",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "shocked",
+      "text": "德國明天起時薪漲到十四點六歐元，連打工上限也跟著拉高！快來聽這則跟荷包超有關的新聞！",
+      "pause_after_ms": 1050,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「漲到」（zhǎng dào）、「跟著」（gēn zhe）、「拉高」、「荷包」（hé bāo）讀音自然；無三聲疊字異常"
+      }
+    },
+    {
+      "id": "s06",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Ab dem ersten Januar zweitausendsiebenundzwanzig steigt der gesetzliche Mindestlohn von dreizehn Euro neunzig auf vierzehn Euro sechzig brutto pro Stunde.",
+      "translation_zh": "從二零二七年一月一日起，法定最低時薪將從稅前每小時十三歐元九十分調漲到十四歐元六十分。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s07",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Das sind siebzig Cent mehr als bisher, also ein Plus von gut fünf Prozent.",
+      "translation_zh": "這比原本多出七十分，也就是大約百分之五的漲幅。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s08",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Bei einer Vierzig-Stunden-Woche bekommen Beschäftigte damit brutto rund hunderteinundzwanzig Euro mehr im Monat.",
+      "translation_zh": "如果是每週工時四十小時的全職者，一個月稅前大約會多出一百二十一歐元。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s09",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Die Erhöhung geht auf einen Beschluss der Mindestlohnkommission zurück und gilt grundsätzlich für alle erwachsenen Arbeitnehmer.",
+      "translation_zh": "這波調漲是依據最低工資委員會的決議，原則上適用於所有成年員工。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s10",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Egal ob in Vollzeit, in Teilzeit oder im Minijob: Jede geleistete Stunde muss mindestens so bezahlt werden.",
+      "translation_zh": "無論是全職、兼職還是小額打工，每一個實際工作的小時都至少要給這個金額。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s11",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Auch alle Überstunden zählen dazu, nur für Minderjährige ohne abgeschlossene Berufsausbildung gibt es Ausnahmen.",
+      "translation_zh": "就連所有加班時間也算在內，只有還沒完成職業訓練的未成年人有例外。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s12",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Mit dem Mindestlohn steigt auch die monatliche Verdienstgrenze für Minijobs von sechshundertdrei auf sechshundertdreiunddreißig Euro.",
+      "translation_zh": "隨著最低工資提高，小額打工的每月收入上限也從六百零三歐元漲到六百三十三歐元。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s13",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "So können Minijobber weiterhin rund dreiundvierzig Stunden im Monat arbeiten, ohne die neue Grenze zu überschreiten.",
+      "translation_zh": "如此一來，小額打工族每個月還是可以工作約四十三小時，而不會超過新的上限。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s14",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Die Gewerkschaften raten allen Beschäftigten, ihre Arbeitszeiten regelmäßig aufzuschreiben und die nächste Lohnabrechnung genau zu prüfen.",
+      "translation_zh": "工會建議所有受僱者定期記下自己的工時，並且仔細檢查下一張薪資單。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s15",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_ironic",
+      "rate": 0.74,
+      "text": "Der Handelsverband kritisiert die Erhöhung jedoch und warnt, dass die Kosten seit zweitausendfünfzehn schon um zweiundsiebzig Prozent gestiegen sind.",
+      "translation_zh": "然而零售業協會批評這次調漲，並警告說從二零一五年以來，成本已經漲了百分之七十二。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s16",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Deshalb bleibt die Diskussion spannend, ob die neuen vierzehn Euro sechzig wirklich für ein gutes Leben reichen.",
+      "translation_zh": "因此這個討論依然很精彩：新的十四歐元六十分到底夠不夠好好生活？",
+      "pause_after_ms": 1350
+    },
+    {
+      "id": "s17",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "超有意思吧！台灣明天起最低工資也是連續第十一年調漲，月薪變三萬九百塊，時薪漲到兩百零五元。不過德國十四點六歐是稅前價，還得扣稅跟社會保險，不能只乘匯率直接比啦！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "「調漲」由 lexicon 校正為「條漲」；「還得」在安全搭配清單中；確認「乘匯率」（chéng huì lǜ）與「扣稅」讀音自然"
+      }
+    },
+    {
+      "id": "s18a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Genau, brutto ist leider nicht das Geld, das am Ende auf dem Konto landet.",
+      "translation_zh": "沒錯，稅前金額可惜並不是最後真正進到銀行帳戶的錢。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s18b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.77,
+      "text": "Für Studierende ist aber die neue Minijob-Grenze von sechshundertdreiunddreißig Euro im Monat super praktisch.",
+      "translation_zh": "不過對學生來說，小額打工每月六百三十三歐元的新上限真的很實用。",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s19",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "而且一年算下來最高可以賺七千五百九十六歐元！我們先學今天第一個核心單字「最低工資、最低時薪」，它是陽性名詞，一起聽慢速拼讀：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "實聽複查修正：原「主角單字」易引發角（jiǎo/jué）含糊音，改為「核心單字」更清晰自然"
+      }
+    },
+    {
+      "id": "s20",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "der Mindestlohn. Ab Januar liegt der gesetzliche Mindestlohn bei vierzehn Euro sechzig.",
+      "translation_zh": "最低工資、最低時薪。從一月起，法定最低時薪是十四歐元六十分。",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000,
+      "anki_clip_name": "vocab_01_mindestlohn",
+      "vocab_drill": {
+        "phrase": "der Mindestlohn",
+        "spell": "Mindestlohn",
+        "letter_gap_ms": 350,
+        "example": "Ab Januar liegt der gesetzliche Mindestlohn bei vierzehn Euro sechzig."
+      }
+    },
+    {
+      "id": "s21",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "第二個單字是「調漲、提高」，不只是薪水，房租或車票漲價也都用得到！裡面藏著一個帶兩點的母音，聽清楚怎麼拼：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "「調漲」由 lexicon 校正為「條漲」；確認破音字「藏著」（cáng zhe）與「漲價」（zhǎng jià）讀音自然"
+      }
+    },
+    {
+      "id": "s22",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Erhöhung. Viele Beschäftigte freuen sich über die Erhöhung zum neuen Jahr.",
+      "translation_zh": "調漲、提高。很多上班族都很高興新年迎來這波調漲。",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000,
+      "anki_clip_name": "vocab_02_erhoehung",
+      "vocab_drill": {
+        "phrase": "die Erhöhung",
+        "spell": "Erhöhung",
+        "letter_gap_ms": 350,
+        "example": "Viele Beschäftigte freuen sich über die Erhöhung zum neuen Jahr."
+      }
+    },
+    {
+      "id": "s23",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "第三個單字在職場超常出現，叫做「雇主、老闆」。記法超簡單：把工作「給」你的人就是老闆，受薪的員工則是把這個「給」字換成「拿」！一起聽：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「雇主」（gù zhǔ）、「把工作給」（gěi）、「換成拿」讀音自然；無三聲疊字異常"
+      }
+    },
+    {
+      "id": "s24",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "der Arbeitgeber. Der Arbeitgeber muss jede Arbeitsstunde fair und pünktlich bezahlen.",
+      "translation_zh": "雇主、老闆。雇主必須公平且準時支付每一個工作小時的薪水。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4800,
+      "anki_clip_name": "vocab_03_arbeitgeber",
+      "vocab_drill": {
+        "phrase": "der Arbeitgeber",
+        "spell": "Arbeitgeber",
+        "letter_gap_ms": 350,
+        "example": "Der Arbeitgeber muss jede Arbeitsstunde fair und pünktlich bezahlen."
+      }
+    },
+    {
+      "id": "s25",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "第四個單字也很關鍵，就是「加班時間」！字首一樣有帶兩點的母音，而且通常會用複數形來講，快跟著拼一次：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「關鍵」「字首」「複數形」「快跟著」（gēn zhe）讀音自然；無異常"
+      }
+    },
+    {
+      "id": "s26",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Überstunde. Auch meine Überstunden müssen mindestens mit vierzehn Euro sechzig bezahlt werden.",
+      "translation_zh": "加班時間。就連我的加班時間，也必須至少用十四歐元六十分來計算。",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000,
+      "anki_clip_name": "vocab_04_ueberstunde",
+      "vocab_drill": {
+        "phrase": "die Überstunde",
+        "spell": "Überstunde",
+        "letter_gap_ms": 350,
+        "example": "Auch meine Überstunden müssen mindestens mit vierzehn Euro sechzig bezahlt werden."
+      }
+    },
+    {
+      "id": "s27",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "工會也特別提醒大家，月底發薪水一定要檢查「薪資單」！這個字雖然看起來有點長，但其實就是「工資」加「結算帳單」，拆開就超好背：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認破音字「長」（cháng）在「有點長」中讀音正確；「結算」（jié suàn）、「拆開」讀音自然"
+      }
+    },
+    {
+      "id": "s28",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Lohnabrechnung. Am Monatsende prüfe ich immer sofort meine Lohnabrechnung.",
+      "translation_zh": "薪資單、薪資明細。月底我都會立刻檢查自己的薪資單。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4800,
+      "anki_clip_name": "vocab_05_lohnabrechnung",
+      "vocab_drill": {
+        "phrase": "die Lohnabrechnung",
+        "spell": "Lohnabrechnung",
+        "letter_gap_ms": 350,
+        "example": "Am Monatsende prüfe ich immer sofort meine Lohnabrechnung."
+      }
+    },
+    {
+      "id": "s29",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "順帶收下今天第一個超實用的句型：「因此⋯⋯」！在德文裡只要把「因此」放在句子開頭，後面的動詞就一定要立刻緊跟在第二位。來跟讀這句：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「句型」「動詞」「緊跟」「跟讀」讀音自然；無破音字與三聲疊字異常"
+      }
+    },
+    {
+      "id": "s30",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Der Lohn steigt zum ersten Januar, deshalb prüfe ich meine nächste Lohnabrechnung ganz genau.",
+      "translation_zh": "一月一日工資要調漲，因此我會非常仔細檢查下一張薪資單。（重點句型：deshalb + 動詞！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s31",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "第六個單字是「上限、門檻、界線」，短又好記，拿來講打工收入上限或是國界都能用！來聽慢速拼讀：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「門檻」（mén kǎn）、「界線」、「國界」讀音自然；無三聲疊字異常"
+      }
+    },
+    {
+      "id": "s32",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Grenze. Die monatliche Grenze für Minijobs steigt auf sechshundertdreiunddreißig Euro.",
+      "translation_zh": "上限、門檻、界線。小額打工的每月收入上限漲到六百三十三歐元。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4800,
+      "anki_clip_name": "vocab_06_grenze",
+      "vocab_drill": {
+        "phrase": "die Grenze",
+        "spell": "Grenze",
+        "letter_gap_ms": 350,
+        "example": "Die monatliche Grenze für Minijobs steigt auf sechshundertdreiunddreißig Euro."
+      }
+    },
+    {
+      "id": "s33",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "這邊立刻接上第二個經典句型：「而不會⋯⋯、在沒有⋯⋯的情況下」！注意逗號後面要先接上受詞，最後把小介詞和動詞原形一起放在句尾啊！聽聽這個例句：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "實聽複查優化：改「先接受詞」為「先接上受詞」避免聽成「接受」；確認「經典句型」「小介詞」「動詞原形」讀音自然"
+      }
+    },
+    {
+      "id": "s34",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "So können Minijobber rund dreiundvierzig Stunden im Monat arbeiten, ohne die Grenze zu überschreiten.",
+      "translation_zh": "這樣一來，小額打工族每個月還是可以工作大約四十三小時，而不會超過上限。（重點句型：ohne ... zu + 原形動詞！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s35",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "第七個是超萬用的分離動詞「寫下來、記錄」，下班記工時、或是開會抄重點都靠它！一起聽：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「分離動詞」「記錄」「開會抄重點」讀音自然；無破音字異常"
+      }
+    },
+    {
+      "id": "s36",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "aufschreiben. Nach jeder Schicht schreibe ich meine Arbeitszeit kurz auf.",
+      "translation_zh": "寫下來、記錄。每次下班後，我都會簡單記下自己的工時。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4800,
+      "anki_clip_name": "vocab_07_aufschreiben",
+      "vocab_drill": {
+        "phrase": "aufschreiben",
+        "spell": "aufschreiben",
+        "letter_gap_ms": 350,
+        "example": "Nach jeder Schicht schreibe ich meine Arbeitszeit kurz auf."
+      }
+    },
+    {
+      "id": "s37",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "最後一個單字超級精彩，叫做「定期地、規律地」！它同時藏著帶兩點的母音，跟德文獨有的那個特殊雙寫字母，雙重挑戰來聽清楚：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "定期地": "定期的",
+          "規律地": "規律的",
+          "雙重": "雙蟲"
+        },
+        "notes": "實聽複查修正：副詞尾「地」應讀輕聲 de，校音「定期地→定期的」「規律地→規律的」；「雙重→雙蟲」（shuāng chóng）；確認「藏著」讀音自然"
+      }
+    },
+    {
+      "id": "s38",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "regelmäßig. Wir kontrollieren unsere Stunden regelmäßig in einem kleinen Heft.",
+      "translation_zh": "定期地、規律地。我們會定期在一本小本子裡核對自己的工時。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4800,
+      "anki_clip_name": "vocab_08_regelmaessig",
+      "vocab_drill": {
+        "phrase": "regelmäßig",
+        "spell": "regelmäßig",
+        "letter_gap_ms": 350,
+        "example": "Wir kontrollieren unsere Stunden regelmäßig in einem kleinen Heft."
+      }
+    },
+    {
+      "id": "s39",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "而且這套計算公式很透明，打工族一樣維持每週大約十小時的空間；萬一是偶爾臨時多代班，只要整年不超過七千五百九十六歐元，通常都還算在額度內！現在用自然語速再完整聽一次：",
+      "pause_after_ms": 1050,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "「還算」在安全搭配清單中；確認「透明」「維持」「代班」「額度內」讀音自然；無三聲疊字異常"
+      }
+    },
+    {
+      "id": "s40",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Ab dem ersten Januar zweitausendsiebenundzwanzig steigt der gesetzliche Mindestlohn von dreizehn Euro neunzig auf vierzehn Euro sechzig brutto pro Stunde.",
+      "translation_zh": "（回顧）從二零二七年一月一日起，法定最低時薪將從稅前每小時十三歐元九十分調漲到十四歐元六十分。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s41",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Das sind siebzig Cent mehr als bisher, also ein Plus von gut fünf Prozent.",
+      "translation_zh": "（回顧）這比原本多出七十分，也就是大約百分之五的漲幅。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s42",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Bei einer Vierzig-Stunden-Woche bekommen Beschäftigte damit brutto rund hunderteinundzwanzig Euro mehr im Monat.",
+      "translation_zh": "（回顧）如果是每週工時四十小時的全職者，一個月稅前大約會多出一百二十一歐元。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s43",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Die Erhöhung geht auf einen Beschluss der Mindestlohnkommission zurück und gilt grundsätzlich für alle erwachsenen Arbeitnehmer.",
+      "translation_zh": "（回顧）這波調漲是依據最低工資委員會的決議，原則上適用於所有成年員工。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s44",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Egal ob in Vollzeit, in Teilzeit oder im Minijob: Jede geleistete Stunde muss mindestens so bezahlt werden.",
+      "translation_zh": "（回顧）無論是全職、兼職還是小額打工，每一個實際工作的小時都至少要給這個金額。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s45",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Auch alle Überstunden zählen dazu, nur für Minderjährige ohne abgeschlossene Berufsausbildung gibt es Ausnahmen.",
+      "translation_zh": "（回顧）就連所有加班時間也算在內，只有還沒完成職業訓練的未成年人有例外。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s46",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Mit dem Mindestlohn steigt auch die monatliche Verdienstgrenze für Minijobs von sechshundertdrei auf sechshundertdreiunddreißig Euro.",
+      "translation_zh": "（回顧）隨著最低工資提高，小額打工的每月收入上限也從六百零三歐元漲到六百三十三歐元。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s47",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "So können Minijobber weiterhin rund dreiundvierzig Stunden im Monat arbeiten, ohne die neue Grenze zu überschreiten.",
+      "translation_zh": "（回顧）如此一來，小額打工族每個月還是可以工作約四十三小時，而不會超過新的上限。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s48",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Die Gewerkschaften raten allen Beschäftigten, ihre Arbeitszeiten regelmäßig aufzuschreiben und die nächste Lohnabrechnung genau zu prüfen.",
+      "translation_zh": "（回顧）工會建議所有受僱者定期記下自己的工時，並且仔細檢查下一張薪資單。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s49",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.84,
+      "text": "Der Handelsverband kritisiert die Erhöhung jedoch und warnt, dass die Kosten seit zweitausendfünfzehn schon um zweiundsiebzig Prozent gestiegen sind.",
+      "translation_zh": "（回顧）然而零售業協會批評這次調漲，並警告說從二零一五年以來，成本已經漲了百分之七十二。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s50",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Deshalb bleibt die Diskussion spannend, ob die neuen vierzehn Euro sechzig wirklich für ein gutes Leben reichen.",
+      "translation_zh": "（回顧）因此這個討論依然很精彩：新的十四歐元六十分到底夠不夠好好生活？",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s51",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "curious",
+      "rate": 0.78,
+      "text": "Was denkst du: Reichen vierzehn Euro sechzig pro Stunde in einer großen Stadt, und prüfst du deine Lohnabrechnung regelmäßig?",
+      "translation_zh": "你怎麼看呢？在大城市裡每小時十四歐元六十分夠用嗎？而且你會定期檢查自己的薪資單嗎？",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s52a",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "In einer teuren Stadt wie München ist die Erhöhung hilfreich, aber die Miete bleibt trotzdem sehr hoch.",
+      "translation_zh": "在慕尼黑這樣物價高的城市，這波調漲確實有幫助，但房租還是非常貴。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s52b",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Deshalb schreibe ich meine Überstunden immer sofort auf, ohne erst bis zum Monatsende zu warten.",
+      "translation_zh": "所以我總是立刻記下自己的加班時間，不會等到月底才補記。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s53",
+      "section": "challenge",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "不管你是正在德國打工的留學生，還是在台灣打拚的朋友，新年別忘了好好對照自己的薪資單！祝大家跨年快樂，這就是今天的小安與 Lukas，我們明年見！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "打拚": "打拼"
+        },
+        "notes": "「還是」在安全搭配清單中；將「打拚」校音為「打拼」（dǎ pīn）避免 pypinyin/TTS 誤讀 pàn；確認「對照」「跨年快樂」讀音自然"
+      }
+    },
+    {
+      "id": "s54",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.8,
+      "text": "Ich wünsche euch einen schönen Donnerstag und einen guten Rutsch ins neue Jahr zweitausendsiebenundzwanzig! Bis zum nächsten Mal! Tschüss!",
+      "translation_zh": "祝大家有個愉快的星期四，跨年順利迎接二零二七年！我們下次見！掰掰！",
+      "pause_after_ms": 300
+    }
+  ]
+}
