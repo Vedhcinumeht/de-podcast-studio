@@ -1,0 +1,841 @@
+{
+  "episode_id": "ep012_tankrabatt_spritpreis_2027",
+  "title": "EP12｜德國元旦油價一早飆漲 17 分！汽油衝破 2 歐元、中午限漲取消，台灣中油反而凍漲一次學",
+  "subtitle": "Alltagsgespräch Deutschland 2027: Tankrabatt endet, Benzin springt um 17 Cent hoch – 12-Uhr-Regel fällt, Spritpreisdeckel ab 6. Januar",
+  "level": "A2 → B1 慢速逐句日常對話",
+  "date": "2027-01-01",
+  "source_urls": [
+    "https://www.deutschlandfunk.de/spritpreise-was-sich-zum-jahreswechsel-aendert-104.html",
+    "https://www.spiegel.de/mobilitaet/auto/tankrabatt-endet-verband-spricht-wegen-grossen-ansturms-auf-tankstellen-von-chaos-a-5d5165fa-6a75-41fc-821d-785291235a7a",
+    "https://www.adac.de/news/verkehr-tanken-jahreswechsel-spritpreisdeckel/",
+    "https://presse.adac.de/regionalclubs/suedbayern/ab-2027-neue-regeln-an-der-tankstelle.html",
+    "https://www.adac.de/verkehr/tanken-kraftstoff-antrieb/benzin-und-diesel/spritpreisdeckel/",
+    "https://www.nacionale.com/de/articles/spritpreise-heute-gestiegen-17-cent-tankrabatt-ende-adac-was-gilt-bis-preisdeckel",
+    "https://www.cpc.com.tw/News_Content/26/54794"
+  ],
+  "section_titles": {
+    "intro": "1. 開場直擊元旦德國油價大跳漲",
+    "story_slow": "2. 油價補助結束與上限新制（慢速逐句）",
+    "breakdown": "3. 台德油價對比、B1 句型與單字拼讀",
+    "story_normal": "4. 完整回顧（自然清楚語速）",
+    "challenge": "5. 互動問答與新年道別"
+  },
+  "grammar_focus": {
+    "title": "日常敘事超實用的 B1 連接詞雙寶：nachdem（在⋯⋯之後）＋ bevor（在⋯⋯之前）",
+    "points": [
+      {
+        "pattern": "Nachdem + 主詞 + ... + 過去分詞 + war/hatte, + 動詞 (Präteritum) + ...",
+        "explanation_tw": "「在⋯⋯之後」一定要用 nachdem（不能用 nach 接句子！），動詞踢到子句最後，而且前後句有時間先後差：新聞敘述過去事件時，前面用過去完成式（Plusquamperfekt），主句用簡單過去式（Präteritum）緊接在逗號後面佔第二位。",
+        "example_de": "Nachdem der Rabatt ausgelaufen war, sprangen Benzin und Diesel sofort nach oben.",
+        "example_tw": "在減稅優惠到期之後，汽油和柴油價格立刻往上跳漲。"
+      },
+      {
+        "pattern": "主句, bevor + 主詞 + ... + 動詞 (放句尾)",
+        "explanation_tw": "「在⋯⋯之前」用 bevor（不能用 vor 接句子！）。bevor 把後面的動詞送到句尾，而且兩個動作通常使用同一時態，日常講建議或提醒時超常用！",
+        "example_de": "Ich vergleiche die Preise erst per App, bevor ich zur Tankstelle fahre.",
+        "example_tw": "我開去加油站之前，會先用應用程式比較一下油價。"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "german": "der Tankrabatt, die Tankrabatte",
+      "gender": "der",
+      "ipa": "/ˈtaŋkʁaˌbat/",
+      "meaning_tw": "加油減稅優惠、油價補助（der Tank 油箱 + der Rabatt 折扣）",
+      "example_de": "Der staatliche Tankrabatt ist genau um Mitternacht ausgelaufen.",
+      "example_tw": "政府的加油減稅優惠正好在午夜到期結束了。",
+      "anki_clip_name": "vocab_01_tankrabatt"
+    },
+    {
+      "german": "die Tankstelle, die Tankstellen",
+      "gender": "die",
+      "ipa": "/ˈtaŋkˌʃtɛlə/",
+      "meaning_tw": "加油站（tanken 加油 + die Stelle 地點）",
+      "example_de": "Heute sind die Preise an fast jeder Tankstelle deutlich höher.",
+      "example_tw": "今天幾乎每一家加油站的價格都明顯更高了。",
+      "anki_clip_name": "vocab_02_tankstelle"
+    },
+    {
+      "german": "außerdem",
+      "gender": "adv",
+      "ipa": "/ˈaʊ̯sɐˌdeːm/",
+      "meaning_tw": "此外、而且（含 ß scharfes S！放句首時後方動詞佔第二位）",
+      "example_de": "Außerdem fiel zum Jahreswechsel die alte Zwölf-Uhr-Regel weg.",
+      "example_tw": "此外，隨著跨年，原本的中午十二點規定也取消了。",
+      "anki_clip_name": "vocab_03_ausserdem"
+    },
+    {
+      "german": "die Schlange, die Schlangen",
+      "gender": "die",
+      "ipa": "/ˈʃlaŋə/",
+      "meaning_tw": "排隊車龍／長龍（也指「蛇」；常用：in der Schlange stehen 排隊）",
+      "example_de": "Vor der Tankstelle bildete sich an Silvester eine lange Schlange.",
+      "example_tw": "跨年夜在加油站前面排起了一條長長的車龍。",
+      "anki_clip_name": "vocab_04_schlange"
+    },
+    {
+      "german": "volltanken",
+      "gender": "verb",
+      "ipa": "/ˈfɔlˌtaŋkn̩/",
+      "meaning_tw": "加滿油（分離動詞：tankt ... voll；zu 不定式：vollzutanken）",
+      "example_de": "Viele Fahrer wollten ihr Auto vor Neujahr noch einmal volltanken.",
+      "example_tw": "很多駕駛想在元旦之前再把車子加滿一次油。",
+      "anki_clip_name": "vocab_05_volltanken"
+    },
+    {
+      "german": "günstig",
+      "gender": "adj/adv",
+      "ipa": "/ˈɡʏnstɪç/",
+      "meaning_tw": "划算的、便宜的（含 Ü U-Umlaut！最高級：am günstigsten）",
+      "example_de": "Abends gegen acht Uhr ist das Tanken meistens am günstigsten.",
+      "example_tw": "晚上大約八點左右，加油通常最划算。",
+      "anki_clip_name": "vocab_06_guenstig"
+    },
+    {
+      "german": "die Änderung, die Änderungen",
+      "gender": "die",
+      "ipa": "/ˈɛndəʁʊŋ/",
+      "meaning_tw": "變動、調整（含 Ä A-Umlaut！動詞：ändern 改變）",
+      "example_de": "Ab dem sechsten Januar gibt es schon die nächste Änderung.",
+      "example_tw": "從一月六日開始，就又有下一波變動了。",
+      "anki_clip_name": "vocab_07_aenderung"
+    },
+    {
+      "german": "der Höchstpreis, die Höchstpreise",
+      "gender": "der",
+      "ipa": "/ˈhøːçstˌpʁaɪ̯s/",
+      "meaning_tw": "最高限價、價格上限（含 Ö O-Umlaut！höchst 最高 + der Preis 價格）",
+      "example_de": "Eine Behörde berechnet jeden Tag einen festen Höchstpreis.",
+      "example_tw": "政府機關每天會計算一個固定的最高限價。",
+      "anki_clip_name": "vocab_08_hoechstpreis"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s01",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "excited",
+      "text": "哈囉大家好，我是小安！新年快樂！結果德國二零二七年一開年，第一個早安驚嚇竟然發生在加油站！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「哈囉」「新年快樂」「驚嚇」「加油站」讀音自然；無三聲疊字與破音字風險"
+      }
+    },
+    {
+      "id": "s02",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.78,
+      "text": "Hallo zusammen und frohes neues Jahr! Ich bin Lukas.",
+      "translation_zh": "大家好，新年快樂！我是 Lukas。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s03",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "curious",
+      "rate": 0.78,
+      "text": "Hast du heute Morgen schon auf die Preise an der Tankstelle geschaut?",
+      "translation_zh": "你今天早上已經看過加油站的油價牌了嗎？",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s04",
+      "section": "intro",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.78,
+      "text": "Benzin kostet plötzlich wieder über zwei Euro pro Liter, okay?",
+      "translation_zh": "汽油每公升突然又衝破兩歐元了，懂嗎？",
+      "intonation": [
+        {
+          "match": "okay?",
+          "contour": "(0%,+0%) (50%,+10%) (100%,+28%)"
+        }
+      ],
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s05",
+      "section": "intro",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "shocked",
+      "text": "一覺醒來每公升直接多快十七歐分，昨晚一堆德國人趕在跨年前排隊加滿油！快來聽聽今天到底發生了什麼事！",
+      "pause_after_ms": 1050,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "一覺醒來": "一叫醒來"
+        },
+        "notes": "破音字「覺」在「一覺醒來」應讀 jiào（一叫醒來），避免誤讀 jué；確認「直接多快十七歐分」「昨晚」「加滿油」讀音自然"
+      }
+    },
+    {
+      "id": "s06",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Heute, am ersten Januar zweitausendsiebenundzwanzig, sind die Preise an den deutschen Tankstellen plötzlich deutlich gestiegen.",
+      "translation_zh": "今天，二零二七年一月一日，德國加油站的油價突然大幅上漲了。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s07",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Der staatliche Tankrabatt ist genau um Mitternacht nach drei Monaten ausgelaufen.",
+      "translation_zh": "政府的加油減稅優惠，在實施三個月後，正好在午夜到期結束了。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s08",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Nachdem der Rabatt ausgelaufen war, sprangen Benzin und Diesel sofort um knapp siebzehn Cent pro Liter nach oben.",
+      "translation_zh": "在優惠結束後，汽油和柴油每公升立刻往上跳漲了將近十七歐分。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s09",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Am Neujahrsmorgen kostete ein Liter Super E zehn im Schnitt zwei Euro fünf und Diesel sogar zwei Euro sechsundzwanzig.",
+      "translation_zh": "元旦早上，一公升 E10 汽油平均要價兩歐元零五分，柴油甚至高達兩歐元二十六分。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s10",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Außerdem fiel zum Jahreswechsel die alte Zwölf-Uhr-Regel für alle Tankstellen weg.",
+      "translation_zh": "此外，隨著跨年，原本適用於所有加油站的中午十二點調價規定也取消了。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s11",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Jetzt dürfen Händler ihre Preise wieder jederzeit erhöhen, oft sogar mehrmals am Tag.",
+      "translation_zh": "現在業者又可以隨時調高價格，甚至常常一天漲好幾次。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s12",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Viele Autofahrer standen deshalb schon an Silvester in langen Schlangen, um ihr Auto noch einmal günstig vollzutanken.",
+      "translation_zh": "因此很多駕駛在跨年夜就已經排起長長的車龍，想再便宜加滿最後一次油。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s13",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Eine neue Änderung kommt aber schon bald: Ab dem sechsten Januar gilt erstmals ein bundesweiter Spritpreisdeckel.",
+      "translation_zh": "不過很快又有新變動：從一月六日起，全國將首度實施油價上限制度。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s14",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.74,
+      "text": "Dann berechnet eine Behörde jeden Tag einen festen Höchstpreis für Super und Diesel.",
+      "translation_zh": "到時候政府機關會每天為汽油和柴油計算一個固定的最高限價。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s15",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_ironic",
+      "rate": 0.74,
+      "text": "Nur an Autobahntankstellen darf der Liter dann fünfunddreißig Cent teurer sein.",
+      "translation_zh": "只有高速公路上的加油站，每公升可以多賣三十五歐分。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s16",
+      "section": "story_slow",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.74,
+      "text": "Der ADAC rät allen Fahrern, die Preise erst per App zu vergleichen, bevor sie zur Tankstelle fahren.",
+      "translation_zh": "德國汽車協會建議所有駕駛，在開進加油站之前，先用手機應用程式比較一下油價。",
+      "pause_after_ms": 1350
+    },
+    {
+      "id": "s17",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "天啊，一公升兩點零五歐元，換算台幣快七十塊了！台灣中油元旦反而是第三十三度凍漲，九五無鉛維持三十二點七元，不到德國的一半！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「換算」「中油」「凍漲」「九五無鉛」「維持」讀音自然；無破音字與三聲疊字異常"
+      }
+    },
+    {
+      "id": "s18a",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Echt, nur rund einen Euro pro Liter in Taiwan? Das klingt für mich wie ein Traum!",
+      "translation_zh": "真的嗎，台灣一公升只要大約一歐元？這對我來說聽起來簡直像做夢一樣！",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s18b",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.77,
+      "text": "Bei uns in Deutschland ändern sich die Preise an einem einzigen Tag oft viele Male.",
+      "translation_zh": "在我們德國，油價光是一天之內就常常變動好幾次。",
+      "pause_after_ms": 1200
+    },
+    {
+      "id": "s19",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "真的差超多！台灣一個禮拜才調一次價，德國卻要看時段像看股票一樣！先學第一個核心單字「加油減稅優惠」，陽性名詞，聽慢速拼讀：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "overrides": {
+          "調一次價": "條一次價"
+        },
+        "notes": "破音字「調」在「調一次價」應讀 tiáo（條），避免誤讀 diào；確認「差超多」「時段」「股票」讀音自然"
+      }
+    },
+    {
+      "id": "s20",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "der Tankrabatt. Der staatliche Tankrabatt ist genau um Mitternacht ausgelaufen.",
+      "translation_zh": "加油減稅優惠。政府的加油減稅優惠正好在午夜到期結束了。",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000,
+      "anki_clip_name": "vocab_01_tankrabatt",
+      "vocab_drill": {
+        "phrase": "der Tankrabatt",
+        "spell": "Tankrabatt",
+        "letter_gap_ms": 350,
+        "example": "Der staatliche Tankrabatt ist genau um Mitternacht ausgelaufen."
+      }
+    },
+    {
+      "id": "s21",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "第二個是日常必背的陰性名詞「加油站」。拆開記超簡單：前面是「加油」，後面是「地點」。一起聽慢速拼讀：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「必背」「陰性名詞」「拆開記」「地點」讀音自然；無破音字與三聲疊字異常"
+      }
+    },
+    {
+      "id": "s22",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Tankstelle. Heute sind die Preise an fast jeder Tankstelle deutlich höher.",
+      "translation_zh": "加油站。今天幾乎每一家加油站的價格都明顯更高了。",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000,
+      "anki_clip_name": "vocab_02_tankstelle",
+      "vocab_drill": {
+        "phrase": "die Tankstelle",
+        "spell": "Tankstelle",
+        "letter_gap_ms": 350,
+        "example": "Heute sind die Preise an fast jeder Tankstelle deutlich höher."
+      }
+    },
+    {
+      "id": "s23",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "第三個單字是超好用的連接副詞「此外、而且」。裡面藏著德文獨有的特殊雙寫字母，寫信跟報告都超常出現，聽清楚怎麼拼：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「連接副詞」「藏著」（cáng zhe）「雙寫字母」讀音自然；無三聲疊字異常"
+      }
+    },
+    {
+      "id": "s24",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "außerdem. Außerdem fiel zum Jahreswechsel die alte Zwölf-Uhr-Regel weg.",
+      "translation_zh": "此外、而且。此外，隨著跨年，原本的中午十二點規定也取消了。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4800,
+      "anki_clip_name": "vocab_03_ausserdem",
+      "vocab_drill": {
+        "phrase": "außerdem",
+        "spell": "außerdem",
+        "letter_gap_ms": 350,
+        "example": "Außerdem fiel zum Jahreswechsel die alte Zwölf-Uhr-Regel weg."
+      }
+    },
+    {
+      "id": "s25",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "第四個單字很有畫面，叫做「排隊車龍」或「排隊人龍」，其實它的本意就是「蛇」啊！長長一排超像的吧？一起聽：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「畫面」「人龍」「本意」「長長一排」（cháng cháng yì pái）讀音自然；確認三聲疊字無異常"
+      }
+    },
+    {
+      "id": "s26",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Schlange. Vor der Tankstelle bildete sich an Silvester eine lange Schlange.",
+      "translation_zh": "排隊車龍／人龍。跨年夜在加油站前面排起了一條長長的車龍。",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000,
+      "anki_clip_name": "vocab_04_schlange",
+      "vocab_drill": {
+        "phrase": "die Schlange",
+        "spell": "Schlange",
+        "letter_gap_ms": 350,
+        "example": "Vor der Tankstelle bildete sich an Silvester eine lange Schlange."
+      }
+    },
+    {
+      "id": "s27",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "順便收下今天第一個經典句型：「在⋯⋯之後」！記得德文講「在⋯⋯之後」要把動作踢到子句最後面，而且比較早發生的事要用過去完成式。來跟讀這句：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「經典句型」「子句」「過去完成式」「跟讀」讀音自然；無破音字與三聲疊字異常"
+      }
+    },
+    {
+      "id": "s28",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Nachdem der Rabatt ausgelaufen war, sprangen Benzin und Diesel sofort nach oben.",
+      "translation_zh": "在減稅優惠到期之後，汽油和柴油價格立刻往上跳漲。（重點句型：nachdem + 動詞放句尾！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s29",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "第五個是跨年夜德國駕駛都在做的事，分離動詞「加滿油」！前面是「滿」，後面是「加油」，跟朋友說把油加滿超好用：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「跨年夜」「分離動詞」「加滿油」讀音自然；無破音字與三聲疊字異常"
+      }
+    },
+    {
+      "id": "s30",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "volltanken. Viele Fahrer wollten ihr Auto vor Neujahr noch einmal volltanken.",
+      "translation_zh": "加滿油。很多駕駛想在元旦之前再把車子加滿一次油。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4800,
+      "anki_clip_name": "vocab_05_volltanken",
+      "vocab_drill": {
+        "phrase": "volltanken",
+        "spell": "volltanken",
+        "letter_gap_ms": 350,
+        "example": "Viele Fahrer wollten ihr Auto vor Neujahr noch einmal volltanken."
+      }
+    },
+    {
+      "id": "s31",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "第六個形容詞超實用，叫做「划算的、便宜的」！裡面有帶兩點的母音，平常買特價品、比價或找划算車票都能講！一起聽：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「形容詞」「划算」「特價品」「比價」讀音自然；無破音字異常"
+      }
+    },
+    {
+      "id": "s32",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "günstig. Abends gegen acht Uhr ist das Tanken meistens am günstigsten.",
+      "translation_zh": "划算的、便宜的。晚上大約八點左右，加油通常最划算。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4800,
+      "anki_clip_name": "vocab_06_guenstig",
+      "vocab_drill": {
+        "phrase": "günstig",
+        "spell": "günstig",
+        "letter_gap_ms": 350,
+        "example": "Abends gegen acht Uhr ist das Tanken meistens am günstigsten."
+      }
+    },
+    {
+      "id": "s33",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "第七個單字是「變動、調整」，字首就藏著帶兩點的母音！除了油價之外，火車改點或行程調整也都用得到，聽清楚怎麼拼：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "實聽確認「字首」「藏著」（cáng zhe）「行程調整」（TTS 自然讀作 tiáo zhěng）讀音正確自然；無三聲疊字異常"
+      }
+    },
+    {
+      "id": "s34",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "die Änderung. Ab dem sechsten Januar gibt es schon die nächste Änderung.",
+      "translation_zh": "變動、調整。從一月六日開始，就又有下一波變動了。",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000,
+      "anki_clip_name": "vocab_07_aenderung",
+      "vocab_drill": {
+        "phrase": "die Änderung",
+        "spell": "Änderung",
+        "letter_gap_ms": 350,
+        "example": "Ab dem sechsten Januar gibt es schon die nächste Änderung."
+      }
+    },
+    {
+      "id": "s35",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "最後一個核心單字，就是新聞裡一月六日要上路的「最高限價」！它也有一個帶兩點的母音，意思就是「最高」加上「價格」。來聽：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「核心單字」「上路」「最高限價」「加上」讀音自然；無破音字與三聲疊字異常"
+      }
+    },
+    {
+      "id": "s36",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_clear",
+      "rate": 0.75,
+      "text": "der Höchstpreis. Eine Behörde berechnet jeden Tag einen festen Höchstpreis.",
+      "translation_zh": "最高限價、價格上限。政府機關每天會計算一個固定的最高限價。",
+      "shadowing_hint": true,
+      "pause_after_ms": 4800,
+      "anki_clip_name": "vocab_08_hoechstpreis",
+      "vocab_drill": {
+        "phrase": "der Höchstpreis",
+        "spell": "Höchstpreis",
+        "letter_gap_ms": 350,
+        "example": "Eine Behörde berechnet jeden Tag einen festen Höchstpreis."
+      }
+    },
+    {
+      "id": "s37",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "chat",
+      "text": "學會「最高限價」，再搭配第二個超實用的句型：「在⋯⋯之前」！一樣要把這個子句的動詞放到最後面，比價省錢直接用這句跟讀：",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "確認「搭配」「子句」「比價省錢」「跟讀」讀音自然；無破音字與三聲疊字異常"
+      }
+    },
+    {
+      "id": "s38",
+      "section": "breakdown",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "slow_expressive",
+      "rate": 0.75,
+      "text": "Ich vergleiche die Preise erst per App, bevor ich zur Tankstelle fahre.",
+      "translation_zh": "我開去加油站之前，會先用應用程式比較一下油價。（重點句型：bevor + 動詞放句尾！）",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s39",
+      "section": "breakdown",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "提醒大家，德國汽車協會建議，中午限漲規則取消之後，晚上七點到八點通常還是最便宜的加油時段，早上六點到八點最貴！現在用自然語速再完整聽一次：",
+      "pause_after_ms": 1050,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "「還是」在安全搭配清單中；確認「限漲規則」「加油時段」「自然語速」讀音自然"
+      }
+    },
+    {
+      "id": "s40",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Heute, am ersten Januar zweitausendsiebenundzwanzig, sind die Preise an den deutschen Tankstellen plötzlich deutlich gestiegen.",
+      "translation_zh": "（回顧）今天，二零二七年一月一日，德國加油站的油價突然大幅上漲了。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s41",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Der staatliche Tankrabatt ist genau um Mitternacht nach drei Monaten ausgelaufen.",
+      "translation_zh": "（回顧）政府的加油減稅優惠，在實施三個月後，正好在午夜到期結束了。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s42",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Nachdem der Rabatt ausgelaufen war, sprangen Benzin und Diesel sofort um knapp siebzehn Cent pro Liter nach oben.",
+      "translation_zh": "（回顧）在優惠結束後，汽油和柴油每公升立刻往上跳漲了將近十七歐分。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s43",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Am Neujahrsmorgen kostete ein Liter Super E zehn im Schnitt zwei Euro fünf und Diesel sogar zwei Euro sechsundzwanzig.",
+      "translation_zh": "（回顧）元旦早上，一公升 E10 汽油平均要價兩歐元零五分，柴油甚至高達兩歐元二十六分。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s44",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Außerdem fiel zum Jahreswechsel die alte Zwölf-Uhr-Regel für alle Tankstellen weg.",
+      "translation_zh": "（回顧）此外，隨著跨年，原本適用於所有加油站的中午十二點調價規定也取消了。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s45",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Jetzt dürfen Händler ihre Preise wieder jederzeit erhöhen, oft sogar mehrmals am Tag.",
+      "translation_zh": "（回顧）現在業者又可以隨時調高價格，甚至常常一天漲好幾次。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s46",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Viele Autofahrer standen deshalb schon an Silvester in langen Schlangen, um ihr Auto noch einmal günstig vollzutanken.",
+      "translation_zh": "（回顧）因此很多駕駛在跨年夜就已經排起長長的車龍，想再便宜加滿最後一次油。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s47",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Eine neue Änderung kommt aber schon bald: Ab dem sechsten Januar gilt erstmals ein bundesweiter Spritpreisdeckel.",
+      "translation_zh": "（回顧）不過很快又有新變動：從一月六日起，全國將首度實施油價上限制度。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s48",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Dann berechnet eine Behörde jeden Tag einen festen Höchstpreis für Super und Diesel.",
+      "translation_zh": "（回顧）到時候政府機關會每天為汽油和柴油計算一個固定的最高限價。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s49",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_ironic",
+      "rate": 0.84,
+      "text": "Nur an Autobahntankstellen darf der Liter dann fünfunddreißig Cent teurer sein.",
+      "translation_zh": "（回顧）只有高速公路上的加油站，每公升可以多賣三十五歐分。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s50",
+      "section": "story_normal",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "story_lively",
+      "rate": 0.84,
+      "text": "Der ADAC rät allen Fahrern, die Preise erst per App zu vergleichen, bevor sie zur Tankstelle fahren.",
+      "translation_zh": "（回顧）德國汽車協會建議所有駕駛，在開進加油站之前，先用手機應用程式比較一下油價。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s51",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "curious",
+      "rate": 0.78,
+      "text": "Wann gehst du meistens tanken, und vergleichst du die Preise vorher, bevor du zur Tankstelle fährst?",
+      "translation_zh": "你平常都什麼時候去加油？開去加油站之前，你會先比價嗎？",
+      "shadowing_hint": true,
+      "pause_after_ms": 5000
+    },
+    {
+      "id": "s52a",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Ich schaue abends gegen neunzehn Uhr in eine App, weil es dann meistens am günstigsten ist.",
+      "translation_zh": "我通常會在晚上七點左右看應用程式，因為那時候通常最划算。",
+      "pause_after_ms": 1100
+    },
+    {
+      "id": "s52b",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "warm",
+      "rate": 0.78,
+      "text": "Nachdem der Tankrabatt ausgelaufen ist, lohnt sich ein schneller Preisvergleich noch viel mehr.",
+      "translation_zh": "在減稅優惠到期之後，快速比個價又變得更划算了。",
+      "pause_after_ms": 1250
+    },
+    {
+      "id": "s53",
+      "section": "challenge",
+      "speaker": "host_tw",
+      "lang": "zh-TW",
+      "mood": "warm",
+      "text": "不管你是開車通勤、搭車省錢，還是在台灣安心享受凍漲油價，都祝大家二零二七年荷包滿滿、平安順心！這就是今天的小安與 Lukas，我們下次見！",
+      "pause_after_ms": 1000,
+      "zh_pronunciation": {
+        "reviewed": true,
+        "notes": "「還是」在安全搭配清單中；「滿滿」在安全三聲疊字清單中；確認「通勤」「凍漲」「平安順心」讀音自然"
+      }
+    },
+    {
+      "id": "s54",
+      "section": "challenge",
+      "speaker": "host_de",
+      "lang": "de-DE",
+      "mood": "excited",
+      "rate": 0.8,
+      "text": "Ich wünsche euch einen schönen Freitag und einen guten Start ins neue Jahr zweitausendsiebenundzwanzig! Bis zum nächsten Mal! Tschüss!",
+      "translation_zh": "祝大家有個愉快的星期五，二零二七年有個美好的開始！我們下次見！掰掰！",
+      "pause_after_ms": 300
+    }
+  ]
+}
