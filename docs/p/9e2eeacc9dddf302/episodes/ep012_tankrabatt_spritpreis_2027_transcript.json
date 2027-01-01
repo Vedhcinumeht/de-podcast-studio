@@ -1,0 +1,341 @@
+{
+  "version": "1.0.0",
+  "segments": [
+    {
+      "speaker": "小安",
+      "startTime": 3.4,
+      "endTime": 13.42,
+      "body": "哈囉大家好，我是小安！新年快樂！結果德國二零二七年一開年，第一個早安驚嚇竟然發生在加油站！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 14.42,
+      "endTime": 18.356,
+      "body": "Hallo zusammen und frohes neues Jahr! Ich bin Lukas. （大家好，新年快樂！我是 Lukas。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 19.456,
+      "endTime": 23.138,
+      "body": "Hast du heute Morgen schon auf die Preise an der Tankstelle geschaut? （你今天早上已經看過加油站的油價牌了嗎？）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 24.238,
+      "endTime": 28.75,
+      "body": "Benzin kostet plötzlich wieder über zwei Euro pro Liter, okay? （汽油每公升突然又衝破兩歐元了，懂嗎？）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 29.95,
+      "endTime": 40.186,
+      "body": "一覺醒來每公升直接多快十七歐分，昨晚一堆德國人趕在跨年前排隊加滿油！快來聽聽今天到底發生了什麼事！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 43.546,
+      "endTime": 51.998,
+      "body": "Heute, am ersten Januar zweitausendsiebenundzwanzig, sind die Preise an den deutschen Tankstellen plötzlich deutlich gestiegen. （今天，二零二七年一月一日，德國加油站的油價突然大幅上漲了。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 53.248,
+      "endTime": 58.822,
+      "body": "Der staatliche Tankrabatt ist genau um Mitternacht nach drei Monaten ausgelaufen. （政府的加油減稅優惠，在實施三個月後，正好在午夜到期結束了。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 60.072,
+      "endTime": 68.188,
+      "body": "Nachdem der Rabatt ausgelaufen war, sprangen Benzin und Diesel sofort um knapp siebzehn Cent pro Liter nach oben. （在優惠結束後，汽油和柴油每公升立刻往上跳漲了將近十七歐分。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 69.438,
+      "endTime": 77.464,
+      "body": "Am Neujahrsmorgen kostete ein Liter Super E zehn im Schnitt zwei Euro fünf und Diesel sogar zwei Euro sechsundzwanzig. （元旦早上，一公升 E10 汽油平均要價兩歐元零五分，柴油甚至高達兩歐元二十六分。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 78.714,
+      "endTime": 84.546,
+      "body": "Außerdem fiel zum Jahreswechsel die alte Zwölf-Uhr-Regel für alle Tankstellen weg. （此外，隨著跨年，原本適用於所有加油站的中午十二點調價規定也取消了。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 85.796,
+      "endTime": 91.708,
+      "body": "Jetzt dürfen Händler ihre Preise wieder jederzeit erhöhen, oft sogar mehrmals am Tag. （現在業者又可以隨時調高價格，甚至常常一天漲好幾次。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 92.958,
+      "endTime": 100.898,
+      "body": "Viele Autofahrer standen deshalb schon an Silvester in langen Schlangen, um ihr Auto noch einmal günstig vollzutanken. （因此很多駕駛在跨年夜就已經排起長長的車龍，想再便宜加滿最後一次油。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 102.148,
+      "endTime": 110.244,
+      "body": "Eine neue Änderung kommt aber schon bald: Ab dem sechsten Januar gilt erstmals ein bundesweiter Spritpreisdeckel. （不過很快又有新變動：從一月六日起，全國將首度實施油價上限制度。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 111.494,
+      "endTime": 117.2,
+      "body": "Dann berechnet eine Behörde jeden Tag einen festen Höchstpreis für Super und Diesel. （到時候政府機關會每天為汽油和柴油計算一個固定的最高限價。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 118.45,
+      "endTime": 123.404,
+      "body": "Nur an Autobahntankstellen darf der Liter dann fünfunddreißig Cent teurer sein. （只有高速公路上的加油站，每公升可以多賣三十五歐分。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 124.654,
+      "endTime": 131.84,
+      "body": "Der ADAC rät allen Fahrern, die Preise erst per App zu vergleichen, bevor sie zur Tankstelle fahren. （德國汽車協會建議所有駕駛，在開進加油站之前，先用手機應用程式比較一下油價。）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 135.2,
+      "endTime": 148.809,
+      "body": "天啊，一公升兩點零五歐元，換算台幣快七十塊了！台灣中油元旦反而是第三十三度凍漲，九五無鉛維持三十二點七元，不到德國的一半！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 149.809,
+      "endTime": 155.349,
+      "body": "Echt, nur rund einen Euro pro Liter in Taiwan? Das klingt für mich wie ein Traum! （真的嗎，台灣一公升只要大約一歐元？這對我來說聽起來簡直像做夢一樣！）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 156.449,
+      "endTime": 161.375,
+      "body": "Bei uns in Deutschland ändern sich die Preise an einem einzigen Tag oft viele Male. （在我們德國，油價光是一天之內就常常變動好幾次。）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 162.575,
+      "endTime": 176.421,
+      "body": "真的差超多！台灣一個禮拜才調一次價，德國卻要看時段像看股票一樣！先學第一個核心單字「加油減稅優惠」，陽性名詞，聽慢速拼讀："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 177.421,
+      "endTime": 193.569,
+      "body": "der Tankrabatt. Der staatliche Tankrabatt ist genau um Mitternacht ausgelaufen. （加油減稅優惠。政府的加油減稅優惠正好在午夜到期結束了。） ［拼讀：T · A · N · K · R · A · B · A · T · T］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 199.159,
+      "endTime": 209.667,
+      "body": "第二個是日常必背的陰性名詞「加油站」。拆開記超簡單：前面是「加油」，後面是「地點」。一起聽慢速拼讀："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 210.667,
+      "endTime": 226.265,
+      "body": "die Tankstelle. Heute sind die Preise an fast jeder Tankstelle deutlich höher. （加油站。今天幾乎每一家加油站的價格都明顯更高了。） ［拼讀：T · A · N · K · S · T · E · L · L · E］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 231.855,
+      "endTime": 244.197,
+      "body": "第三個單字是超好用的連接副詞「此外、而且」。裡面藏著德文獨有的特殊雙寫字母，寫信跟報告都超常出現，聽清楚怎麼拼："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 245.197,
+      "endTime": 259.162,
+      "body": "außerdem. Außerdem fiel zum Jahreswechsel die alte Zwölf-Uhr-Regel weg. （此外、而且。此外，隨著跨年，原本的中午十二點規定也取消了。） ［拼讀：A · U · ß (scharfes S) · E · R · D · E · M］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 264.552,
+      "endTime": 275.098,
+      "body": "第四個單字很有畫面，叫做「排隊車龍」或「排隊人龍」，其實它的本意就是「蛇」啊！長長一排超像的吧？一起聽："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 276.098,
+      "endTime": 289.711,
+      "body": "die Schlange. Vor der Tankstelle bildete sich an Silvester eine lange Schlange. （排隊車龍／人龍。跨年夜在加油站前面排起了一條長長的車龍。） ［拼讀：S · C · H · L · A · N · G · E］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 295.301,
+      "endTime": 309.453,
+      "body": "順便收下今天第一個經典句型：「在⋯⋯之後」！記得德文講「在⋯⋯之後」要把動作踢到子句最後面，而且比較早發生的事要用過去完成式。來跟讀這句："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 310.453,
+      "endTime": 316.295,
+      "body": "Nachdem der Rabatt ausgelaufen war, sprangen Benzin und Diesel sofort nach oben. （在減稅優惠到期之後，汽油和柴油價格立刻往上跳漲。（重點句型：nachdem + 動詞放句尾！））"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 321.885,
+      "endTime": 332.759,
+      "body": "第五個是跨年夜德國駕駛都在做的事，分離動詞「加滿油」！前面是「滿」，後面是「加油」，跟朋友說把油加滿超好用："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 333.759,
+      "endTime": 349.666,
+      "body": "volltanken. Viele Fahrer wollten ihr Auto vor Neujahr noch einmal volltanken. （加滿油。很多駕駛想在元旦之前再把車子加滿一次油。） ［拼讀：V · O · L · L · T · A · N · K · E · N］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 355.056,
+      "endTime": 367.184,
+      "body": "第六個形容詞超實用，叫做「划算的、便宜的」！裡面有帶兩點的母音，平常買特價品、比價或找划算車票都能講！一起聽："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 368.184,
+      "endTime": 381.863,
+      "body": "günstig. Abends gegen acht Uhr ist das Tanken meistens am günstigsten. （划算的、便宜的。晚上大約八點左右，加油通常最划算。） ［拼讀：G · Ü (U-Umlaut) · N · S · T · I · G］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 387.253,
+      "endTime": 399.025,
+      "body": "第七個單字是「變動、調整」，字首就藏著帶兩點的母音！除了油價之外，火車改點或行程調整也都用得到，聽清楚怎麼拼："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 400.025,
+      "endTime": 414.378,
+      "body": "die Änderung. Ab dem sechsten Januar gibt es schon die nächste Änderung. （變動、調整。從一月六日開始，就又有下一波變動了。） ［拼讀：Ä (A-Umlaut) · N · D · E · R · U · N · G］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 419.968,
+      "endTime": 431.37,
+      "body": "最後一個核心單字，就是新聞裡一月六日要上路的「最高限價」！它也有一個帶兩點的母音，意思就是「最高」加上「價格」。來聽："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 432.37,
+      "endTime": 450.024,
+      "body": "der Höchstpreis. Eine Behörde berechnet jeden Tag einen festen Höchstpreis. （最高限價、價格上限。政府機關每天會計算一個固定的最高限價。） ［拼讀：H · Ö (O-Umlaut) · C · H · S · T · P · R · E · I · S］"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 455.414,
+      "endTime": 467.402,
+      "body": "學會「最高限價」，再搭配第二個超實用的句型：「在⋯⋯之前」！一樣要把這個子句的動詞放到最後面，比價省錢直接用這句跟讀："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 468.402,
+      "endTime": 472.68,
+      "body": "Ich vergleiche die Preise erst per App, bevor ich zur Tankstelle fahre. （我開去加油站之前，會先用應用程式比較一下油價。（重點句型：bevor + 動詞放句尾！））"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 478.27,
+      "endTime": 494.084,
+      "body": "提醒大家，德國汽車協會建議，中午限漲規則取消之後，晚上七點到八點通常還是最便宜的加油時段，早上六點到八點最貴！現在用自然語速再完整聽一次："
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 497.394,
+      "endTime": 504.946,
+      "body": "Heute, am ersten Januar zweitausendsiebenundzwanzig, sind die Preise an den deutschen Tankstellen plötzlich deutlich gestiegen. （（回顧）今天，二零二七年一月一日，德國加油站的油價突然大幅上漲了。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 506.046,
+      "endTime": 510.782,
+      "body": "Der staatliche Tankrabatt ist genau um Mitternacht nach drei Monaten ausgelaufen. （（回顧）政府的加油減稅優惠，在實施三個月後，正好在午夜到期結束了。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 511.882,
+      "endTime": 519.236,
+      "body": "Nachdem der Rabatt ausgelaufen war, sprangen Benzin und Diesel sofort um knapp siebzehn Cent pro Liter nach oben. （（回顧）在優惠結束後，汽油和柴油每公升立刻往上跳漲了將近十七歐分。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 520.336,
+      "endTime": 527.762,
+      "body": "Am Neujahrsmorgen kostete ein Liter Super E zehn im Schnitt zwei Euro fünf und Diesel sogar zwei Euro sechsundzwanzig. （（回顧）元旦早上，一公升 E10 汽油平均要價兩歐元零五分，柴油甚至高達兩歐元二十六分。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 528.862,
+      "endTime": 533.846,
+      "body": "Außerdem fiel zum Jahreswechsel die alte Zwölf-Uhr-Regel für alle Tankstellen weg. （（回顧）此外，隨著跨年，原本適用於所有加油站的中午十二點調價規定也取消了。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 534.946,
+      "endTime": 540.27,
+      "body": "Jetzt dürfen Händler ihre Preise wieder jederzeit erhöhen, oft sogar mehrmals am Tag. （（回顧）現在業者又可以隨時調高價格，甚至常常一天漲好幾次。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 541.37,
+      "endTime": 548.046,
+      "body": "Viele Autofahrer standen deshalb schon an Silvester in langen Schlangen, um ihr Auto noch einmal günstig vollzutanken. （（回顧）因此很多駕駛在跨年夜就已經排起長長的車龍，想再便宜加滿最後一次油。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 549.146,
+      "endTime": 556.448,
+      "body": "Eine neue Änderung kommt aber schon bald: Ab dem sechsten Januar gilt erstmals ein bundesweiter Spritpreisdeckel. （（回顧）不過很快又有新變動：從一月六日起，全國將首度實施油價上限制度。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 557.548,
+      "endTime": 562.954,
+      "body": "Dann berechnet eine Behörde jeden Tag einen festen Höchstpreis für Super und Diesel. （（回顧）到時候政府機關會每天為汽油和柴油計算一個固定的最高限價。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 564.054,
+      "endTime": 568.65,
+      "body": "Nur an Autobahntankstellen darf der Liter dann fünfunddreißig Cent teurer sein. （（回顧）只有高速公路上的加油站，每公升可以多賣三十五歐分。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 569.75,
+      "endTime": 575.573,
+      "body": "Der ADAC rät allen Fahrern, die Preise erst per App zu vergleichen, bevor sie zur Tankstelle fahren. （（回顧）德國汽車協會建議所有駕駛，在開進加油站之前，先用手機應用程式比較一下油價。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 578.783,
+      "endTime": 585.033,
+      "body": "Wann gehst du meistens tanken, und vergleichst du die Preise vorher, bevor du zur Tankstelle fährst? （你平常都什麼時候去加油？開去加油站之前，你會先比價嗎？）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 590.623,
+      "endTime": 596.235,
+      "body": "Ich schaue abends gegen neunzehn Uhr in eine App, weil es dann meistens am günstigsten ist. （我通常會在晚上七點左右看應用程式，因為那時候通常最划算。）"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 597.335,
+      "endTime": 602.735,
+      "body": "Nachdem der Tankrabatt ausgelaufen ist, lohnt sich ein schneller Preisvergleich noch viel mehr. （在減稅優惠到期之後，快速比個價又變得更划算了。）"
+    },
+    {
+      "speaker": "小安",
+      "startTime": 603.985,
+      "endTime": 617.847,
+      "body": "不管你是開車通勤、搭車省錢，還是在台灣安心享受凍漲油價，都祝大家二零二七年荷包滿滿、平安順心！這就是今天的小安與 Lukas，我們下次見！"
+    },
+    {
+      "speaker": "Lukas",
+      "startTime": 618.847,
+      "endTime": 627.155,
+      "body": "Ich wünsche euch einen schönen Freitag und einen guten Start ins neue Jahr zweitausendsiebenundzwanzig! Bis zum nächsten Mal! Tschüss! （祝大家有個愉快的星期五，二零二七年有個美好的開始！我們下次見！掰掰！）"
+    }
+  ]
+}
