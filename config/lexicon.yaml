@@ -36,6 +36,7 @@ german_replacements:
   "U-Bahn": "U-Bahn"
   "ICE": "I-Ce-E"
   "DHL": "De-Ha-El"
+  "ADAC": "ADAC"
   "HBO Max": "Ha-Be-Oh Max"
   # Bavarian / Munich specific terms that standard German TTS may stumble on
   "Weinstubn": "Weinstuben"
@@ -53,6 +54,7 @@ german_ipa:
   "MVG": "ɛmfaʊ̯ˈɡeː"
   "ICE": "iːtseːˈeː"
   "DHL": "deːhaːˈʔɛl"
+  "ADAC": "aːdeːaːˈtseː"
   "WLAN": "ˈveːlaːn"
   "Chef": "ʃɛf"
   "Chance": "ˈʃɑ̃ːsə"
@@ -107,6 +109,7 @@ de_verified_acronyms:
   - "WLAN"
   - "ICE"
   - "DB"
+  - "ADAC"
 
 # 5. Allowed Latin tokens inside zh-TW host lines (strictly controlled!)
 # Anything outside this allowlist inside a zh-TW segment triggers a Linter ERROR
@@ -184,6 +187,7 @@ zh_tw_polyphone_overrides:
   "調升": "條升"
   "打折": "打哲"
   "行事曆": "形事曆"
+  "一覺醒來": "一叫醒來"
 
 # 9. Chinese pronunciation review watchlist (used by zh_pronunciation.py & linter.py)
 # Safe high-frequency phrases for polyphone 還 (hái) so genuine ambiguous occurrences trigger review alerts.
